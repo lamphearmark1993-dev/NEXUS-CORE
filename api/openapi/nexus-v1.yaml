@@ -23,6 +23,31 @@ paths:
                 $ref: "#/components/schemas/SubjectContext"
         "401":
           $ref: "#/components/responses/Unauthenticated"
+  /v1/projects/{projectId}/audit-events/verify:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: Verify the project's audit hash chain (owner/admin only)
+      operationId: verifyAuditChain
+      responses:
+        "200":
+          description: Chain integrity verification result
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [valid, checkedEvents]
+                properties:
+                  valid:
+                    type: boolean
+                  checkedEvents:
+                    type: integer
+                  failureSequence:
+                    type: string
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
   /v1/integrations/status:
     get:
       summary: Return non-secret integration configuration status
