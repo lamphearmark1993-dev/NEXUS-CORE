@@ -35,7 +35,7 @@ AI providers cannot independently:
 
 ## Gemini adapter
 
-The initial Gemini adapter uses the official Google Gen AI JavaScript SDK and a server-only `GEMINI_API_KEY`. The initial model is configurable through `GEMINI_MODEL`; the default is a preview model and must be verified for availability, quotas, pricing, and suitability before production.
+The Gemini adapter uses the official Google Gen AI JavaScript SDK and the Interactions API, with a server-only `GEMINI_API_KEY` and an explicitly selected `GEMINI_MODEL`. The model identifier must be verified against Google's current model catalog, availability, quotas, pricing, and data-use terms before activation.
 
 ## Provider onboarding requirements
 
