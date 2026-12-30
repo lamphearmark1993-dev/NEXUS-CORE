@@ -1,7 +1,8 @@
 import { z } from "zod";
 import { pluginCandidates } from "./catalog.js";
 
-export const mcpServerRegistrationSchema=z.object({
+function booleanSchema(){return z.boolean().default(false);}
+const mcpServerRegistrationBaseSchema=z.object({
  serverId:z.string().regex(/^[a-z][a-z0-9-]{2,90}$/),
  displayName:z.string().trim().min(1).max(160),
  transport:z.enum(["stdio","streamable_http","sse_legacy"]),
@@ -13,17 +14,30 @@ export const mcpServerRegistrationSchema=z.object({
  approved:booleanSchema(),
  requestedScopes:z.array(z.enum(["project.read","repository.read","knowledge.read","workflow.read","project.write","repository.propose_change","workflow.execute","device.control"])).default([]),
  networkHosts:z.array(z.string().trim().min(3).max(253).refine(host=>host.split(".").length>=2&&host.split(".").every(label=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(label)))).max(30).default([]),
-}).strict().superRefine((v,c)=>{
+}).strict();
+function refineMcpServerRegistration(v:z.infer<typeof mcpServerRegistrationBaseSchema>,c:z.RefinementCtx){
  if(v.transport==="streamable_http"||v.transport==="sse_legacy"){
-  if(v.executable)c.addIssue({code:z.ZodIssueCode.custom,path:["executable"],message:"Remote MCP servers cannot specify a local executable"});
   if(!v.endpoint)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"HTTP transports require a registered endpoint"});
   else {try{const u=new URL(v.endpoint);if(u.protocol!=="https:"||u.username||u.password)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"Remote MCP endpoints must use HTTPS without embedded credentials"});}catch{}}
+  if(v.executable)c.addIssue({code:z.ZodIssueCode.custom,path:["executable"],message:"Remote MCP servers cannot specify a local executable"});
  }
  if(v.transport==="stdio"&&!v.executable)c.addIssue({code:z.ZodIssueCode.custom,path:["executable"],message:"STDIO servers require an executable identifier"});
  if(v.transport==="stdio"&&v.endpoint)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"STDIO servers cannot specify a remote endpoint"});
  if(v.approved&&(!v.pinnedRevision||v.pinnedRevision.length<40))c.addIssue({code:z.ZodIssueCode.custom,path:["pinnedRevision"],message:"Approved servers require an immutable pinned revision"});
-});
-function booleanSchema(){return z.boolean().default(false);}
+}
+export const mcpServerRegistrationSchema=mcpServerRegistrationBaseSchema.superRefine(refineMcpServerRegistration);
+export const mcpServerRegistrationRequestSchema=mcpServerRegistrationBaseSchema.extend({
+ pinnedRevision:z.string().regex(/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/),
+ approved:z.literal(false).default(false)
+}).strict().superRefine(refineMcpServerRegistration);
+export const mcpServerApprovalEvidenceSchema=z.object({
+ licenseSpdx:z.string().trim().min(1).max(120),
+ licenseTextSha256:z.string().regex(/^[a-f0-9]{64}$/),
+ licenseEvidenceUrl:z.string().url().refine(v=>v.startsWith("https://")),
+ sbomSha256:z.string().regex(/^[a-f0-9]{64}$/),
+ securityEvidenceUrl:z.string().url().refine(v=>v.startsWith("https://")),
+ securityReviewNotes:z.string().trim().min(20).max(4000)
+}).strict();
 
 export const mcpToolDescriptorSchema=z.object({
  name:z.string().regex(/^[A-Za-z0-9_.-]{1,128}$/),
