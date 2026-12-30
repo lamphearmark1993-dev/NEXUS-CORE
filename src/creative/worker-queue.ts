@@ -1,3 +1,4 @@
+import { createHash } from "node:crypto";
 import { z } from "zod";
 import { pool } from "../db.js";
 import { appendAuditEventInTransaction } from "../audit/audit.js";
@@ -152,7 +153,7 @@ export async function completeCreativeJob(
       correlationId: id,
       resourceType: "creative_job",
       resourceId: id,
-      payload: { workerId: worker, resultDigest: "sha256:" + Buffer.from(serialized).toString("base64").slice(0, 32) }
+      payload: { workerId: worker, resultDigest: createHash("sha256").update(serialized).digest("hex") }
     });
     await client.query("COMMIT");
     return true;
@@ -203,6 +204,57 @@ export async function failCreativeJob(jobId: string, workerId: string, errorSumm
     });
     await client.query("COMMIT");
     return nextStatus;
+  } catch (error) {
+    try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
+    throw error;
+  } finally {
+    client.release();
+  }
+}
+
+
+/** Recovers expired worker leases in bounded batches; retries are limited by each job's max_attempts. */
+export async function recoverExpiredCreativeJobs(batchSize = 50): Promise<{ requeued: number; failed: number }> {
+  const limit = z.number().int().min(1).max(200).parse(batchSize);
+  const client = await pool.connect();
+  try {
+    await client.query("BEGIN");
+    const expired = await client.query(
+      \`SELECT id, project_id, worker_id, attempt_count, max_attempts
+       FROM creative_jobs
+       WHERE status IN ('planning','running') AND lease_expires_at <= now()
+       ORDER BY lease_expires_at ASC
+       FOR UPDATE SKIP LOCKED
+       LIMIT $1\`,
+      [limit]
+    );
+    let requeued = 0;
+    let failed = 0;
+    for (const job of expired.rows) {
+      const nextStatus = job.attempt_count < job.max_attempts ? "queued" : "failed";
+      await client.query(
+        \`UPDATE creative_jobs
+         SET status=$2, error_summary='Worker lease expired',
+             worker_id=NULL, lease_expires_at=NULL, heartbeat_at=NULL,
+             finished_at=CASE WHEN $2='failed' THEN now() ELSE NULL END,
+             updated_at=now()
+         WHERE id=$1\`,
+        [job.id, nextStatus]
+      );
+      await appendAuditEventInTransaction(client, {
+        projectId: job.project_id,
+        actorSubjectId: "service:creative-worker",
+        eventType: nextStatus === "queued" ? "creative_job.lease_recovered" : "creative_job.lease_exhausted",
+        correlationId: job.id,
+        resourceType: "creative_job",
+        resourceId: job.id,
+        payload: { previousWorkerId: job.worker_id, attemptCount: job.attempt_count, maxAttempts: job.max_attempts }
+      });
+      if (nextStatus === "queued") requeued += 1;
+      else failed += 1;
+    }
+    await client.query("COMMIT");
+    return { requeued, failed };
   } catch (error) {
     try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
     throw error;
