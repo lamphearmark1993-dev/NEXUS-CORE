@@ -10,7 +10,12 @@ const schema = z.object({
   OIDC_AUDIENCE: z.string().min(1),
   OIDC_JWKS_URL: z.string().url(),
   DATABASE_URL: z.string().min(1),
-  DATABASE_SSL: z.enum(["true", "false"]).default("false")
+  DATABASE_SSL: z.enum(["true", "false"]).default("false"),
+  GEMINI_API_KEY: z.string().min(1).optional(),
+  GEMINI_MODEL: z.string().min(1).default("gemini-3-flash-preview"),
+  GOOGLE_OAUTH_CLIENT_ID: z.string().min(1).optional(),
+  GOOGLE_OAUTH_CLIENT_SECRET: z.string().min(1).optional(),
+  GOOGLE_OAUTH_REDIRECT_URI: z.string().url().optional()
 });
 
 const parsed = schema.safeParse(process.env);
@@ -28,5 +33,10 @@ export const config = Object.freeze({
   oidcAudience: parsed.data.OIDC_AUDIENCE,
   oidcJwksUrl: parsed.data.OIDC_JWKS_URL,
   databaseUrl: parsed.data.DATABASE_URL,
-  databaseSsl: parsed.data.DATABASE_SSL === "true"
+  databaseSsl: parsed.data.DATABASE_SSL === "true",
+  geminiApiKey: parsed.data.GEMINI_API_KEY,
+  geminiModel: parsed.data.GEMINI_MODEL,
+  googleOAuthClientId: parsed.data.GOOGLE_OAUTH_CLIENT_ID,
+  googleOAuthClientSecret: parsed.data.GOOGLE_OAUTH_CLIENT_SECRET,
+  googleOAuthRedirectUri: parsed.data.GOOGLE_OAUTH_REDIRECT_URI
 });
