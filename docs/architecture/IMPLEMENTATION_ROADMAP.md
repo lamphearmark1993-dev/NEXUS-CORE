@@ -204,3 +204,14 @@
 - [Outstanding] Implement isolated repository acquisition and evaluation workers, with pinned revisions, egress allowlists, quotas, SBOM generation, license/security scanning, and reproducible artifacts.
 - [Outstanding] Run database migrations and automated tests in CI; the repository currently has no confirmed CI workflow result for this work.
 - **Current limit:** the registry API does not clone or execute external repositories and cannot mark a capability verified without stored evidence.
+
+
+## Phase 8.13 — Tor and Dark-Web Discovery
+
+- [Implemented in branch] Added strict v3 onion website input/search/review contracts and tests.
+- [Implemented in branch] Added project-scoped curated directory API with pending-review submissions, approved-only search, owner/admin moderation, and audit events.
+- [Implemented in branch] Added PostgreSQL full-text search and project-scoped directory storage in migration 006.
+- [Outstanding] Add trusted public directory adapters and provenance capture.
+- [Outstanding] Add an isolated Tor transport and metadata-only fetcher with no arbitrary clearnet fallback, no script execution, bounded response sizes, and no automatic interactions.
+- [Outstanding] Add content sanitization, malware scanning, prompt-injection isolation, abuse moderation, and stale-link verification.
+- **Current limit:** no Tor daemon, proxy, live onion fetching, crawling, or automatic indexing is implemented. The directory is curated metadata only.
