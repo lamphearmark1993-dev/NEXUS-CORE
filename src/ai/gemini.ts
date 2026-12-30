@@ -8,8 +8,9 @@ export class GeminiProvider implements AIProvider {
   readonly providerId = "google-gemini";
   private readonly client: GoogleGenAI;
 
-  constructor(apiKey: string, private readonly model: string = config.geminiModel) {
+  constructor(apiKey: string, private readonly model: string) {
     if (!apiKey.trim()) throw new Error("Gemini API key is required");
+    if (!model.trim()) throw new Error("A verified Gemini model identifier is required");
     this.client = new GoogleGenAI({ apiKey });
   }
 
@@ -19,26 +20,25 @@ export class GeminiProvider implements AIProvider {
       throw new Error(`Input exceeds the ${MAX_INPUT_CHARACTERS} character limit`);
     }
 
-    const response = await this.client.models.generateContent({
+    const interaction = await this.client.interactions.create({
       model: this.model,
-      contents: request.input,
-      ...((request.systemInstruction || request.maxOutputTokens) ? {
-        config: {
-          ...(request.systemInstruction ? { systemInstruction: request.systemInstruction } : {}),
-          ...(request.maxOutputTokens ? { maxOutputTokens: request.maxOutputTokens } : {})
-        }
-      } : {})
+      input: request.input,
+      ...(request.systemInstruction ? { system_instruction: request.systemInstruction } : {}),
+      ...(request.maxOutputTokens ? {
+        generation_config: { max_output_tokens: request.maxOutputTokens }
+      } : {}),
+      store: false
     });
 
     return {
       provider: this.providerId,
       model: this.model,
-      text: response.text ?? ""
+      text: interaction.output_text ?? ""
     };
   }
 }
 
 export function createGeminiProvider(): GeminiProvider | null {
-  if (!config.geminiApiKey) return null;
+  if (!config.geminiApiKey || !config.geminiModel) return null;
   return new GeminiProvider(config.geminiApiKey, config.geminiModel);
 }
