@@ -1,5 +1,7 @@
 import { randomUUID } from "node:crypto";
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
+import { z } from "zod";
+import { authenticate } from "../auth.js";
 import { pool } from "../db.js";
 import { appendAuditEventInTransaction } from "../audit/audit.js";
 import {
@@ -54,7 +56,7 @@ function error(reply: FastifyReply, status: number, code: string, message: strin
 }
 
 export async function capabilityRoutes(app: FastifyInstance) {
-  app.get("/v1/projects/:projectId/capabilities", { preHandler: (await import("../auth.js")).authenticate }, async (request, reply) => {
+  app.get("/v1/projects/:projectId/capabilities", { preHandler: authenticate }, async (request, reply) => {
     const projectId = (request.params as Params).projectId;
     if (!validProjectId(projectId)) return error(reply, 400, "VALIDATION_ERROR", "A valid projectId is required");
     const access = await projectRole(request, reply, projectId);
@@ -184,13 +186,13 @@ export async function capabilityRoutes(app: FastifyInstance) {
   app.post("/v1/projects/:projectId/capability-sources/:sourceId/review", { preHandler: (await import("../auth.js")).authenticate }, async (request, reply) => {
     const params = request.params as Params;
     if (!validProjectId(params.projectId) || !validProjectId(params.sourceId)) return error(reply, 400, "VALIDATION_ERROR", "Valid projectId and sourceId are required");
-    const schema = (await import("zod")).z.object({
-      licenseReviewStatus: (await import("zod")).z.enum(["approved", "restricted", "rejected", "unknown"]),
-      securityReviewStatus: (await import("zod")).z.enum(["approved", "findings", "blocked"]),
-      licenseSpdx: (await import("zod")).z.string().trim().min(1).max(120).optional(),
-      licenseTextSha256: (await import("zod")).z.string().regex(/^[a-f0-9]{64}$/).optional(),
+    const schema = z.object({
+      licenseReviewStatus: z.enum(["approved", "restricted", "rejected", "unknown"]),
+      securityReviewStatus: z.enum(["approved", "findings", "blocked"]),
+      licenseSpdx: z.string().trim().min(1).max(120).optional(),
+      licenseTextSha256: z.string().regex(/^[a-f0-9]{64}$/).optional(),
       sourceSha256: (await import("zod")).z.string().regex(/^[a-f0-9]{64}$/).optional(),
-      reviewNote: (await import("zod")).z.string().trim().min(1).max(1000)
+      reviewNote: z.string().trim().min(1).max(1000)
     }).strict();
     const parsed = schema.safeParse(request.body);
     if (!parsed.success) return error(reply, 400, "VALIDATION_ERROR", "Invalid source review payload");
@@ -236,9 +238,9 @@ export async function capabilityRoutes(app: FastifyInstance) {
   app.post("/v1/projects/:projectId/capabilities/:capabilityId/review", { preHandler: (await import("../auth.js")).authenticate }, async (request, reply) => {
     const params = request.params as Params;
     if (!validProjectId(params.projectId) || !params.capabilityId || params.capabilityId.length > 120) return error(reply, 400, "VALIDATION_ERROR", "Valid projectId and capabilityId are required");
-    const schema = (await import("zod")).z.object({
+    const schema = z.object({
       targetStatus: sourceIntakeStatusSchema,
-      reviewNote: (await import("zod")).z.string().trim().min(1).max(1000)
+      reviewNote: z.string().trim().min(1).max(1000)
     }).strict();
     const parsed = schema.safeParse(request.body);
     if (!parsed.success) return error(reply, 400, "VALIDATION_ERROR", "Invalid capability review payload");
