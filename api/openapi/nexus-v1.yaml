@@ -321,7 +321,7 @@ components:
       properties:
         actionType:
           type: string
-          minLength: 1
+          minLength: 2
           maxLength: 120
         actionSummary:
           type: object
@@ -345,7 +345,7 @@ components:
           type: string
         status:
           type: string
-          enum: [pending, approved, rejected, expired, executed, failed]
+          enum: [pending, approved, rejected, expired]
         expiresAt:
           type: string
           format: date-time
