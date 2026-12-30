@@ -64,65 +64,73 @@ function digestEvent(event: CanonicalAuditEvent): string {
   return createHash("sha256").update(stableStringify(event)).digest("hex");
 }
 
-export async function appendAuditEvent(input: AppendAuditEventInput): Promise<{
-  id: string;
-  sequence: string;
-  eventDigest: string;
-  occurredAt: string;
-}> {
+function validateInput(input: AppendAuditEventInput): JsonValue {
   if (!input.projectId || !input.actorSubjectId || !input.eventType || !input.correlationId) {
     throw new Error("Audit event project, actor, type, and correlation ID are required");
   }
   if (!/^[a-z][a-z0-9_.:-]{1,119}$/i.test(input.eventType)) {
     throw new Error("Audit event type has an invalid format");
   }
-
   const payload = normalizeJson(input.payload);
-  const payloadBytes = Buffer.byteLength(stableStringify(payload), "utf8");
-  if (payloadBytes > MAX_PAYLOAD_BYTES) throw new Error("Audit payload exceeds 16 KB");
+  if (Buffer.byteLength(stableStringify(payload), "utf8") > MAX_PAYLOAD_BYTES) {
+    throw new Error("Audit payload exceeds 16 KB");
+  }
+  return payload;
+}
 
-  const client: PoolClient = await pool.connect();
+/** Append one event inside a caller-owned transaction. */
+export async function appendAuditEventInTransaction(
+  client: PoolClient,
+  input: AppendAuditEventInput
+): Promise<{ id: string; sequence: string; eventDigest: string; occurredAt: string }> {
+  const payload = validateInput(input);
+  await client.query("SELECT pg_advisory_xact_lock(hashtextextended($1, 0))", [input.projectId]);
+
+  const latest = await client.query<{ sequence: string; event_digest: string }>(
+    "SELECT sequence::text, event_digest FROM audit_events WHERE project_id = $1 ORDER BY sequence DESC LIMIT 1",
+    [input.projectId]
+  );
+  const sequence = (BigInt(latest.rows[0]?.sequence ?? "0") + 1n).toString();
+  const previousEventDigest = latest.rows[0]?.event_digest ?? null;
+  const occurredAt = new Date().toISOString();
+
+  const event: CanonicalAuditEvent = {
+    id: randomUUID(),
+    projectId: input.projectId,
+    sequence,
+    actorSubjectId: input.actorSubjectId,
+    eventType: input.eventType,
+    resourceType: input.resourceType ?? null,
+    resourceId: input.resourceId ?? null,
+    correlationId: input.correlationId,
+    payload,
+    occurredAt,
+    previousEventDigest
+  };
+  const eventDigest = digestEvent(event);
+
+  await client.query(
+    `INSERT INTO audit_events
+     (id, project_id, sequence, actor_subject_id, event_type, resource_type, resource_id,
+      correlation_id, payload, previous_event_digest, event_digest, occurred_at)
+     VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9::jsonb, $10, $11, $12::timestamptz)`,
+    [
+      event.id, event.projectId, event.sequence, event.actorSubjectId, event.eventType,
+      event.resourceType, event.resourceId, event.correlationId, JSON.stringify(event.payload),
+      event.previousEventDigest, eventDigest, event.occurredAt
+    ]
+  );
+
+  return { id: event.id, sequence, eventDigest, occurredAt };
+}
+
+export async function appendAuditEvent(input: AppendAuditEventInput) {
+  const client = await pool.connect();
   try {
     await client.query("BEGIN");
-    await client.query("SELECT pg_advisory_xact_lock(hashtextextended($1, 0))", [input.projectId]);
-
-    const latest = await client.query<{ sequence: string; event_digest: string }>(
-      "SELECT sequence::text, event_digest FROM audit_events WHERE project_id = $1 ORDER BY sequence DESC LIMIT 1",
-      [input.projectId]
-    );
-    const sequence = (BigInt(latest.rows[0]?.sequence ?? "0") + 1n).toString();
-    const previousEventDigest = latest.rows[0]?.event_digest ?? null;
-    const occurredAt = new Date().toISOString();
-
-    const event: CanonicalAuditEvent = {
-      id: randomUUID(),
-      projectId: input.projectId,
-      sequence,
-      actorSubjectId: input.actorSubjectId,
-      eventType: input.eventType,
-      resourceType: input.resourceType ?? null,
-      resourceId: input.resourceId ?? null,
-      correlationId: input.correlationId,
-      payload,
-      occurredAt,
-      previousEventDigest
-    };
-    const eventDigest = digestEvent(event);
-
-    await client.query(
-      `INSERT INTO audit_events
-       (id, project_id, sequence, actor_subject_id, event_type, resource_type, resource_id,
-        correlation_id, payload, previous_event_digest, event_digest, occurred_at)
-       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9::jsonb, $10, $11, $12::timestamptz)`,
-      [
-        event.id, event.projectId, event.sequence, event.actorSubjectId, event.eventType,
-        event.resourceType, event.resourceId, event.correlationId, JSON.stringify(event.payload),
-        event.previousEventDigest, eventDigest, event.occurredAt
-      ]
-    );
-
+    const result = await appendAuditEventInTransaction(client, input);
     await client.query("COMMIT");
-    return { id: event.id, sequence, eventDigest, occurredAt };
+    return result;
   } catch (error) {
     await client.query("ROLLBACK");
     throw error;
