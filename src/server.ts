@@ -44,6 +44,29 @@ export function buildServer() {
     return { items: result.rows };
   });
 
+
+  app.get("/v1/projects/:projectId/work-items", { preHandler: authenticate }, async (request, reply) => {
+    const params = request.params as { projectId?: string };
+    const projectId = params.projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const result = await pool.query(
+      `SELECT wi.id, wi.project_id AS "projectId", wi.title, wi.description, wi.status,
+              wi.assigned_subject_id AS "assignedSubjectId", wi.created_by AS "createdBy",
+              wi.created_at AS "createdAt", wi.updated_at AS "updatedAt"
+       FROM work_items wi
+       INNER JOIN project_memberships pm ON pm.project_id = wi.project_id
+       WHERE wi.project_id = $1 AND pm.subject_id = $2 AND pm.status = 'active'
+       ORDER BY wi.created_at DESC
+       LIMIT 100`,
+      [projectId, subjectId]
+    );
+    return { items: result.rows };
+  });
+
   app.setErrorHandler((error, request, reply) => {
     request.log.error({ err: { name: error.name, code: (error as { code?: string }).code } }, "Request failed");
     if (reply.sent) return;
