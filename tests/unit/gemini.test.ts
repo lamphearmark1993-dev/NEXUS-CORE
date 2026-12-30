@@ -1,12 +1,10 @@
-import { beforeAll, describe, expect, it } from "vitest";
+import { describe, expect, it } from "vitest";
 
-beforeAll(() => {
-  process.env.NODE_ENV = "test";
-  process.env.OIDC_ISSUER_URL = "https://issuer.example.test/";
-  process.env.OIDC_AUDIENCE = "nexus-test";
-  process.env.OIDC_JWKS_URL = "https://issuer.example.test/.well-known/jwks.json";
-  process.env.DATABASE_URL = "postgresql://nexus_test:unused@127.0.0.1:5432/nexus_test";
-});
+process.env.NODE_ENV = "test";
+process.env.OIDC_ISSUER_URL = "https://issuer.example.test/";
+process.env.OIDC_AUDIENCE = "nexus-test";
+process.env.OIDC_JWKS_URL = "https://issuer.example.test/.well-known/jwks.json";
+process.env.DATABASE_URL = "postgresql://nexus_test:unused@127.0.0.1:5432/nexus_test";
 
 const { GeminiProvider } = await import("../../src/ai/gemini.js");
 
