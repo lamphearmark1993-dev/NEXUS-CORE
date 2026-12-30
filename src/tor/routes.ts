@@ -1,7 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 import type { PoolClient } from "pg";
-import { z } from "zod";
 import { authenticate } from "../auth.js";
 import { pool } from "../db.js";
 import { appendAuditEventInTransaction } from "../audit/audit.js";
