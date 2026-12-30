@@ -7,6 +7,7 @@ import { config } from "./config.js";
 import { authenticate } from "./auth.js";
 import { checkDatabase, pool } from "./db.js";
 import { appendAuditEventInTransaction, verifyProjectAuditChain } from "./audit/audit.js";
+import { digestApprovalAction, digestApprovalRequest, normalizeApprovalSummary } from "./approvals/approval-digest.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -155,6 +156,216 @@ export function buildServer() {
       return reply.code(200).send(workItem);
     } catch (error) {
       try { await client.query("ROLLBACK"); } catch { /* connection may already be aborted */ }
+      throw error;
+    } finally {
+      client.release();
+    }
+  });
+
+
+  app.post("/v1/projects/:projectId/approvals", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const idempotencyKey = request.headers["idempotency-key"];
+    if (typeof idempotencyKey !== "string" || idempotencyKey.length < 16 || idempotencyKey.length > 128) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Idempotency-Key header must contain 16 to 128 characters" } });
+    }
+    const schema = z.object({
+      actionType: z.string().trim().regex(/^[a-z][a-z0-9_.:-]{1,119}$/i),
+      actionSummary: z.record(z.string(), z.unknown()),
+      expiresAt: z.string().datetime()
+    }).strict();
+    const parsed = schema.safeParse(request.body);
+    if (!parsed.success) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Invalid approval proposal" } });
+    }
+    const expiresAt = new Date(parsed.data.expiresAt);
+    const now = Date.now();
+    if (expiresAt.getTime() < now + 60_000 || expiresAt.getTime() > now + 7 * 24 * 60 * 60 * 1000) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Approval expiry must be between one minute and seven days from now" } });
+    }
+
+    let actionSummary: Record<string, unknown>;
+    try {
+      actionSummary = normalizeApprovalSummary(parsed.data.actionSummary);
+    } catch {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Approval summary is invalid or contains sensitive fields" } });
+    }
+    const actionDigest = digestApprovalAction(parsed.data.actionType, actionSummary as never);
+    const canonicalExpiry = expiresAt.toISOString();
+    const requestDigest = digestApprovalRequest(parsed.data.actionType, actionSummary as never, canonicalExpiry);
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const client = await pool.connect();
+    try {
+      await client.query("BEGIN");
+      const membership = await client.query(
+        "SELECT role FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+        [projectId, subjectId]
+      );
+      if (membership.rowCount === 0) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+      }
+      const inserted = await client.query(
+        `INSERT INTO approval_requests
+          (id, project_id, requested_by, action_type, action_digest, action_summary, request_digest, idempotency_key, status, expires_at)
+         VALUES ($1,$2,$3,$4,$5,$6::jsonb,$7,$8,'pending',$9::timestamptz)
+         ON CONFLICT (project_id, requested_by, idempotency_key) DO NOTHING
+         RETURNING id, project_id AS "projectId", requested_by AS "requestedBy", action_type AS "actionType",
+                   action_digest AS "actionDigest", action_summary AS "actionSummary", status, expires_at AS "expiresAt", created_at AS "createdAt"`,
+        [randomUUID(), projectId, subjectId, parsed.data.actionType, actionDigest, JSON.stringify(actionSummary), requestDigest, idempotencyKey, canonicalExpiry]
+      );
+      if (inserted.rowCount === 0) {
+        const existing = await client.query(
+          `SELECT id, project_id AS "projectId", requested_by AS "requestedBy", action_type AS "actionType",
+                  action_digest AS "actionDigest", action_summary AS "actionSummary", status,
+                  expires_at AS "expiresAt", created_at AS "createdAt", request_digest AS "requestDigest"
+           FROM approval_requests WHERE project_id=$1 AND requested_by=$2 AND idempotency_key=$3 LIMIT 1`,
+          [projectId, subjectId, idempotencyKey]
+        );
+        if (existing.rowCount !== 1 || existing.rows[0].requestDigest !== requestDigest) {
+          await client.query("ROLLBACK");
+          return reply.code(409).send({ error: { code: "IDEMPOTENCY_CONFLICT", message: "Idempotency key was used for a different approval proposal" } });
+        }
+        const { requestDigest: _digest, ...approval } = existing.rows[0];
+        await client.query("COMMIT");
+        return reply.code(200).send(approval);
+      }
+      const approval = inserted.rows[0];
+      await appendAuditEventInTransaction(client, {
+        projectId, actorSubjectId: subjectId, eventType: "approval.requested",
+        correlationId: request.id, resourceType: "approval", resourceId: approval.id,
+        payload: { actionType: approval.actionType, actionDigest, expiresAt: canonicalExpiry }
+      });
+      await client.query("COMMIT");
+      return reply.code(202).send(approval);
+    } catch (error) {
+      try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
+      throw error;
+    } finally {
+      client.release();
+    }
+  });
+
+  app.get("/v1/projects/:projectId/approvals", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const membership = await pool.query(
+      "SELECT 1 FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+      [projectId, subjectId]
+    );
+    if (membership.rowCount === 0) return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+    const result = await pool.query(
+      `SELECT id, project_id AS "projectId", requested_by AS "requestedBy", action_type AS "actionType",
+              action_digest AS "actionDigest", action_summary AS "actionSummary", status,
+              expires_at AS "expiresAt", decided_by AS "decidedBy", decided_at AS "decidedAt",
+              decision, created_at AS "createdAt"
+       FROM approval_requests WHERE project_id=$1 ORDER BY created_at DESC LIMIT 100`,
+      [projectId]
+    );
+    return { items: result.rows };
+  });
+
+  app.post("/v1/projects/:projectId/approvals/:approvalId/decision", { preHandler: authenticate }, async (request, reply) => {
+    const params = request.params as { projectId?: string; approvalId?: string };
+    const projectId = params.projectId;
+    const approvalId = params.approvalId;
+    const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+    if (!projectId || !uuidPattern.test(projectId) || !approvalId || !uuidPattern.test(approvalId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Valid projectId and approvalId are required" } });
+    }
+    const idempotencyKey = request.headers["idempotency-key"];
+    if (typeof idempotencyKey !== "string" || idempotencyKey.length < 16 || idempotencyKey.length > 128) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Idempotency-Key header must contain 16 to 128 characters" } });
+    }
+    const schema = z.object({
+      decision: z.enum(["approve", "reject"]),
+      reviewedDigest: z.string().regex(/^[a-f0-9]{64}$/)
+    }).strict();
+    const parsed = schema.safeParse(request.body);
+    if (!parsed.success) return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A decision and reviewedDigest are required" } });
+
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const client = await pool.connect();
+    try {
+      await client.query("BEGIN");
+      const membership = await client.query(
+        "SELECT role FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+        [projectId, subjectId]
+      );
+      if (membership.rowCount === 0) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+      }
+      if (!["owner", "admin"].includes(membership.rows[0].role)) {
+        await client.query("ROLLBACK");
+        return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Approval decisions require project owner or admin" } });
+      }
+      const selected = await client.query(
+        `SELECT id, requested_by, action_type, action_digest, status, expires_at, decided_by, decided_at,
+                decision, decision_idempotency_key
+         FROM approval_requests WHERE id=$1 AND project_id=$2 FOR UPDATE`,
+        [approvalId, projectId]
+      );
+      if (selected.rowCount !== 1) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Approval request not found" } });
+      }
+      const approval = selected.rows[0];
+      if (approval.requested_by === subjectId) {
+        await client.query("ROLLBACK");
+        return reply.code(403).send({ error: { code: "SELF_APPROVAL_BLOCKED", message: "The requester cannot approve or reject their own action" } });
+      }
+      if (approval.action_digest !== parsed.data.reviewedDigest) {
+        await client.query("ROLLBACK");
+        return reply.code(409).send({ error: { code: "DIGEST_MISMATCH", message: "The reviewed action does not match the stored immutable action digest" } });
+      }
+      if (approval.status !== "pending") {
+        const sameRetry = approval.decided_by === subjectId &&
+          approval.decision_idempotency_key === idempotencyKey &&
+          approval.decision === parsed.data.decision;
+        if (sameRetry) {
+          await client.query("COMMIT");
+          return { id: approvalId, status: approval.status, decision: approval.decision, decidedAt: approval.decided_at };
+        }
+        await client.query("ROLLBACK");
+        return reply.code(409).send({ error: { code: "APPROVAL_ALREADY_DECIDED", message: "This approval request is no longer pending" } });
+      }
+      if (new Date(approval.expires_at).getTime() <= Date.now()) {
+        await client.query(
+          "UPDATE approval_requests SET status='expired', decided_at=now() WHERE id=$1 AND project_id=$2",
+          [approvalId, projectId]
+        );
+        await appendAuditEventInTransaction(client, {
+          projectId, actorSubjectId: subjectId, eventType: "approval.expired",
+          correlationId: request.id, resourceType: "approval", resourceId: approvalId,
+          payload: { actionType: approval.action_type, actionDigest: approval.action_digest }
+        });
+        await client.query("COMMIT");
+        return reply.code(409).send({ error: { code: "APPROVAL_EXPIRED", message: "The approval request has expired" } });
+      }
+      const status = parsed.data.decision === "approve" ? "approved" : "rejected";
+      const updated = await client.query(
+        `UPDATE approval_requests
+         SET status=$3, decided_by=$4, decided_at=now(), decision=$5, decision_idempotency_key=$6
+         WHERE id=$1 AND project_id=$2
+         RETURNING id, status, decision, decided_by AS "decidedBy", decided_at AS "decidedAt", action_digest AS "actionDigest"`,
+        [approvalId, projectId, status, subjectId, parsed.data.decision, idempotencyKey]
+      );
+      await appendAuditEventInTransaction(client, {
+        projectId, actorSubjectId: subjectId, eventType: `approval.${parsed.data.decision}d`,
+        correlationId: request.id, resourceType: "approval", resourceId: approvalId,
+        payload: { actionType: approval.action_type, actionDigest: approval.action_digest, decision: parsed.data.decision }
+      });
+      await client.query("COMMIT");
+      return updated.rows[0];
+    } catch (error) {
+      try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
       throw error;
     } finally {
       client.release();
