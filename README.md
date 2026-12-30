@@ -26,15 +26,22 @@ NEXUS CORE is the coordination and governance foundation for the NEXUS platform.
 
 | Workstream | Intended responsibility | Status |
 |---|---|---|
-| Identity and authentication | OIDC integration, WebAuthn/passkey support, session lifecycle | Planned |
-| Authorization | Server-enforced project-scoped roles and permissions | Planned |
-| Work records | Durable projects, tasks, assignments, and state transitions | Planned |
-| Approval queue | Human approval for gated actions, expiry, idempotency | Planned |
-| Audit history | Append-only event records and verifiable checkpoints | Planned |
-| API foundation | Versioned contracts, validation, error model | Planned |
+| Identity and authentication | OIDC JWT verification scaffold; identity provider and session lifecycle unconfigured | Partial implementation |
+| Authorization | Project membership checks and basic role enforcement on work-item creation | Partial implementation |
+| Work records | PostgreSQL schema plus project and work-item read/create endpoints | Initial implementation; DB tests pending |
+| Approval queue | Approval schema and API contract; runtime workflow not implemented | Design/schema only |
+| Audit history | Audit schema and policy; integrity service not implemented | Design/schema only |
+| API foundation | Fastify API, health checks, config validation, rate limits, OpenAPI draft | Initial implementation; CI pending |
+| AI provider adapters | Provider-neutral contract and Gemini SDK adapter; key not configured | Adapter implemented; not connected |
+| Google Workspace | Drive OAuth factory and least-privilege listing adapter; no user authorization | Adapter scaffold; not connected |
 | Owner dashboard | Visibility into work, approvals, and system state | Planned |
-| AI role separation | Executive, Moderator, and Secretary responsibilities with explicit boundaries | Planned |
-| Test and security validation | Unit, integration, authorization, and threat-based tests | Planned |
+| Android client | Android 16 / API 36 target | Planned; not device-tested |
+| Test and security validation | Gemini adapter input tests and CI typecheck/build/test workflow | Initial tests; CI result pending |
+
+
+## Current implementation snapshot
+
+The `feature/core-foundation` branch contains the first Fastify/TypeScript API, OIDC JWT verification, PostgreSQL connection pool, initial relational migration, project and work-item endpoints, idempotent work-item creation, Gemini provider adapter, Google Drive OAuth/client adapter, and an authenticated integration-status endpoint. These are source-code implementations, not evidence of a deployed service or a completed Google connection. See `docs/integrations/GOOGLE_WORKSPACE_STATUS.md` for the verified account findings and remaining setup.
 
 ## Governance and approval gates
 
