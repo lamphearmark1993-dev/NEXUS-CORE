@@ -33,7 +33,7 @@ NEXUS CORE is the coordination and governance foundation for the NEXUS platform.
 | Audit history | Audit schema and policy; integrity service not implemented | Design/schema only |
 | API foundation | Fastify API, health checks, config validation, rate limits, OpenAPI draft | Initial implementation; CI pending |
 | AI provider adapters | Provider-neutral contract and Gemini SDK adapter; key not configured | Adapter implemented; not connected |
-| Google Workspace | Drive OAuth factory and least-privilege listing adapter; no user authorization | Adapter scaffold; not connected |
+| Google Workspace | Drive, Docs, and Sheets read adapters with per-file OAuth scope; no user authorization | Adapters scaffolded; not connected |
 | Owner dashboard | Visibility into work, approvals, and system state | Planned |
 | Android client | Android 16 / API 36 target | Planned; not device-tested |
 | Test and security validation | Gemini adapter input tests and CI typecheck/build/test workflow | Initial tests; CI result pending |
@@ -41,7 +41,7 @@ NEXUS CORE is the coordination and governance foundation for the NEXUS platform.
 
 ## Current implementation snapshot
 
-The `feature/core-foundation` branch contains the first Fastify/TypeScript API, OIDC JWT verification, PostgreSQL connection pool, initial relational migration, project and work-item endpoints, idempotent work-item creation, Gemini provider adapter, Google Drive OAuth/client adapter, and an authenticated integration-status endpoint. These are source-code implementations, not evidence of a deployed service or a completed Google connection. See `docs/integrations/GOOGLE_WORKSPACE_STATUS.md` for the verified account findings and remaining setup.
+The `feature/core-foundation` branch contains the first Fastify/TypeScript API, OIDC JWT verification, PostgreSQL connection pool, initial relational migration, project and work-item endpoints, idempotent work-item creation, Gemini provider adapter, Google Drive/Docs/Sheets OAuth/client adapters, and an authenticated integration-status endpoint. These are source-code implementations, not evidence of a deployed service or a completed Google connection. See `docs/integrations/GOOGLE_WORKSPACE_STATUS.md` for the verified account findings and remaining setup.
 
 ## Governance and approval gates
 
