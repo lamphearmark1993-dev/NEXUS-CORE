@@ -294,6 +294,28 @@ export function buildServer() {
     }
   });
 
+
+  app.get("/v1/projects/:projectId/quantum/simulations", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const membership = await pool.query(
+      "SELECT 1 FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+      [projectId, subjectId]
+    );
+    if (membership.rowCount === 0) return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Workspace not found" } });
+    const result = await pool.query(
+      `SELECT id, project_id AS "projectId", compute_environment_id AS "computeEnvironmentId",
+              qubits, gate_count AS "gateCount", shots, circuit_digest AS "circuitDigest",
+              result_summary AS "result", created_at AS "createdAt"
+       FROM quantum_simulations WHERE project_id=$1 ORDER BY created_at DESC LIMIT 50`,
+      [projectId]
+    );
+    return { items: result.rows };
+  });
+
   app.post("/v1/projects/:projectId/quantum/simulations", {
     preHandler: authenticate,
     config: { rateLimit: { max: 5, timeWindow: "1 minute" } }
@@ -318,6 +340,7 @@ export function buildServer() {
     ] as const;
     const schema = z.object({
       qubits: z.number().int().min(1).max(20),
+      computeEnvironmentId: z.string().uuid().optional(),
       gates: z.array(z.discriminatedUnion("gate", gateSchemas)).max(64),
       shots: z.number().int().min(1).max(10_000).optional()
     }).strict();
@@ -336,6 +359,23 @@ export function buildServer() {
         await client.query("ROLLBACK");
         return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Workspace not found" } });
       }
+      let computeEnvironmentId: string | null = null;
+      if (parsed.data.computeEnvironmentId) {
+        const environment = await client.query(
+          "SELECT kind, specification FROM compute_environments WHERE id=$1 AND project_id=$2 LIMIT 1",
+          [parsed.data.computeEnvironmentId, projectId]
+        );
+        if (environment.rowCount !== 1 || environment.rows[0].kind !== "quantum_simulator") {
+          await client.query("ROLLBACK");
+          return reply.code(404).send({ error: { code: "QUANTUM_ENVIRONMENT_NOT_FOUND", message: "Quantum simulator environment not found in this workspace" } });
+        }
+        const capacity = environment.rows[0].specification?.quantum?.maxQubits;
+        if (!Number.isInteger(capacity) || parsed.data.qubits > capacity) {
+          await client.query("ROLLBACK");
+          return reply.code(400).send({ error: { code: "QUBIT_CAPACITY_EXCEEDED", message: "Circuit exceeds this virtual quantum computer's configured qubit capacity" } });
+        }
+        computeEnvironmentId = parsed.data.computeEnvironmentId;
+      }
       let result;
       try {
         result = simulateQuantumCircuit({ qubits: parsed.data.qubits, gates: parsed.data.gates as QuantumGate[], ...(parsed.data.shots === undefined ? {} : { shots: parsed.data.shots }) });
@@ -344,18 +384,18 @@ export function buildServer() {
         const message = error instanceof Error ? error.message : "Quantum simulation rejected";
         return reply.code(400).send({ error: { code: "SIMULATION_REJECTED", message } });
       }
-      const circuitDigest = createHash("sha256").update(JSON.stringify(parsed.data)).digest("hex");
+      const circuitDigest = createHash("sha256").update(JSON.stringify({ ...parsed.data, computeEnvironmentId })).digest("hex");
       const simulationId = randomUUID();
       await client.query(
         `INSERT INTO quantum_simulations
-         (id,project_id,created_by,qubits,gate_count,shots,circuit_digest,result_summary)
-         VALUES ($1,$2,$3,$4,$5,$6,$7,$8::jsonb)`,
-        [simulationId, projectId, subjectId, result.qubits, result.gateCount, result.shots, circuitDigest, JSON.stringify(result)]
+         (id,project_id,compute_environment_id,created_by,qubits,gate_count,shots,circuit_digest,result_summary)
+         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9::jsonb)`,
+        [simulationId, projectId, computeEnvironmentId, subjectId, result.qubits, result.gateCount, result.shots, circuitDigest, JSON.stringify(result)]
       );
       await appendAuditEventInTransaction(client, {
         projectId, actorSubjectId: subjectId, eventType: "quantum.simulation.completed",
         correlationId: request.id, resourceType: "quantum_simulation", resourceId: simulationId,
-        payload: { qubits: result.qubits, gateCount: result.gateCount, shots: result.shots, circuitDigest, simulator: result.simulator }
+        payload: { qubits: result.qubits, gateCount: result.gateCount, shots: result.shots, circuitDigest, simulator: result.simulator, computeEnvironmentId }
       });
       await client.query("COMMIT");
       return reply.code(201).send({ id: simulationId, circuitDigest, ...result });
