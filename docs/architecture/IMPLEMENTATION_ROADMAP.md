@@ -237,3 +237,14 @@
 - [Outstanding] Build secret vault integration and trusted agent command claiming/lease/ack protocol.
 - [Outstanding] Build Android VpnService client and native WireGuard tunnel lifecycle, then server provisioning and handshake verification.
 - [Outstanding] Add platform-specific adapters for Windows/Linux/macOS and provider integrations.
+
+
+## Phase 8.15 — Science & Astronomy Studio and NEXUS Media Center
+
+- [Implemented in branch] Added architecture for AI-assisted astronomy, astrophysics, heliophysics, planetary science, orbital mechanics, Earth observation, radio astronomy, and scientific software development.
+- [Implemented in branch] Catalogued candidate upstream projects including Astropy, SunPy, Skyfield, SpiceyPy, REBOUND, Stellarium, OpenSpace, astrometry.net, SciPy, Jupyter, OpenHands, Langfuse, and promptfoo. All remain pending immutable-revision, license, dependency, security, and sandbox review.
+- [Implemented in branch] Added strict contracts for human-approved science projects and offline-by-default sandbox jobs.
+- [Implemented in branch] Added media-source, item-level film-rights, search, and user-confirmed playback contracts. Rights-unverified sources cannot be enabled as recommended free content.
+- [Outstanding] Implement science data connectors, notebook/simulation workers, visualizations, and artifact provenance.
+- [Outstanding] Implement full-screen TV/radio/film client, authorized M3U/XMLTV and tuner adapters, radio directory integration, and film catalog connectors.
+- [Current limit] No science tools have been cloned or integrated; no satellite tuner, TV/radio playback, or movie catalog is operational.
