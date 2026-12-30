@@ -284,3 +284,13 @@
 - [Outstanding] Add official MCP registry ingestion, GitHub metadata/release/license adapters, SPDX extraction, SBOM, scanners and isolated sandbox evaluation.
 - [Outstanding] Build plugin discovery, comparison, approval and disable UI; add approved adapter runtime and scheduled upstream monitoring.
 - [Boundary] No candidate has been cloned, installed, connected or approved by this catalogue. External code and side effects remain blocked until all gates are passed.
+
+
+## Phase 8.19 — MCP Plugin Gateway Policy Foundation
+
+- [Implemented in branch] Added MCP server registration and tool descriptor Zod contracts for STDIO and HTTPS transports.
+- [Implemented in branch] Added deny-by-default tool invocation policy: server approval, exact granted scopes, and explicit human approval for side effects.
+- [Implemented in branch] Added authenticated plugin catalogue and policy-preview API routes and registered them in the Fastify server.
+- [Implemented in branch] Added unit tests for transport validation, immutable revisions, scopes, unapproved servers and side-effect approval.
+- [Outstanding] Persistent server registry, credential vault, isolated process/container launcher, remote transport/session management, tool execution, audit persistence, egress enforcement, timeouts and output sanitization.
+- [Boundary] No MCP server is launched or connected by these changes; no plugin is installed or given account access.
