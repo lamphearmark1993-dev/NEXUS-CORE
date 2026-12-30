@@ -99,3 +99,15 @@ Privacy and safety:
 ## Current implementation status
 
 The current code adds validation contracts and tests for VPN profiles/toggles, isolated Developer Lab configuration, casting targets, and protected cast sessions. This is a contract foundation only. There is not yet a VPN daemon/client integration, provider authentication, key provisioning, tunnel state service, device discovery, Cast SDK, AirPlay/Miracast implementation, or receiver application. No VPN or casting connection is currently active.
+
+## VPN control-plane implementation
+
+The first server-side control-plane foundation is now present:
+
+- `GET /v1/projects/:projectId/vpn/profiles` lists project-owned profile metadata. Secret references are never returned.
+- `POST /v1/projects/:projectId/vpn/profiles` creates a profile, always initially disconnected and disabled regardless of client-supplied enabled flags.
+- `POST /v1/projects/:projectId/vpn/profiles/:profileId/connection-requests` queues an idempotent request to enable or disable a profile. It returns HTTP 202 and the last observed actual state; it does not claim the tunnel changed.
+- `database/migrations/007_vpn_control_plane.sql` stores profiles and connection requests with project-scoped foreign keys and queue indexes.
+- All writes use project membership locks and audit events. Custom configurations must point to a `vault://` secret reference; raw private keys/configuration are not accepted by these APIs.
+
+A trusted device agent is still required to claim queued commands, retrieve authorized secrets from the vault, invoke Android VpnService or a platform tunnel manager, and report verified OS tunnel state. No such worker or secret vault integration exists yet. The queue is therefore an intent/control-plane record, not a live VPN controller.
