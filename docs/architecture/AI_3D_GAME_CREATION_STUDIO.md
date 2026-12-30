@@ -192,6 +192,18 @@ These are proposed routes; they are not implemented by this specification.
 
 All routes require authentication, project membership, schema validation, idempotency for writes, resource limits, audit events, and policy evaluation. Provider credentials must be held in a server-side secret vault, never returned to clients.
 
+## Initial implementation status
+
+The current feature branch contains:
+- Zod contracts for creative briefs, job requests, engine identifiers, lifecycle states, and bounded asset metadata.
+- Project-scoped brief create/list APIs and job create/list/detail APIs. Job writes validate membership, optional brief ownership, idempotency, request digests, bounded retry settings, and append audit events in the same transaction.
+- Migration `003_creative_studio.sql` for creative briefs/jobs/assets, provider and engine connection status, artifacts, and QA run metadata.
+- OpenAPI paths and request schemas for the initial brief/job endpoints.
+- Unit tests for brief/job validation and Meshy adapter behavior.
+- A server-side Meshy API v2 client for text-to-3D task creation and task polling, using bounded model/format options, response validation, request timeouts, and sanitized provider errors. Meshy credential configuration is optional and integration status reports configured-but-not-connected rather than connected.
+
+**Not yet implemented or verified:** database migration execution, passing CI, background job workers, approval-aware provider billing, Meshy API key configuration, live provider calls, downloaded artifact storage, asset validation workers, Blender execution, Unity/Unreal connections, UI, and runtime game builds. The Meshy client must only be invoked by a worker after cost and data-use policy checks and any required human approval.
+
 ## Phased implementation
 
 ### Phase A — Contracts and foundation
