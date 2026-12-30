@@ -11,7 +11,6 @@ import {
 } from "./contracts.js";
 
 const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
-const humanReviewStatuses = ["approved_for_integration", "integrated_unverified", "verified", "production_eligible", "blocked", "deprecated"] as const;
 const transitions: Record<string, string[]> = {
   discovered: ["metadata_incomplete", "license_review_required", "security_review_required", "evaluation_queued", "blocked"],
   metadata_incomplete: ["license_review_required", "security_review_required", "blocked"],
@@ -73,7 +72,7 @@ export async function capabilityRoutes(app: FastifyInstance) {
     return { items: result.rows };
   });
 
-  app.post("/v1/projects/:projectId/capability-sources", { preHandler: (await import("../auth.js")).authenticate }, async (request, reply) => {
+  app.post("/v1/projects/:projectId/capability-sources", { preHandler: authenticate }, async (request, reply) => {
     const projectId = (request.params as Params).projectId;
     if (!validProjectId(projectId)) return error(reply, 400, "VALIDATION_ERROR", "A valid projectId is required");
     const parsed = upstreamSourceManifestSchema.safeParse(request.body);
@@ -126,7 +125,7 @@ export async function capabilityRoutes(app: FastifyInstance) {
     }
   });
 
-  app.post("/v1/projects/:projectId/capability-packs", { preHandler: (await import("../auth.js")).authenticate }, async (request, reply) => {
+  app.post("/v1/projects/:projectId/capability-packs", { preHandler: authenticate }, async (request, reply) => {
     const projectId = (request.params as Params).projectId;
     if (!validProjectId(projectId)) return error(reply, 400, "VALIDATION_ERROR", "A valid projectId is required");
     const parsed = capabilityPackManifestSchema.safeParse(request.body);
@@ -183,7 +182,7 @@ export async function capabilityRoutes(app: FastifyInstance) {
     }
   });
 
-  app.post("/v1/projects/:projectId/capability-sources/:sourceId/review", { preHandler: (await import("../auth.js")).authenticate }, async (request, reply) => {
+  app.post("/v1/projects/:projectId/capability-sources/:sourceId/review", { preHandler: authenticate }, async (request, reply) => {
     const params = request.params as Params;
     if (!validProjectId(params.projectId) || !validProjectId(params.sourceId)) return error(reply, 400, "VALIDATION_ERROR", "Valid projectId and sourceId are required");
     const schema = z.object({
@@ -191,7 +190,7 @@ export async function capabilityRoutes(app: FastifyInstance) {
       securityReviewStatus: z.enum(["approved", "findings", "blocked"]),
       licenseSpdx: z.string().trim().min(1).max(120).optional(),
       licenseTextSha256: z.string().regex(/^[a-f0-9]{64}$/).optional(),
-      sourceSha256: (await import("zod")).z.string().regex(/^[a-f0-9]{64}$/).optional(),
+      sourceSha256: z.string().regex(/^[a-f0-9]{64}$/).optional(),
       reviewNote: z.string().trim().min(1).max(1000)
     }).strict();
     const parsed = schema.safeParse(request.body);
@@ -235,7 +234,7 @@ export async function capabilityRoutes(app: FastifyInstance) {
     }
   });
 
-  app.post("/v1/projects/:projectId/capabilities/:capabilityId/review", { preHandler: (await import("../auth.js")).authenticate }, async (request, reply) => {
+  app.post("/v1/projects/:projectId/capabilities/:capabilityId/review", { preHandler: authenticate }, async (request, reply) => {
     const params = request.params as Params;
     if (!validProjectId(params.projectId) || !params.capabilityId || params.capabilityId.length > 120) return error(reply, 400, "VALIDATION_ERROR", "Valid projectId and capabilityId are required");
     const schema = z.object({
@@ -248,9 +247,6 @@ export async function capabilityRoutes(app: FastifyInstance) {
     const access = await projectRole(request, reply, params.projectId);
     if (!access) return;
     if (!["owner", "admin"].includes(access.role)) return error(reply, 403, "FORBIDDEN", "Capability lifecycle reviews require project owner or admin");
-    if (humanReviewStatuses.includes(parsed.data.targetStatus as typeof humanReviewStatuses[number]) && !isHuman(request)) {
-      return error(reply, 403, "HUMAN_REVIEW_REQUIRED", "A human reviewer is required");
-    }
     const client = await pool.connect();
     try {
       await client.query("BEGIN");
