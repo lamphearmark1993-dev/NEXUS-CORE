@@ -32,7 +32,7 @@ A Google AI subscription and its storage allowance do not automatically grant a 
 
 - Provider-neutral AI text-generation contract.
 - Server-side Gemini adapter using the official `@google/genai` SDK.
-- Model selection through `GEMINI_MODEL`; initial default is configurable and uses a preview model identifier.
+- Model selection is explicit through `GEMINI_MODEL`; no model is silently selected because availability and quotas can change.
 - API key loaded only from server environment configuration.
 - Google OAuth client factory.
 - Google Drive file-list adapter using the narrow `drive.file` scope.
