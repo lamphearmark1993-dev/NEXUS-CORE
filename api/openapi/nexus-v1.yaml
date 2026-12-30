@@ -189,14 +189,18 @@ paths:
           application/json:
             schema:
               type: object
-              required: [decision]
+              required: [decision, reviewedDigest]
+              additionalProperties: false
               properties:
                 decision:
                   type: string
                   enum: [approve, reject]
                 reviewedDigest:
                   type: string
-                  description: Must match the immutable stored action digest.
+                  minLength: 64
+                  maxLength: 64
+                  pattern: "^[a-f0-9]{64}$"
+                  description: Must match the immutable project-scoped action digest.
       responses:
         "200":
           description: Decision recorded; execution is a separately controlled step
