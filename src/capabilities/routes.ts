@@ -1,5 +1,6 @@
 import { randomUUID } from "node:crypto";
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
+import type { PoolClient } from "pg";
 import { z } from "zod";
 import { authenticate } from "../auth.js";
 import { pool } from "../db.js";
@@ -42,6 +43,13 @@ async function projectRole(request: FastifyRequest, reply: FastifyReply, project
   return { role: result.rows[0].role as string, subjectId };
 }
 
+async function lockProjectMembership(client: PoolClient, projectId: string, subjectId: string): Promise<string | null> {
+  const result = await client.query<{ role: string }>(
+    "SELECT role FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' FOR SHARE",
+    [projectId, subjectId]
+  );
+  return result.rows[0]?.role ?? null;
+}
 function validProjectId(value: unknown): value is string {
   return typeof value === "string" && uuidPattern.test(value);
 }
@@ -83,6 +91,9 @@ export async function capabilityRoutes(app: FastifyInstance) {
     const client = await pool.connect();
     try {
       await client.query("BEGIN");
+      const lockedRole = await lockProjectMembership(client, projectId, access.subjectId);
+      if (!lockedRole) { await client.query("ROLLBACK"); return error(reply, 404, "NOT_FOUND", "Project not found"); }
+      if (!["owner", "admin", "member"].includes(lockedRole)) { await client.query("ROLLBACK"); return error(reply, 403, "FORBIDDEN", "Insufficient project permissions"); }
       const inserted = await client.query(
         `INSERT INTO upstream_sources
           (id, project_id, canonical_url, hosting_platform, repository_name, immutable_revision,
@@ -139,6 +150,9 @@ export async function capabilityRoutes(app: FastifyInstance) {
     const client = await pool.connect();
     try {
       await client.query("BEGIN");
+      const lockedRole = await lockProjectMembership(client, projectId, access.subjectId);
+      if (!lockedRole) { await client.query("ROLLBACK"); return error(reply, 404, "NOT_FOUND", "Project not found"); }
+      if (!["owner", "admin", "member"].includes(lockedRole)) { await client.query("ROLLBACK"); return error(reply, 403, "FORBIDDEN", "Insufficient project permissions"); }
       const id = randomUUID();
       const inserted = await client.query(
         `INSERT INTO capability_packs
@@ -205,6 +219,9 @@ export async function capabilityRoutes(app: FastifyInstance) {
     const client = await pool.connect();
     try {
       await client.query("BEGIN");
+      const lockedRole = await lockProjectMembership(client, params.projectId, access.subjectId);
+      if (!lockedRole) { await client.query("ROLLBACK"); return error(reply, 404, "NOT_FOUND", "Project not found"); }
+      if (!["owner", "admin"].includes(lockedRole)) { await client.query("ROLLBACK"); return error(reply, 403, "FORBIDDEN", "Source reviews require project owner or admin"); }
       const updated = await client.query(
         `UPDATE upstream_sources SET license_review_status=$3, security_review_status=$4,
            license_spdx=COALESCE($5,license_spdx), license_text_sha256=COALESCE($6,license_text_sha256),
@@ -250,6 +267,9 @@ export async function capabilityRoutes(app: FastifyInstance) {
     const client = await pool.connect();
     try {
       await client.query("BEGIN");
+      const lockedRole = await lockProjectMembership(client, params.projectId, access.subjectId);
+      if (!lockedRole) { await client.query("ROLLBACK"); return error(reply, 404, "NOT_FOUND", "Project not found"); }
+      if (!["owner", "admin"].includes(lockedRole)) { await client.query("ROLLBACK"); return error(reply, 403, "FORBIDDEN", "Capability lifecycle reviews require project owner or admin"); }
       const selected = await client.query(
         `SELECT id, capability_id, lifecycle_status, integration_mode, sbom_sha256
          FROM capability_packs WHERE project_id=$1 AND capability_id=$2 FOR UPDATE`,
