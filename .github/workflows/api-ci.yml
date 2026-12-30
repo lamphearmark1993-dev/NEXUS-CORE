@@ -5,6 +5,8 @@ on:
     branches: [main, develop]
     paths:
       - "src/**"
+      - "tests/**"
+      - "database/**"
       - "package.json"
       - "tsconfig.json"
       - ".github/workflows/api-ci.yml"
