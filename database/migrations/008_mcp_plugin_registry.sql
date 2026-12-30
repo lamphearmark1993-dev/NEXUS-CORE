@@ -11,7 +11,7 @@ CREATE TABLE IF NOT EXISTS mcp_servers (
  publisher text NOT NULL,
  pinned_revision text NOT NULL CHECK (pinned_revision ~ '^([a-f0-9]{40}|[a-f0-9]{64})$'),
  network_hosts jsonb NOT NULL DEFAULT '[]'::jsonb CHECK (jsonb_typeof(network_hosts)='array'),
- allowed_scopes jsonb NOT NULL DEFAULT '[]'::jsonb CHECK (jsonb_typeof(allowed_scopes)='array'),
+ requested_scopes jsonb NOT NULL DEFAULT '[]'::jsonb CHECK (jsonb_typeof(allowed_scopes)='array'),
  review_status text NOT NULL DEFAULT 'pending' CHECK (review_status IN ('pending','approved','rejected','disabled')),
  license_spdx text,
  license_text_sha256 char(64) CHECK (license_text_sha256 IS NULL OR license_text_sha256 ~ '^[a-f0-9]{64}$'),
