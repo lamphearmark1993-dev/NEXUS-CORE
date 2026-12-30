@@ -61,7 +61,8 @@ CREATE INDEX IF NOT EXISTS approval_requests_pending_idx ON approval_requests(pr
 
 CREATE TABLE IF NOT EXISTS audit_events (
   id UUID PRIMARY KEY,
-  project_id UUID NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+  project_id UUID NOT NULL REFERENCES projects(id) ON DELETE RESTRICT,
+  sequence BIGINT NOT NULL CHECK (sequence > 0),
   actor_subject_id TEXT NOT NULL,
   event_type TEXT NOT NULL,
   resource_type TEXT,
@@ -73,6 +74,24 @@ CREATE TABLE IF NOT EXISTS audit_events (
   occurred_at TIMESTAMPTZ NOT NULL DEFAULT now()
 );
 CREATE INDEX IF NOT EXISTS audit_events_project_time_idx ON audit_events(project_id, occurred_at);
+CREATE UNIQUE INDEX IF NOT EXISTS audit_events_project_sequence_idx ON audit_events(project_id, sequence);
+
+-- Prevent ordinary application sessions from editing or deleting audit rows.
+CREATE OR REPLACE FUNCTION nexus_reject_audit_mutation() RETURNS trigger AS $
+BEGIN
+  RAISE EXCEPTION 'audit_events is append-only';
+END;
+$ LANGUAGE plpgsql;
+
+DROP TRIGGER IF EXISTS audit_events_no_update ON audit_events;
+CREATE TRIGGER audit_events_no_update
+  BEFORE UPDATE ON audit_events
+  FOR EACH ROW EXECUTE FUNCTION nexus_reject_audit_mutation();
+
+DROP TRIGGER IF EXISTS audit_events_no_delete ON audit_events;
+CREATE TRIGGER audit_events_no_delete
+  BEFORE DELETE ON audit_events
+  FOR EACH ROW EXECUTE FUNCTION nexus_reject_audit_mutation();
 
 COMMIT;
 ),
