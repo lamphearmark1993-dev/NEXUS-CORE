@@ -140,3 +140,13 @@ NEXUS is also being architected to create and maintain operating systems and OS 
 Architecture: `docs/architecture/OPERATING_SYSTEM_STUDIO.md`
 
 **Status:** Architecture only. No OS image build, boot test, hardware validation, or upstream repository import is claimed as complete.
+
+## Capability Harvest and NEXUS AI Control Plane
+
+NEXUS is being designed to discover and evaluate reusable engineering capabilities across public repositories and authorized vendor ecosystems. Candidate domains include AI agents and model routing, retrieval and knowledge systems, software engineering, OS and console development, creative pipelines, automation, security, analytics, and infrastructure.
+
+External projects are not blindly copied. Each capability must pass source provenance, license, security, dependency, sandbox, benchmark, and integration review. AI tools operate under external least-privilege policy enforcement and human approval for sensitive actions.
+
+Architecture: `docs/architecture/CAPABILITY_HARVEST_AND_INTEGRATION_FRAMEWORK.md`
+
+**Status:** Architecture and candidate reference catalog only. No blanket repository import or full capability integration is claimed.
