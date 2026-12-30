@@ -1,4 +1,6 @@
 import Fastify from "fastify";
+import { createHash, randomUUID } from "node:crypto";
+import { z } from "zod";
 import helmet from "@fastify/helmet";
 import rateLimit from "@fastify/rate-limit";
 import { config } from "./config.js";
@@ -65,6 +67,73 @@ export function buildServer() {
       [projectId, subjectId]
     );
     return { items: result.rows };
+  });
+
+
+  app.post("/v1/projects/:projectId/work-items", { preHandler: authenticate }, async (request, reply) => {
+    const params = request.params as { projectId?: string };
+    const projectId = params.projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+
+    const idempotencyKey = request.headers["idempotency-key"];
+    if (typeof idempotencyKey !== "string" || idempotencyKey.length < 16 || idempotencyKey.length > 128) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Idempotency-Key header must contain 16 to 128 characters" } });
+    }
+
+    const inputSchema = z.object({
+      title: z.string().trim().min(1).max(200),
+      description: z.string().max(10_000).optional()
+    }).strict();
+    const parsed = inputSchema.safeParse(request.body);
+    if (!parsed.success) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Invalid work item payload" } });
+    }
+
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const membership = await pool.query(
+      `SELECT role FROM project_memberships
+       WHERE project_id = $1 AND subject_id = $2 AND status = 'active'
+       LIMIT 1`,
+      [projectId, subjectId]
+    );
+    if (membership.rowCount === 0) {
+      return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+    }
+    if (!["owner", "admin", "member"].includes(membership.rows[0].role)) {
+      return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Insufficient project permissions" } });
+    }
+
+    const requestDigest = createHash("sha256").update(JSON.stringify(parsed.data)).digest("hex");
+    const inserted = await pool.query(
+      `INSERT INTO work_items
+         (id, project_id, title, description, status, created_by, idempotency_key, request_digest)
+       VALUES ($1, $2, $3, $4, 'queued', $5, $6, $7)
+       ON CONFLICT (project_id, created_by, idempotency_key) DO NOTHING
+       RETURNING id, project_id AS "projectId", title, description, status,
+                 created_by AS "createdBy", created_at AS "createdAt", updated_at AS "updatedAt"`,
+      [randomUUID(), projectId, parsed.data.title, parsed.data.description ?? null, subjectId, idempotencyKey, requestDigest]
+    );
+
+    if (inserted.rowCount === 1) {
+      return reply.code(201).send(inserted.rows[0]);
+    }
+
+    const existing = await pool.query(
+      `SELECT id, project_id AS "projectId", title, description, status,
+              created_by AS "createdBy", created_at AS "createdAt", updated_at AS "updatedAt",
+              request_digest AS "requestDigest"
+       FROM work_items
+       WHERE project_id = $1 AND created_by = $2 AND idempotency_key = $3
+       LIMIT 1`,
+      [projectId, subjectId, idempotencyKey]
+    );
+    if (existing.rowCount !== 1 || existing.rows[0].requestDigest !== requestDigest) {
+      return reply.code(409).send({ error: { code: "IDEMPOTENCY_CONFLICT", message: "Idempotency key was already used with a different request" } });
+    }
+    const { requestDigest: _digest, ...workItem } = existing.rows[0];
+    return reply.code(200).send(workItem);
   });
 
   app.setErrorHandler((error, request, reply) => {
