@@ -192,3 +192,15 @@
 - [Outstanding] Execute migration in a disposable test database and run typecheck, unit tests, and integration tests.
 - [Outstanding] Add curated candidate source records only after exact upstream revision and license metadata are verified.
 - **Current limit:** source intake and capability registry are not yet connected to a repository cloning/evaluation worker; no external code is fetched or executed by this registry foundation.
+
+
+## Phase 8.12 — Capability Registry API
+
+- [Implemented in branch] Registered authenticated project-scoped capability routes for source listing/registration, capability listing/registration, human source review, and capability lifecycle review.
+- [Implemented in branch] Enforced project membership locks during mutations, owner/admin restrictions for review actions, immutable source revision requirements, and audit events.
+- [Implemented in branch] Added composite project-scoped foreign keys so capability packs cannot reference upstream sources belonging to another project.
+- [Implemented in branch] New source submissions are always persisted as pending review, regardless of approval claims in the submitted manifest.
+- [Outstanding] Implement evidence ingestion from a trusted isolated evaluator; do not accept client-submitted claims as proof of a successful build or security scan.
+- [Outstanding] Implement isolated repository acquisition and evaluation workers, with pinned revisions, egress allowlists, quotas, SBOM generation, license/security scanning, and reproducible artifacts.
+- [Outstanding] Run database migrations and automated tests in CI; the repository currently has no confirmed CI workflow result for this work.
+- **Current limit:** the registry API does not clone or execute external repositories and cannot mark a capability verified without stored evidence.
