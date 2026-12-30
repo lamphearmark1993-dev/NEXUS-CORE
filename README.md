@@ -169,3 +169,6 @@ NEXUS CORE includes a project-scoped curated directory for public Tor v3 onion w
 ### VPN Studio, Developer Lab, and AI Casting
 
 NEXUS CORE now defines typed contracts for user-managed VPN profiles (WireGuard/OpenVPN and supported provider adapters), explicit connection toggles, isolated developer experiments, and paired casting sessions for Google Cast, Miracast, AirPlay, DLNA, and a NEXUS Web Receiver. These are architecture/contracts only: no VPN tunnel or casting session is currently operational. See `docs/architecture/VPN_STUDIO_AND_DEVICE_CASTING.md`.
+
+
+The VPN Studio foundation now includes authenticated, project-scoped VPN profile APIs and queued connection-intent records. Profiles start disconnected; enable/disable requests are not reported as connected until a trusted device agent verifies native tunnel state. See `docs/architecture/VPN_STUDIO_AND_DEVICE_CASTING.md`.
