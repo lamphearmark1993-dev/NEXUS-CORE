@@ -203,6 +203,16 @@ paths:
   /v1/projects/{projectId}/quantum/simulations:
     parameters:
       - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List recent quantum simulation summaries for a workspace
+      operationId: listQuantumSimulations
+      responses:
+        "200":
+          description: Recent simulation summaries and measurement outcomes
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Workspace not found
     post:
       summary: Run a bounded quantum circuit on the classical NEXUS state-vector simulator
       operationId: runQuantumSimulation
@@ -219,6 +229,10 @@ paths:
                   type: integer
                   minimum: 1
                   maximum: 20
+                computeEnvironmentId:
+                  type: string
+                  format: uuid
+                  description: Optional workspace quantum-simulator environment generated through the compute-environments endpoint.
                 shots:
                   type: integer
                   minimum: 1
