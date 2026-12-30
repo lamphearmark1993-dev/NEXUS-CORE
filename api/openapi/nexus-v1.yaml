@@ -3,7 +3,7 @@ info:
   title: NEXUS CORE API
   version: 1.0.0-draft
   description: >
-    Draft contract only. No running API or configured identity provider is implied.
+    Initial API implementation exists on a feature branch; deployment and identity-provider configuration are not verified.
 servers:
   - url: https://api.example.invalid
     description: Placeholder; replace after environment selection.
@@ -21,6 +21,20 @@ paths:
             application/json:
               schema:
                 $ref: "#/components/schemas/SubjectContext"
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+  /v1/integrations/status:
+    get:
+      summary: Return non-secret integration configuration status
+      operationId: getIntegrationStatus
+      responses:
+        "200":
+          description: Provider and Workspace configuration state; does not imply live authorization
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: true
         "401":
           $ref: "#/components/responses/Unauthenticated"
   /v1/projects:
