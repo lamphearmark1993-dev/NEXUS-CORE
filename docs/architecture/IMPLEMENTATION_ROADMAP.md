@@ -132,3 +132,16 @@
 - Validate GPU/compute quotas, provider outage behavior, data retention, asset rights, and cost controls.
 
 **Exit evidence:** Signed release checklist and explicit owner authorization.
+
+
+## Phase 8.7 — 2D, retro consoles, and authorized game recreation
+
+- [Architecture added] Added `docs/architecture/2D_RETRO_CONSOLE_GAME_STUDIO.md` defining 2D game production, an extensible engine registry, SNES/N64 homebrew workflows, and rights-aware remake/port/clean-room compatibility workflows.
+- [Outstanding] Extend creative contracts with 2D genres, asset types, target platform/console, engine adapter, input model, build profile, and rights/provenance declarations.
+- [Outstanding] Implement 2D asset import, sprite slicing/atlas packing, tile/palette validation, animation checks, and original asset provenance.
+- [Outstanding] Implement Godot 2D vertical slice first, then Unity 2D; evaluate Defold, GameMaker, Unreal Paper 2D, SDL, LÖVE, Phaser, MonoGame, Pygame, and additional frameworks through versioned adapters.
+- [Outstanding] Build a reproducible SNES PVSnesLib toolchain container, original homebrew template, ROM build, asset checks, emulator tests, and optional separately evidenced hardware tests.
+- [Outstanding] Build a reproducible N64 libdragon toolchain container, original homebrew template, ROM build, asset/performance checks, emulator tests, and optional separately evidenced hardware tests.
+- [Outstanding] Add rights-aware workflows for original genre-inspired games, authorized remakes, authorized ports, and clean-room compatibility implementations. A supplied ROM/file is not proof of reproduction or distribution rights.
+- [Outstanding] Integrate these targets with isolated workers, artifact storage, cost/approval controls, audit history, CI, and QA evidence.
+- **Exit evidence:** Passing end-to-end original 2D game build; passing SNES and N64 homebrew ROM builds and emulator tests; and a documented authorized port with parity tests. Emulator results must not be represented as physical hardware tests.
