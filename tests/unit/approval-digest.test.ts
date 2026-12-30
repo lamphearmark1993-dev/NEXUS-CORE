@@ -9,20 +9,20 @@ describe("approval digest", () => {
   it("produces the same digest regardless of object key order", () => {
     const first = normalizeApprovalSummary({ amount: 25, destination: "test", details: { b: 2, a: 1 } });
     const second = normalizeApprovalSummary({ details: { a: 1, b: 2 }, destination: "test", amount: 25 });
-    expect(digestApprovalAction("payment.proposal", first)).toBe(digestApprovalAction("payment.proposal", second));
+    expect(digestApprovalAction("project-1", "payment.proposal", first)).toBe(digestApprovalAction("project-1", "payment.proposal", second));
   });
 
   it("binds the digest to the action type and summary", () => {
     const summary = normalizeApprovalSummary({ amount: 25, destination: "test" });
-    expect(digestApprovalAction("payment.proposal", summary)).not.toBe(digestApprovalAction("contract.sign", summary));
+    expect(digestApprovalAction("project-1", "payment.proposal", summary)).not.toBe(digestApprovalAction("project-1", "contract.sign", summary));
     expect(digestApprovalAction("payment.proposal", summary)).not.toBe(
-      digestApprovalAction("payment.proposal", normalizeApprovalSummary({ amount: 26, destination: "test" }))
+      digestApprovalAction("project-1", "payment.proposal", normalizeApprovalSummary({ amount: 26, destination: "test" }))
     );
   });
 
   it("binds expiry to the idempotent proposal digest", () => {
     const summary = normalizeApprovalSummary({ operation: "release" });
-    expect(digestApprovalRequest("release", summary, "2027-01-01T00:00:00.000Z")).not.toBe(
+    expect(digestApprovalRequest("project-1", "release", summary, "2027-01-01T00:00:00.000Z")).not.toBe(
       digestApprovalRequest("release", summary, "2027-01-02T00:00:00.000Z")
     );
   });
