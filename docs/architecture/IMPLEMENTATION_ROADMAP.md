@@ -156,3 +156,16 @@
 - [Outstanding] Implement authorized console SDK connections for Switch/Switch 2, PlayStation 4/5, and Xbox One/Series only after platform-holder approval and verified licensed access.
 - [Outstanding] Build isolated per-toolchain images, asset converters, emulator test runners, artifact storage, hardware test records, and a live compatibility matrix.
 - **Exit evidence:** Each target progresses independently from reproducible hello-world build to original sample game, emulator tests, devkit/retail hardware tests where available, and certification evidence for closed platforms. No platform inherits another platform's validation status.
+
+
+## Phase 8.9 — Operating System Studio
+
+- [Architecture added] Added `docs/architecture/OPERATING_SYSTEM_STUDIO.md` defining OS/distribution families, the build pipeline, architecture profiles, source-intake governance, upstream candidate ecosystem, security boundaries, and acceptance criteria.
+- [Outstanding] Implement a typed upstream source registry with immutable source revisions, repository hosting metadata, SPDX license review state, security/maintenance metadata, dependencies, patch provenance, SBOM links, and artifact hashes.
+- [Outstanding] Add OS build profile contracts for x86_64 UEFI, AArch64, RISC-V, embedded Linux, and explicitly supported AOSP devices.
+- [Outstanding] Implement isolated build workers and reproducible toolchain containers; pin every compiler, package, source revision, and build input.
+- [Outstanding] Build the first x86_64 UEFI Linux developer image using Buildroot or Yocto; boot in QEMU, run smoke tests, generate SBOM/provenance, and retain logs and image hashes.
+- [Outstanding] Add AArch64 VM profile, then a selected development-board profile after hardware/firmware/driver verification.
+- [Outstanding] Prototype an original educational kernel separately from the practical distribution pipeline.
+- [Outstanding] Add security scanning, license compliance checks, signed artifact manifests, update/rollback tests, and human-controlled release gates.
+- **Exit evidence:** reproducible clean-checkout build, reviewed licenses for every included component, successful VM boot and tests, SBOM/provenance, vulnerability report, and owner approval before distribution. No OS or hardware support is claimed from architecture documentation alone.
