@@ -84,7 +84,8 @@
 - [Initial implementation] Added migration `003_creative_studio.sql` for briefs, jobs, assets, provider/engine connection state, artifacts, and QA records.
 - [Initial implementation] Added OpenAPI descriptions and unit tests for contract validation.
 - [Outstanding] Implement provider-neutral 3D generation contracts and engine-neutral project operations.
-- [Outstanding] Add job cancellation, worker claiming/leases, bounded retries, quotas, and worker execution isolation.
+- [Initial implementation] Added internal worker queue primitives for concurrent job claiming with PostgreSQL SKIP LOCKED, worker leases/heartbeats, running/completion/failure transitions, bounded retry counts, expired-lease recovery, and transactional audit events.
+- [Outstanding] Add job cancellation, continuously running worker process, worker execution isolation, quotas, and approval-aware task dispatch.
 - [Outstanding] Execute migration and API integration tests against PostgreSQL; verify CI.
 
 ### 8.2 3D asset generation
