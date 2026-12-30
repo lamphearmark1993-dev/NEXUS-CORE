@@ -30,7 +30,7 @@ The current code contains a client factory and a Drive listing adapter, but not 
 
 ## Google Docs and Sheets
 
-Docs and Sheets read/write operations are not yet implemented. They should be added only after the Drive OAuth and file-selection flow is complete. Use narrow per-file access and explicit document selection rather than requesting unrestricted access to every file.
+Read-only adapter methods now exist for retrieving a selected Google Doc's document structure and a selected Google Sheet's metadata and A1 range values. They use the same per-file `drive.file` scope. They are not connected until the user completes OAuth authorization and the token lifecycle is securely implemented. Write operations are intentionally not included.
 
 ## Verification
 
