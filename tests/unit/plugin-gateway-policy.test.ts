@@ -22,8 +22,11 @@ describe("MCP gateway contracts and policy",()=>{
   expect(evaluateToolInvocation({serverApproved:true,tool:readTool,grantedScopes:[]}).allowed).toBe(false);
   expect(evaluateToolInvocation({serverApproved:false,tool:readTool,grantedScopes:["project.read"]}).allowed).toBe(false);
  });
- it("does not let a client claim human approval through the preview API",()=>{
+ it("does not let a client assert server trust, scopes or human approval through the preview API",()=>{
+  expect(toolInvocationPolicyPreviewSchema.safeParse({tool:readTool}).success).toBe(true);
   expect(toolInvocationPolicyPreviewSchema.safeParse({serverApproved:true,tool:readTool,grantedScopes:["project.read"],explicitHumanApproval:true}).success).toBe(false);
+  const preview=toolInvocationPolicyPreviewSchema.parse({tool:readTool});
+  expect(evaluateToolInvocation({serverApproved:false,tool:preview.tool,grantedScopes:[],explicitHumanApproval:false}).allowed).toBe(false);
  });
  it("blocks side effects until explicit human approval",()=>{
   const writeTool={...readTool,name:"create_issue",risk:"external_write"} as const;
