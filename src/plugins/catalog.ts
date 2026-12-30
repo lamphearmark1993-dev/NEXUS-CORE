@@ -22,7 +22,7 @@ export const pluginCandidateSchema = z.object({
   integrationStyle:pluginIntegrationStyleSchema,
   priority:z.enum(["critical","high","medium","low"]),
   status:pluginReviewStatusSchema.default("discovered"),
-  licenseFinding:z.enum(["Apache-2.0","MIT","BSD-2-Clause","BSD-3-Clause","mixed_or_custom","not_verified"]),
+  licenseFinding:z.enum(["Apache-2.0","MIT","BSD-2-Clause","BSD-3-Clause","MPL-2.0","LGPL-2.1-only","GPL-3.0-only","AGPL-3.0-only","mixed_or_custom","not_verified"]),
   licenseScopeNote:z.string().min(10).max(1000),
   fit:z.enum(["strong","promising","conditional"]),
   securityNotes:z.array(z.string().min(5).max(500)).default([]),
