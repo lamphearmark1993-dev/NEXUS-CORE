@@ -6,7 +6,7 @@ import rateLimit from "@fastify/rate-limit";
 import { config } from "./config.js";
 import { authenticate } from "./auth.js";
 import { checkDatabase, pool } from "./db.js";
-import { appendAuditEventInTransaction } from "./audit/audit.js";
+import { appendAuditEventInTransaction, verifyProjectAuditChain } from "./audit/audit.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -159,6 +159,51 @@ export function buildServer() {
     } finally {
       client.release();
     }
+  });
+
+  app.get("/v1/projects/:projectId/audit-events", { preHandler: authenticate }, async (request, reply) => {
+    const params = request.params as { projectId?: string };
+    const projectId = params.projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const result = await pool.query(
+      `SELECT ae.id, ae.sequence::text AS sequence, ae.actor_subject_id AS "actorSubjectId",
+              ae.event_type AS "eventType", ae.resource_type AS "resourceType",
+              ae.resource_id AS "resourceId", ae.correlation_id AS "correlationId",
+              ae.payload, ae.previous_event_digest AS "previousEventDigest",
+              ae.event_digest AS "eventDigest", ae.occurred_at AS "occurredAt"
+       FROM audit_events ae
+       INNER JOIN project_memberships pm ON pm.project_id = ae.project_id
+       WHERE ae.project_id = $1 AND pm.subject_id = $2 AND pm.status = 'active'
+       ORDER BY ae.sequence DESC
+       LIMIT 100`,
+      [projectId, subjectId]
+    );
+    return { items: result.rows };
+  });
+
+  app.get("/v1/projects/:projectId/audit-events/verify", { preHandler: authenticate }, async (request, reply) => {
+    const params = request.params as { projectId?: string };
+    const projectId = params.projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const membership = await pool.query(
+      `SELECT role FROM project_memberships
+       WHERE project_id = $1 AND subject_id = $2 AND status = 'active'
+       LIMIT 1`,
+      [projectId, subjectId]
+    );
+    if (membership.rowCount === 0) {
+      return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+    }
+    if (!["owner", "admin"].includes(membership.rows[0].role)) {
+      return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Audit verification requires project owner or admin" } });
+    }
+    return await verifyProjectAuditChain(projectId);
   });
 
   app.get("/v1/integrations/status", { preHandler: authenticate }, async () => ({
