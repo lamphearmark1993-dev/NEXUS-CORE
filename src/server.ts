@@ -10,6 +10,7 @@ import { appendAuditEventInTransaction, verifyProjectAuditChain } from "./audit/
 import { digestApprovalAction, digestApprovalRequest, normalizeApprovalSummary } from "./approvals/approval-digest.js";
 import { simulateQuantumCircuit, type QuantumGate } from "./quantum/simulator.js";
 import { creativeBriefSchema, creativeJobRequestSchema } from "./creative/contracts.js";
+import { capabilityRoutes } from "./capabilities/routes.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -21,6 +22,7 @@ export function buildServer() {
   app.decorateRequest("authenticatedSubject", null);
   app.register(helmet);
   app.register(rateLimit, { max: 100, timeWindow: "1 minute" });
+  app.register(capabilityRoutes);
 
   app.get("/health/live", async () => ({ status: "ok" }));
 
