@@ -75,17 +75,51 @@
 
 **Exit evidence:** Bell-state and gate tests, 20-qubit resource-limit tests, workspace authorization tests, and explicit provider provisioning approval gates.
 
-## Phase 8 — Clients and platform validation
+## Phase 8 — AI 3D & Game Creation Studio
+
+### 8.1 Contracts and orchestration
+- Define versioned creative briefs, dependency graphs, jobs, assets, artifacts, provider connections, engine connections, and QA records.
+- Implement provider-neutral 3D generation contracts and engine-neutral project operations.
+- Add project isolation, idempotency, job cancellation, bounded retries, quotas, and audit events.
+
+### 8.2 3D asset generation
+- Evaluate Tripo, Meshy, and Hyper3D Rodin against a fixed benchmark set.
+- Implement a mock provider for CI and one live provider only after credentials, terms, data handling, and cost limits are approved.
+- Support text/image/multi-view inputs where provider capabilities permit, asynchronous job status, downloads, provenance, validation, and asset cataloging.
+
+### 8.3 Blender processing
+- Build an isolated Blender worker for mesh inspection, cleanup, UV/material checks, LODs, rigging metadata, rendering, and export.
+- Keep arbitrary scripts away from the API host; enforce worker quotas and artifact scanning.
+
+### 8.4 Unity adapter
+- Integrate a version-aware Unity CLI workflow, using the current supported CLI/MCP capabilities rather than deprecated editor MCP components.
+- Support project inspection, asset import, scene and script generation, compilation, EditMode/PlayMode tests, and reproducible builds.
+
+### 8.5 Unreal adapter
+- Integrate version-aware Unreal Editor automation using supported MCP, Python, Blueprints, C++, and automation frameworks.
+- Keep experimental MCP capabilities behind feature flags and compatibility checks.
+- Support level/asset creation, PCG, materials, Niagara, Sequencer, profiling, tests, and packaging.
+
+### 8.6 Complete game generation and QA
+- Add templates for gameplay systems, UI, audio, save/load, progression, narrative, accessibility, localization, and multiplayer.
+- Implement bounded failure diagnosis and repair loops.
+- Require compile/build, functional, regression, performance, platform, and human acceptance evidence.
+
+**Exit evidence:** A complete small game generated from a natural-language brief, imported into the selected engine, compiled, tested, packaged, and reviewed. Provider and editor integrations must have live health-check evidence. No flawless-output guarantee is made.
+
+## Phase 9 — Clients and platform validation
 
 - Build web and desktop clients against the versioned API.
 - Build Android client with Android 16 / API 36 as the target.
 - Test secure storage, session revocation, network failures, and upgrade behavior on emulator and physical hardware.
+- Add owner-facing creative studio interfaces, job progress, asset preview, engine connection state, QA evidence, and approval prompts.
 
 **Exit evidence:** Reproducible build artifacts and recorded device test results.
 
-## Phase 9 — Production readiness
+## Phase 10 — Production readiness
 
 - Complete threat-model review, penetration testing, monitoring, incident response, recovery objectives, backup/restore, deployment rollback, and owner approval.
 - Keep production deployment separate from development commits.
+- Validate GPU/compute quotas, provider outage behavior, data retention, asset rights, and cost controls.
 
 **Exit evidence:** Signed release checklist and explicit owner authorization.
