@@ -125,3 +125,10 @@ The feature branch now includes a project-scoped creative brief contract, brief 
 The Creative Studio scope now includes 2D games and an extensible engine registry, alongside 3D, Unity, and Unreal workflows. The dedicated architecture covers Godot, Unity 2D, Defold, GameMaker, Unreal Paper 2D, and custom frameworks as adapter candidates; SNES homebrew using PVSnesLib; N64 homebrew using libdragon; and rights-aware original games, authorized remakes/ports, and clean-room compatibility projects. See [2D, Retro Console & Game Recreation Studio](docs/architecture/2D_RETRO_CONSOLE_GAME_STUDIO.md) and the [implementation roadmap](docs/architecture/IMPLEMENTATION_ROADMAP.md).
 
 **Status:** Architecture and roadmap added only. No 2D engine adapter, SNES/N64 toolchain, emulator test, ROM build, physical-console test, or game recreation pipeline is yet implemented or verified. A console compatibility claim requires a successful build and the relevant emulator or hardware test evidence.
+
+
+## Universal Console Platform
+
+NEXUS is being designed for broad game-console and handheld coverage across Nintendo, PlayStation, Xbox, Sega, Atari, and other legacy systems, plus modern PC handhelds. A universal adapter registry will track each target's exact hardware, SDK/toolchain, access authorization, asset formats, build and emulator results, devkit/retail hardware evidence, and certification state. Open homebrew toolchains and closed commercial-console SDKs follow separate lawful workflows. See [Universal Console Platform](docs/architecture/UNIVERSAL_CONSOLE_PLATFORM.md).
+
+**Status:** Architecture and roadmap only. No universal console adapter, console SDK connection, ROM pipeline, emulator farm, or hardware validation is currently verified. Proprietary console development requires applicable platform-holder authorization and licensed SDK access.
