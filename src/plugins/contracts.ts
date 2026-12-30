@@ -38,6 +38,7 @@ export const toolInvocationPolicyInputSchema=z.object({
  explicitHumanApproval:z.boolean().default(false),
  taskPrincipal:z.enum(["human","agent","system"]).default("agent"),
 }).strict();
+export const toolInvocationPolicyPreviewSchema=toolInvocationPolicyInputSchema.omit({explicitHumanApproval:true,taskPrincipal:true}).strict();
 export type ToolInvocationDecision={allowed:boolean;requiresApproval:boolean;reason:string;effectiveMode:"deny"|"read_only"|"approved_action"};
 export function evaluateToolInvocation(input:z.input<typeof toolInvocationPolicyInputSchema>):ToolInvocationDecision{
  const parsed=toolInvocationPolicyInputSchema.safeParse(input);
