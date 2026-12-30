@@ -13,7 +13,7 @@ const mcpServerRegistrationBaseSchema=z.object({
  pinnedRevision:z.string().regex(/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/).optional(),
  approved:booleanSchema(),
  requestedScopes:z.array(z.enum(["project.read","repository.read","knowledge.read","workflow.read","project.write","repository.propose_change","workflow.execute","device.control"])).default([]),
- networkHosts:z.array(z.string().trim().min(3).max(253).refine(host=>host.split(".").length>=2&&host.split(".").every(label=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(label)))).max(30).default([]),
+ networkHosts:z.array(z.string().trim().min(3).max(253).refine(host=>{const labels=host.split(".");return labels.length>=2&&/^[a-z]{2,63}$/i.test(labels[labels.length-1]??"")&&labels.slice(0,-1).every(label=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(label))&&!/\.(?:local|internal|localhost)$/i.test(host)&&!/^localhost$/i.test(host);})).max(30).default([]),
 }).strict();
 function refineMcpServerRegistration(v:z.infer<typeof mcpServerRegistrationBaseSchema>,c:z.RefinementCtx){
  if(v.transport==="streamable_http"||v.transport==="sse_legacy"){
