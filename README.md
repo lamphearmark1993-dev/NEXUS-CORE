@@ -132,3 +132,11 @@ The Creative Studio scope now includes 2D games and an extensible engine registr
 NEXUS is being designed for broad game-console and handheld coverage across Nintendo, PlayStation, Xbox, Sega, Atari, and other legacy systems, plus modern PC handhelds. A universal adapter registry will track each target's exact hardware, SDK/toolchain, access authorization, asset formats, build and emulator results, devkit/retail hardware evidence, and certification state. Open homebrew toolchains and closed commercial-console SDKs follow separate lawful workflows. See [Universal Console Platform](docs/architecture/UNIVERSAL_CONSOLE_PLATFORM.md).
 
 **Status:** Architecture and roadmap only. No universal console adapter, console SDK connection, ROM pipeline, emulator farm, or hardware validation is currently verified. Proprietary console development requires applicable platform-holder authorization and licensed SDK access.
+
+## Operating System Studio
+
+NEXUS is also being architected to create and maintain operating systems and OS distributions: Linux-based systems, embedded images, AOSP-derived builds for supported devices, RTOS and microkernel research, and original educational kernels. The studio will use a governed upstream-source registry rather than indiscriminately copying public repositories. Every dependency must be pinned to an immutable revision and reviewed for license, provenance, security, maintenance, and redistribution obligations.
+
+Architecture: `docs/architecture/OPERATING_SYSTEM_STUDIO.md`
+
+**Status:** Architecture only. No OS image build, boot test, hardware validation, or upstream repository import is claimed as complete.
