@@ -45,7 +45,7 @@ The `feature/core-foundation` branch contains the first Fastify/TypeScript API, 
 
 ## Governance and approval gates
 
-The system must not allow an AI agent to self-approve a restricted action. The following actions require explicit human authorization and appropriate evidence: spending or financial commitments, contracts and legal commitments, ownership or IP changes, external communications that create commitments, production orders, security-sensitive changes, and deployment to production.
+The system must not allow an AI agent to self-approve a restricted action. The approval decision endpoint also requires the configured OIDC claim `nexus:principal_type=human`; the identity provider must issue this claim for human users before the endpoint can be used. The following actions require explicit human authorization and appropriate evidence: spending or financial commitments, contracts and legal commitments, ownership or IP changes, external communications that create commitments, production orders, security-sensitive changes, and deployment to production.
 
 Approval records should bind the approving identity to a specific action digest, project, scope, and expiry. Replays must be rejected through idempotency controls. Approval must not be inferred from silence or from a general instruction to continue development.
 
