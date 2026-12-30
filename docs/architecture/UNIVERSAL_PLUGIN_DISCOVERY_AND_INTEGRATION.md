@@ -102,7 +102,7 @@ A repository discovered through public search is not automatically one of the us
 
 ## Initial implementation in this branch
 
-- Added a Zod-validated, typed candidate catalogue with 17 repositories across 12 capability domains.
+- Added a Zod-validated, typed candidate catalogue with 28 repositories across 12 capability domains, including OpenHands, LiteLLM, vLLM, Ollama, Haystack, LlamaIndex, Dify, OpenBao, OPA, Betterleaks and Flowise.
 - Added explicit discovery lifecycle, integration styles, priorities, fit assessment, license findings and security notes.
 - All 17 entries remain `discovered`; no upstream repository was cloned or installed.
 - Added tests for catalogue uniqueness, discovery-only state, review requirements and domain filtering.
