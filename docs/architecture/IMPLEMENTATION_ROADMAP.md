@@ -248,3 +248,15 @@
 - [Outstanding] Implement science data connectors, notebook/simulation workers, visualizations, and artifact provenance.
 - [Outstanding] Implement full-screen TV/radio/film client, authorized M3U/XMLTV and tuner adapters, radio directory integration, and film catalog connectors.
 - [Current limit] No science tools have been cloned or integrated; no satellite tuner, TV/radio playback, or movie catalog is operational.
+
+
+## Phase 8.16 — Ranked 100-Helper Workforce and Auto-Continuation
+
+- [Implemented in branch] Added exactly 100 ranked specialist helper definitions with stable IDs, domains, missions, and activation modes.
+- [Implemented in branch] Added task intake, task-step, and continuation-decision validation contracts.
+- [Implemented in branch] Added domain-aware helper routing, explicit recommendation routing, and helper exclusions.
+- [Implemented in branch] Added approval classification and bounded auto-continuation decisions that stop for approvals, blockers, disabled continuation, terminal states, or exhausted budgets.
+- [Implemented in branch] Added unit tests for catalogue integrity, routing, recommendation behavior, approval gates, and continuation stop conditions.
+- [Outstanding] Persist tasks, steps, checkpoints, artifacts, budgets, and resume cursors in PostgreSQL.
+- [Outstanding] Implement worker leases, multi-model execution, retry/backoff, cancellation, cost accounting, dashboard, and end-to-end verification.
+- [Current limit] The 100 helpers are defined and routable in code; they are not 100 live autonomous processes. Auto-continuation is currently a pure decision engine, not a running background service.
