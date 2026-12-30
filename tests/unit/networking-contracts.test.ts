@@ -17,6 +17,7 @@ describe("NEXUS VPN, developer lab, and casting contracts", () => {
       mode: "custom_configuration", protocol: "wireguard", platform: "linux"
     };
     expect(vpnProfileSchema.safeParse(input).success).toBe(false);
+    expect(vpnProfileSchema.safeParse({ ...input, configSecretRef: "plain-text-private-key" }).success).toBe(false);
     expect(vpnProfileSchema.safeParse({ ...input, configSecretRef: "vault://nexus/vpn/private-key" }).success).toBe(true);
   });
 
