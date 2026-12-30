@@ -163,8 +163,8 @@ export async function capabilityRoutes(app: FastifyInstance) {
           return error(reply, 400, "SOURCE_NOT_REGISTERED", "Register every exact upstream source revision before creating a capability pack");
         }
         await client.query(
-          "INSERT INTO capability_pack_sources (capability_pack_id, upstream_source_id, source_role) VALUES ($1,$2,'primary')",
-          [id, found.rows[0].id]
+          "INSERT INTO capability_pack_sources (project_id, capability_pack_id, upstream_source_id, source_role) VALUES ($1,$2,$3,$4)",
+          [projectId, id, found.rows[0].id, "primary"]
         );
       }
       await appendAuditEventInTransaction(client, {
