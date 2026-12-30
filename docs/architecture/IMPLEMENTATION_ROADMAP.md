@@ -215,3 +215,14 @@
 - [Outstanding] Add an isolated Tor transport and metadata-only fetcher with no arbitrary clearnet fallback, no script execution, bounded response sizes, and no automatic interactions.
 - [Outstanding] Add content sanitization, malware scanning, prompt-injection isolation, abuse moderation, and stale-link verification.
 - **Current limit:** no Tor daemon, proxy, live onion fetching, crawling, or automatic indexing is implemented. The directory is curated metadata only.
+
+
+## Phase 8.14 — VPN Studio, Developer Lab, and AI Casting
+
+- [Implemented in branch] Added strict contracts for VPN providers/profiles, explicit on/off requests, and encrypted secret references for custom configurations.
+- [Implemented in branch] Added an isolated Developer Lab contract that hard-denies production access and destructive operations.
+- [Implemented in branch] Added receiver/session contracts for Google Cast, Miracast, AirPlay, DLNA, and NEXUS Web Receiver, with pairing required for sensitive content.
+- [Implemented in branch] Added unit tests for VPN defaults, custom secret references, lab isolation, and casting privacy rules.
+- [Outstanding] Implement native OS tunnel adapters, provider authorization, encrypted secret storage, peer provisioning, and real connection-state verification.
+- [Outstanding] Implement Google Cast sender/receiver and Web Receiver, then Miracast/AirPlay/DLNA adapters where supported by platform APIs.
+- [Current limit] No VPN is connected and no casting session can be started yet; these commits define contracts and architecture only.
