@@ -38,7 +38,7 @@ function normalizeJson(value: unknown, depth = 0): JsonValue {
   if (typeof value === "number" && Number.isFinite(value)) return value;
   if (Array.isArray(value)) return value.map((item) => normalizeJson(item, depth + 1));
   if (typeof value === "object" && Object.getPrototypeOf(value) === Object.prototype) {
-    const output: Record<string, JsonValue> = {};
+    const output: Record<string, JsonValue> = Object.create(null) as Record<string, JsonValue>;
     for (const [key, item] of Object.entries(value)) {
       if (FORBIDDEN_PAYLOAD_KEY.test(key)) {
         throw new Error(`Audit payload contains a prohibited sensitive field: ${key}`);
