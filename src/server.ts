@@ -358,7 +358,7 @@ export function buildServer() {
         [approvalId, projectId, status, subjectId, parsed.data.decision, idempotencyKey]
       );
       await appendAuditEventInTransaction(client, {
-        projectId, actorSubjectId: subjectId, eventType: `approval.${parsed.data.decision}d`,
+        projectId, actorSubjectId: subjectId, eventType: status === "approved" ? "approval.approved" : "approval.rejected",
         correlationId: request.id, resourceType: "approval", resourceId: approvalId,
         payload: { actionType: approval.action_type, actionDigest: approval.action_digest, decision: parsed.data.decision }
       });
