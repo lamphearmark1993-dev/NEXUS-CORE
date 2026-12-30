@@ -9,6 +9,7 @@ import { checkDatabase, pool } from "./db.js";
 import { appendAuditEventInTransaction, verifyProjectAuditChain } from "./audit/audit.js";
 import { digestApprovalAction, digestApprovalRequest, normalizeApprovalSummary } from "./approvals/approval-digest.js";
 import { simulateQuantumCircuit, type QuantumGate } from "./quantum/simulator.js";
+import { creativeBriefSchema, creativeJobRequestSchema } from "./creative/contracts.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -164,6 +165,206 @@ export function buildServer() {
   });
 
 
+
+  app.post("/v1/projects/:projectId/creative/briefs", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const parsed = creativeBriefSchema.safeParse(request.body);
+    if (!parsed.success) return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Invalid creative brief" } });
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const brief = parsed.data;
+    const briefDigest = createHash("sha256").update(JSON.stringify(brief)).digest("hex");
+    const client = await pool.connect();
+    try {
+      await client.query("BEGIN");
+      const membership = await client.query(
+        "SELECT role FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+        [projectId, subjectId]
+      );
+      if (membership.rowCount === 0) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+      }
+      if (!["owner", "admin", "member"].includes(membership.rows[0].role)) {
+        await client.query("ROLLBACK");
+        return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Insufficient project permissions" } });
+      }
+      const id = randomUUID();
+      const inserted = await client.query(
+        `INSERT INTO creative_briefs (id, project_id, created_by, title, brief, brief_digest)
+         VALUES ($1,$2,$3,$4,$5::jsonb,$6)
+         RETURNING id, project_id AS "projectId", title, brief, brief_digest AS "briefDigest",
+                   version, created_at AS "createdAt", updated_at AS "updatedAt"`,
+        [id, projectId, subjectId, brief.title, JSON.stringify(brief), briefDigest]
+      );
+      await appendAuditEventInTransaction(client, {
+        projectId, actorSubjectId: subjectId, eventType: "creative_brief.created",
+        correlationId: request.id, resourceType: "creative_brief", resourceId: id,
+        payload: { title: brief.title, briefDigest, engine: brief.engine ?? null }
+      });
+      await client.query("COMMIT");
+      return reply.code(201).send(inserted.rows[0]);
+    } catch (error) {
+      try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
+      throw error;
+    } finally {
+      client.release();
+    }
+  });
+
+  app.get("/v1/projects/:projectId/creative/briefs", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const membership = await pool.query(
+      "SELECT 1 FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+      [projectId, subjectId]
+    );
+    if (membership.rowCount === 0) return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+    const result = await pool.query(
+      `SELECT id, project_id AS "projectId", title, brief, brief_digest AS "briefDigest",
+              version, created_by AS "createdBy", created_at AS "createdAt", updated_at AS "updatedAt"
+       FROM creative_briefs WHERE project_id=$1 ORDER BY created_at DESC LIMIT 100`,
+      [projectId]
+    );
+    return { items: result.rows };
+  });
+
+  app.post("/v1/projects/:projectId/creative/jobs", {
+    preHandler: authenticate,
+    config: { rateLimit: { max: 20, timeWindow: "1 minute" } }
+  }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const idempotencyKey = request.headers["idempotency-key"];
+    if (typeof idempotencyKey !== "string" || idempotencyKey.length < 16 || idempotencyKey.length > 128) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Idempotency-Key header must contain 16 to 128 characters" } });
+    }
+    const parsed = creativeJobRequestSchema.safeParse(request.body);
+    if (!parsed.success) return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Invalid creative job request" } });
+    const input = parsed.data;
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const requestDigest = createHash("sha256").update(JSON.stringify(input)).digest("hex");
+    const client = await pool.connect();
+    try {
+      await client.query("BEGIN");
+      const membership = await client.query(
+        "SELECT role FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' FOR SHARE",
+        [projectId, subjectId]
+      );
+      if (membership.rowCount === 0) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+      }
+      if (!["owner", "admin", "member"].includes(membership.rows[0].role)) {
+        await client.query("ROLLBACK");
+        return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Insufficient project permissions" } });
+      }
+      if (input.briefId) {
+        const brief = await client.query(
+          "SELECT id FROM creative_briefs WHERE id=$1 AND project_id=$2 LIMIT 1",
+          [input.briefId, projectId]
+        );
+        if (brief.rowCount !== 1) {
+          await client.query("ROLLBACK");
+          return reply.code(404).send({ error: { code: "BRIEF_NOT_FOUND", message: "Creative brief not found in this project" } });
+        }
+      }
+      const id = randomUUID();
+      const inserted = await client.query(
+        `INSERT INTO creative_jobs
+         (id, project_id, brief_id, created_by, job_type, status, priority, input,
+          idempotency_key, request_digest, max_attempts)
+         VALUES ($1,$2,$3,$4,$5,'queued',$6,$7::jsonb,$8,$9,$10)
+         ON CONFLICT (project_id,created_by,idempotency_key) DO NOTHING
+         RETURNING id, project_id AS "projectId", brief_id AS "briefId", job_type AS "jobType",
+                   status, priority, input, attempt_count AS "attemptCount",
+                   max_attempts AS "maxAttempts", created_at AS "createdAt"`,
+        [id, projectId, input.briefId ?? null, subjectId, input.jobType, input.priority,
+          JSON.stringify(input.input), idempotencyKey, requestDigest, input.maxAttempts]
+      );
+      if (inserted.rowCount === 0) {
+        const existing = await client.query(
+          `SELECT id, project_id AS "projectId", brief_id AS "briefId", job_type AS "jobType",
+                  status, priority, input, attempt_count AS "attemptCount",
+                  max_attempts AS "maxAttempts", created_at AS "createdAt", request_digest AS "requestDigest"
+           FROM creative_jobs WHERE project_id=$1 AND created_by=$2 AND idempotency_key=$3 LIMIT 1`,
+          [projectId, subjectId, idempotencyKey]
+        );
+        if (existing.rowCount !== 1 || existing.rows[0].requestDigest !== requestDigest) {
+          await client.query("ROLLBACK");
+          return reply.code(409).send({ error: { code: "IDEMPOTENCY_CONFLICT", message: "Idempotency key was used for a different creative job" } });
+        }
+        const { requestDigest: _digest, ...job } = existing.rows[0];
+        await client.query("COMMIT");
+        return reply.code(200).send(job);
+      }
+      const job = inserted.rows[0];
+      await appendAuditEventInTransaction(client, {
+        projectId, actorSubjectId: subjectId, eventType: "creative_job.queued",
+        correlationId: request.id, resourceType: "creative_job", resourceId: id,
+        payload: { jobType: input.jobType, briefId: input.briefId ?? null, requestDigest, status: "queued" }
+      });
+      await client.query("COMMIT");
+      return reply.code(202).send(job);
+    } catch (error) {
+      try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
+      throw error;
+    } finally {
+      client.release();
+    }
+  });
+
+  app.get("/v1/projects/:projectId/creative/jobs", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const membership = await pool.query(
+      "SELECT 1 FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+      [projectId, subjectId]
+    );
+    if (membership.rowCount === 0) return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+    const result = await pool.query(
+      `SELECT id, project_id AS "projectId", brief_id AS "briefId", job_type AS "jobType",
+              status, priority, input, result, error_summary AS "errorSummary",
+              attempt_count AS "attemptCount", max_attempts AS "maxAttempts",
+              created_at AS "createdAt", started_at AS "startedAt", finished_at AS "finishedAt"
+       FROM creative_jobs WHERE project_id=$1 ORDER BY created_at DESC LIMIT 100`,
+      [projectId]
+    );
+    return { items: result.rows };
+  });
+
+  app.get("/v1/projects/:projectId/creative/jobs/:jobId", { preHandler: authenticate }, async (request, reply) => {
+    const params = request.params as { projectId?: string; jobId?: string };
+    const uuidPattern = /^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i;
+    if (!params.projectId || !uuidPattern.test(params.projectId) || !params.jobId || !uuidPattern.test(params.jobId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Valid projectId and jobId are required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const result = await pool.query(
+      `SELECT cj.id, cj.project_id AS "projectId", cj.brief_id AS "briefId",
+              cj.job_type AS "jobType", cj.status, cj.priority, cj.input, cj.result,
+              cj.error_summary AS "errorSummary", cj.attempt_count AS "attemptCount",
+              cj.max_attempts AS "maxAttempts", cj.created_at AS "createdAt",
+              cj.started_at AS "startedAt", cj.finished_at AS "finishedAt"
+       FROM creative_jobs cj
+       INNER JOIN project_memberships pm ON pm.project_id=cj.project_id
+       WHERE cj.project_id=$1 AND cj.id=$2 AND pm.subject_id=$3 AND pm.status='active'
+       LIMIT 1`,
+      [params.projectId, params.jobId, subjectId]
+    );
+    if (result.rowCount !== 1) return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Creative job not found" } });
+    return result.rows[0];
+  });
 
   app.get("/v1/projects/:projectId/compute-environments", { preHandler: authenticate }, async (request, reply) => {
     const projectId = (request.params as { projectId?: string }).projectId;
