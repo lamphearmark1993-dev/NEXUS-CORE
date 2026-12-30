@@ -124,3 +124,10 @@ A repository discovered through public search is not automatically one of the us
 ## MCP gateway foundation now present in code
 
 The branch includes typed registration contracts for STDIO and remote HTTPS MCP server records, tool descriptor validation, and a policy evaluator. Authenticated API routes expose the discovery catalogue and a policy preview. The public preview endpoint accepts only a tool descriptor; it cannot accept client-supplied server trust, scopes or approval assertions. Until a persistent server registry and grant store exist, it deliberately evaluates the server as unapproved with no granted scopes. The internal evaluator accepts approval evidence only from a future trusted server-side approval check. This does not yet launch MCP processes, establish remote sessions, negotiate capabilities, persist server registrations, vault credentials, or execute tool calls. Those runtime components remain outstanding and must use isolated workers, egress controls, short-lived credentials, output validation and audit events.
+
+
+## Persistent MCP server registry foundation
+
+The branch now includes migration `008_mcp_plugin_registry.sql` and project-scoped API routes to list registered servers, submit a registration, and approve a pending server. Registrations require a pinned immutable commit, validate HTTPS remote endpoints and requested network hosts, and are forced to `pending`; requested scopes are stored as requests, never as grants. Approval requires the authenticated human-principal claim, project owner/admin role, and references/hashes for license text, SBOM and security review evidence. Registration and approval are audit logged.
+
+The approval endpoint records a human review attestation and evidence references; it does not independently fetch or validate the evidence contents. The migration has not been applied, and the API does not launch STDIO executables, establish remote MCP sessions, discover tools, or grant tool permissions. Those runtime and verification stages remain outstanding.
