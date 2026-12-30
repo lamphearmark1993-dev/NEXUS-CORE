@@ -15,6 +15,7 @@ describe("approval digest", () => {
   it("binds the digest to the action type and summary", () => {
     const summary = normalizeApprovalSummary({ amount: 25, destination: "test" });
     expect(digestApprovalAction("project-1", "payment.proposal", summary)).not.toBe(digestApprovalAction("project-1", "contract.sign", summary));
+    expect(digestApprovalAction("project-1", "payment.proposal", summary)).not.toBe(digestApprovalAction("project-2", "payment.proposal", summary));
     expect(digestApprovalAction("project-1", "payment.proposal", summary)).not.toBe(
       digestApprovalAction("project-1", "payment.proposal", normalizeApprovalSummary({ amount: 26, destination: "test" }))
     );
