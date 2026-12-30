@@ -276,7 +276,7 @@
 
 ## Phase 8.18 — Universal Plugin Discovery and Integration
 
-- [Implemented in branch] Added a typed plugin candidate schema and curated 17-repository shortlist across 12 domains.
+- [Implemented in branch] Added a typed plugin candidate schema and curated 28-repository shortlist across 12 domains, including coding agents, model gateways, local inference, RAG, policy-as-code, secrets management and additional workflow tools.
 - [Implemented in branch] Added discovery statuses, integration styles, priorities, license findings, security notes and mandatory immutable-revision/sandbox/human-review flags.
 - [Implemented in branch] Added catalogue integrity, discovery-only state, license-note and domain-filter tests.
 - [Implemented in branch] Added cross-domain plugin discovery/integration lifecycle documentation.
