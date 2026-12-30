@@ -36,6 +36,9 @@ A Google AI subscription and its storage allowance do not automatically grant a 
 - API key loaded only from server environment configuration.
 - Google OAuth client factory.
 - Google Drive file-list adapter using the narrow `drive.file` scope.
+- Read-only Google Docs document retrieval adapter.
+- Read-only Google Sheets metadata and range-values adapter.
+- Docs and Sheets adapters use the same per-file `drive.file` scope; no broad all-files scopes are requested.
 - Authenticated `GET /v1/integrations/status` endpoint that reports configuration state without exposing secrets.
 - `.env.example` additions and `.gitignore` protection for environment files.
 
