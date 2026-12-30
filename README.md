@@ -192,3 +192,8 @@ NEXUS now defines eight interface theme presets (Nebula Command, Aurora Glass, O
 ### Universal Plugin Discovery and Integration
 
 NEXUS now includes a typed, cross-domain discovery catalogue of 17 high-value upstream repositories covering MCP, AI orchestration, durable workflows, automation, observability, evaluation, retrieval, supply-chain security, astronomy, notebooks, media, smart-home and project management. All candidates are explicitly marked `discovered`; none are claimed as installed or approved. The integration program requires immutable revisions, exact license/NOTICE review, SBOM and security scanning, sandbox evaluation, typed adapters, least-privilege scopes and human approval. See `docs/architecture/UNIVERSAL_PLUGIN_DISCOVERY_AND_INTEGRATION.md`.
+
+
+### MCP Plugin Gateway foundation
+
+Added authenticated endpoints `GET /v1/plugins/catalog` and `POST /v1/plugins/policy/preview`, plus typed MCP server/tool contracts. The policy evaluator defaults to deny: unapproved servers and missing scopes are blocked; read-only tools may proceed only with granted scopes; external writes, financial actions, destructive operations, physical-device controls and code execution require explicit human approval. This is a policy foundation, not a live MCP transport or installed server runtime.
