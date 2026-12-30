@@ -30,8 +30,8 @@ export async function claimNextCreativeJob(workerId: string, leaseSeconds = 90):
        FROM creative_jobs
        WHERE status='queued' AND attempt_count < max_attempts
        ORDER BY priority DESC, created_at ASC
-       FOR UPDATE SKIP LOCKED
-       LIMIT 1\`
+       LIMIT 1
+       FOR UPDATE SKIP LOCKED\`
     );
     if (candidate.rowCount !== 1) {
       await client.query("COMMIT");
@@ -224,8 +224,8 @@ export async function recoverExpiredCreativeJobs(batchSize = 50): Promise<{ requ
        FROM creative_jobs
        WHERE status IN ('planning','running') AND lease_expires_at <= now()
        ORDER BY lease_expires_at ASC
-       FOR UPDATE SKIP LOCKED
-       LIMIT $1\`,
+       LIMIT $1
+       FOR UPDATE SKIP LOCKED\`,
       [limit]
     );
     let requeued = 0;
