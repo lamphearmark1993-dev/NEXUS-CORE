@@ -294,3 +294,14 @@
 - [Implemented in branch] Added unit tests for transport validation, immutable revisions, scopes, unapproved servers and side-effect approval.
 - [Outstanding] Persistent server registry, credential vault, isolated process/container launcher, remote transport/session management, tool execution, audit persistence, egress enforcement, timeouts and output sanitization.
 - [Boundary] No MCP server is launched or connected by these changes; no plugin is installed or given account access.
+
+
+## Phase 8.20 — Persistent MCP Server Registry Foundation
+
+- [Implemented in branch] Added migration `008_mcp_plugin_registry.sql` for project-scoped server records, immutable revisions, requested scopes, network host allowlists and evidence references.
+- [Implemented in branch] Added registration/list/review routes with project membership enforcement, human owner/admin approval, pending-by-default state and audit events.
+- [Implemented in branch] Registration schema rejects client-supplied approval, requires pinned revisions, validates HTTPS remote endpoints and separates requested scopes from actual grants.
+- [Implemented in branch] Added unit tests for immutable revisions, transport validation, scope requests and license/SBOM/security evidence shape.
+- [Outstanding] Apply migration in a controlled test database and add authenticated PostgreSQL integration tests.
+- [Outstanding] Implement evidence retrieval/verification, independent review workflow, tool discovery, explicit scope-grant records, vault-backed credentials and isolated MCP runtime.
+- [Boundary] Registering or approving metadata does not launch or connect a server, validate evidence contents, or authorize individual tool calls.
