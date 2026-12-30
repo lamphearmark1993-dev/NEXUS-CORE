@@ -43,11 +43,11 @@ export async function mcpRegistryRoutes(app:FastifyInstance){
    if(!["owner","admin","member"].includes(role)){await client.query("ROLLBACK");return fail(reply,403,"FORBIDDEN","Insufficient project permissions");}
    const s=parsed.data;
    const result=await client.query(`INSERT INTO mcp_servers
-    (id,project_id,server_id,display_name,transport,endpoint,executable,arguments,publisher,pinned_revision,network_hosts,allowed_scopes,review_status,created_by)
+    (id,project_id,server_id,display_name,transport,endpoint,executable,arguments,publisher,pinned_revision,network_hosts,requested_scopes,review_status,created_by)
     VALUES ($1,$2,$3,$4,$5,$6,$7,$8::jsonb,$9,$10,$11::jsonb,$12::jsonb,'pending',$13)
     ON CONFLICT(project_id,server_id) DO NOTHING
     RETURNING server_id AS "serverId",display_name AS "displayName",transport,review_status AS "reviewStatus",pinned_revision AS "pinnedRevision",created_at AS "createdAt"`,
-    [randomUUID(),projectId,s.serverId,s.displayName,s.transport,s.endpoint??null,s.executable??null,JSON.stringify(s.arguments),s.publisher,s.pinnedRevision,JSON.stringify(s.networkHosts),JSON.stringify(s.allowedScopes),subjectId]);
+    [randomUUID(),projectId,s.serverId,s.displayName,s.transport,s.endpoint??null,s.executable??null,JSON.stringify(s.arguments),s.publisher,s.pinnedRevision,JSON.stringify(s.networkHosts),JSON.stringify(s.requestedScopes),subjectId]);
    if(!result.rowCount){await client.query("ROLLBACK");return fail(reply,409,"ALREADY_EXISTS","An MCP server with this project-scoped identifier already exists");}
    await appendAuditEventInTransaction(client,{projectId,actorSubjectId:subjectId,eventType:"mcp_server.registered",correlationId:request.id,resourceType:"mcp_server",resourceId:s.serverId,payload:{serverId:s.serverId,transport:s.transport,pinnedRevision:s.pinnedRevision,reviewStatus:"pending"}});
    await client.query("COMMIT");
