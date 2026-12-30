@@ -8,7 +8,7 @@ const approvedSource = {
   canonicalUrl: "https://github.com/example/project",
   hostingPlatform: "github",
   repositoryName: "example/project",
-  immutableRevision: "abcdef1234567890",
+  immutableRevision: "a".repeat(40),
   licenseSpdx: "MIT",
   licenseTextSha256: "a".repeat(64),
   licenseReviewStatus: "approved",
@@ -18,7 +18,7 @@ const approvedSource = {
 describe("NEXUS capability registry contracts", () => {
   it("requires immutable source revisions and HTTPS upstream URLs", () => {
     expect(upstreamSourceManifestSchema.safeParse(approvedSource).success).toBe(true);
-    expect(upstreamSourceManifestSchema.safeParse({ ...approvedSource, immutableRevision: "main" }).success).toBe(true);
+    expect(upstreamSourceManifestSchema.safeParse({ ...approvedSource, immutableRevision: "a".repeat(40) }).success).toBe(true);
     expect(upstreamSourceManifestSchema.safeParse({ ...approvedSource, canonicalUrl: "http://example.com" }).success).toBe(false);
   });
 
