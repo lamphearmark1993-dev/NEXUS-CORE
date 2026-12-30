@@ -67,7 +67,15 @@
 
 **Exit evidence:** Prompt-injection tests, scope tests, and provider failure tests.
 
-## Phase 7 — Clients and platform validation
+## Phase 7 — Quantum and virtual compute
+
+- Implement a bounded state-vector quantum simulator with explicit qubit, gate, shot, and operation limits.
+- Generate workspace-scoped virtual compute manifests without implicit cloud provisioning.
+- Add simulation correctness tests and resource isolation before production worker deployment.
+
+**Exit evidence:** Bell-state and gate tests, 20-qubit resource-limit tests, workspace authorization tests, and explicit provider provisioning approval gates.
+
+## Phase 8 — Clients and platform validation
 
 - Build web and desktop clients against the versioned API.
 - Build Android client with Android 16 / API 36 as the target.
@@ -75,7 +83,7 @@
 
 **Exit evidence:** Reproducible build artifacts and recorded device test results.
 
-## Phase 8 — Production readiness
+## Phase 9 — Production readiness
 
 - Complete threat-model review, penetration testing, monitoring, incident response, recovery objectives, backup/restore, deployment rollback, and owner approval.
 - Keep production deployment separate from development commits.
