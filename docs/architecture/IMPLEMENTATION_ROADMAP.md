@@ -226,3 +226,14 @@
 - [Outstanding] Implement native OS tunnel adapters, provider authorization, encrypted secret storage, peer provisioning, and real connection-state verification.
 - [Outstanding] Implement Google Cast sender/receiver and Web Receiver, then Miracast/AirPlay/DLNA adapters where supported by platform APIs.
 - [Current limit] No VPN is connected and no casting session can be started yet; these commits define contracts and architecture only.
+
+
+### VPN control-plane vertical slice
+
+- [Implemented in branch] Added project-scoped VPN profile storage and queued connection-intent records in migration 007.
+- [Implemented in branch] Added authenticated profile list/create and idempotent enable/disable request APIs.
+- [Implemented in branch] Profile creation always starts disconnected/off; API responses distinguish requested state from observed OS tunnel state.
+- [Implemented in branch] Secret material is not stored in profile rows or returned by APIs; custom profiles require a `vault://` secret reference.
+- [Outstanding] Build secret vault integration and trusted agent command claiming/lease/ack protocol.
+- [Outstanding] Build Android VpnService client and native WireGuard tunnel lifecycle, then server provisioning and handshake verification.
+- [Outstanding] Add platform-specific adapters for Windows/Linux/macOS and provider integrations.
