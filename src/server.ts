@@ -13,6 +13,7 @@ import { creativeBriefSchema, creativeJobRequestSchema } from "./creative/contra
 import { capabilityRoutes } from "./capabilities/routes.js";
 import { torDirectoryRoutes } from "./tor/routes.js";
 import { vpnControlRoutes } from "./networking/routes.js";
+import { pluginRoutes } from "./plugins/routes.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -27,6 +28,7 @@ export function buildServer() {
   app.register(capabilityRoutes);
   app.register(torDirectoryRoutes);
   app.register(vpnControlRoutes);
+  app.register(pluginRoutes);
 
   app.get("/health/live", async () => ({ status: "ok" }));
 
