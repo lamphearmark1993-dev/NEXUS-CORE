@@ -338,7 +338,7 @@ export function buildServer() {
       }
       let result;
       try {
-        result = simulateQuantumCircuit({ qubits: parsed.data.qubits, gates: parsed.data.gates as QuantumGate[], shots: parsed.data.shots });
+        result = simulateQuantumCircuit({ qubits: parsed.data.qubits, gates: parsed.data.gates as QuantumGate[], ...(parsed.data.shots === undefined ? {} : { shots: parsed.data.shots }) });
       } catch (error) {
         await client.query("ROLLBACK");
         const message = error instanceof Error ? error.message : "Quantum simulation rejected";
