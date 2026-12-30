@@ -136,6 +136,22 @@ export function buildServer() {
     return reply.code(200).send(workItem);
   });
 
+
+  app.get("/v1/integrations/status", { preHandler: authenticate }, async () => ({
+    aiProviders: {
+      googleGemini: config.geminiApiKey ? "configured" : "not_configured"
+    },
+    googleWorkspace: {
+      driveOAuthClient: config.googleOAuthClientId && config.googleOAuthClientSecret && config.googleOAuthRedirectUri
+        ? "configured"
+        : "not_configured",
+      driveUserAuthorization: "not_connected",
+      docsApi: "not_implemented",
+      gmailApi: "not_implemented"
+    },
+    note: "Configuration status only. No provider calls or synchronization are implied."
+  }));
+
   app.setErrorHandler((error, request, reply) => {
     request.log.error({ err: { name: error.name, code: (error as { code?: string }).code } }, "Request failed");
     if (reply.sent) return;
