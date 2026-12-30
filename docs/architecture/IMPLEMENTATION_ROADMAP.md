@@ -272,3 +272,15 @@
 - [Outstanding] Build actual theme-aware client UI and theme picker.
 - [Outstanding] Implement persistent repository registry, GitHub App/provider adapters, webhook/polling monitor, isolated update branches, automated checks, SBOM and review dashboard.
 - [Important boundary] The connected GitHub listing currently exposes three repositories. NEXUS-CORE is the active development repo; `mmmm` is empty; `awesome-nodejs` needs tree/default-branch inspection. Account-wide monitoring is not active until NEXUS has an explicitly authorized provider installation and runtime credentials.
+
+
+## Phase 8.18 — Universal Plugin Discovery and Integration
+
+- [Implemented in branch] Added a typed plugin candidate schema and curated 17-repository shortlist across 12 domains.
+- [Implemented in branch] Added discovery statuses, integration styles, priorities, license findings, security notes and mandatory immutable-revision/sandbox/human-review flags.
+- [Implemented in branch] Added catalogue integrity, discovery-only state, license-note and domain-filter tests.
+- [Implemented in branch] Added cross-domain plugin discovery/integration lifecycle documentation.
+- [Outstanding] Persist plugin candidates and review evidence in the capability registry.
+- [Outstanding] Add official MCP registry ingestion, GitHub metadata/release/license adapters, SPDX extraction, SBOM, scanners and isolated sandbox evaluation.
+- [Outstanding] Build plugin discovery, comparison, approval and disable UI; add approved adapter runtime and scheduled upstream monitoring.
+- [Boundary] No candidate has been cloned, installed, connected or approved by this catalogue. External code and side effects remain blocked until all gates are passed.
