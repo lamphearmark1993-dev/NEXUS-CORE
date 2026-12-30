@@ -12,6 +12,8 @@ describe("persistent MCP server registry contracts",()=>{
   expect(mcpServerRegistrationRequestSchema.safeParse({...remote,executable:"untrusted-command"}).success).toBe(false);
   expect(mcpServerRegistrationRequestSchema.safeParse({...remote,networkHosts:["bad host"]}).success).toBe(false);
   expect(mcpServerRegistrationRequestSchema.safeParse({...remote,networkHosts:["127.0.0.1"]}).success).toBe(false);
+  expect(mcpServerRegistrationRequestSchema.safeParse({...remote,endpoint:"https://other.example.com/mcp"}).success).toBe(false);
+  expect(mcpServerRegistrationRequestSchema.safeParse({...remote,endpoint:"https://127.0.0.1/mcp",networkHosts:["127.0.0.1"]}).success).toBe(false);
  });
  it("requires local executable identifiers and no remote endpoint for STDIO",()=>{
   const local={serverId:"local-tools",displayName:"Local tools",transport:"stdio",publisher:"NEXUS",pinnedRevision:"b".repeat(40),executable:"nexus-mcp-runner"};
