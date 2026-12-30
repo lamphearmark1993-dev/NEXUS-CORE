@@ -22,8 +22,12 @@ export class GeminiProvider implements AIProvider {
     const response = await this.client.models.generateContent({
       model: this.model,
       contents: request.input,
-      ...(request.systemInstruction ? { config: { systemInstruction: request.systemInstruction } } : {}),
-      ...(request.maxOutputTokens ? { config: { maxOutputTokens: request.maxOutputTokens } } : {})
+      ...((request.systemInstruction || request.maxOutputTokens) ? {
+        config: {
+          ...(request.systemInstruction ? { systemInstruction: request.systemInstruction } : {}),
+          ...(request.maxOutputTokens ? { maxOutputTokens: request.maxOutputTokens } : {})
+        }
+      } : {})
     });
 
     return {
