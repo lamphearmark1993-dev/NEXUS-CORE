@@ -6,6 +6,7 @@ import rateLimit from "@fastify/rate-limit";
 import { config } from "./config.js";
 import { authenticate } from "./auth.js";
 import { checkDatabase, pool } from "./db.js";
+import { appendAuditEventInTransaction } from "./audit/audit.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -92,50 +93,73 @@ export function buildServer() {
     }
 
     const subjectId = request.authenticatedSubject!.subjectId;
-    const membership = await pool.query(
-      `SELECT role FROM project_memberships
-       WHERE project_id = $1 AND subject_id = $2 AND status = 'active'
-       LIMIT 1`,
-      [projectId, subjectId]
-    );
-    if (membership.rowCount === 0) {
-      return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
-    }
-    if (!["owner", "admin", "member"].includes(membership.rows[0].role)) {
-      return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Insufficient project permissions" } });
-    }
+    const client = await pool.connect();
+    try {
+      await client.query("BEGIN");
+      const membership = await client.query(
+        `SELECT role FROM project_memberships
+         WHERE project_id = $1 AND subject_id = $2 AND status = 'active'
+         LIMIT 1`,
+        [projectId, subjectId]
+      );
+      if (membership.rowCount === 0) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+      }
+      if (!["owner", "admin", "member"].includes(membership.rows[0].role)) {
+        await client.query("ROLLBACK");
+        return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Insufficient project permissions" } });
+      }
 
-    const requestDigest = createHash("sha256").update(JSON.stringify(parsed.data)).digest("hex");
-    const inserted = await pool.query(
-      `INSERT INTO work_items
-         (id, project_id, title, description, status, created_by, idempotency_key, request_digest)
-       VALUES ($1, $2, $3, $4, 'queued', $5, $6, $7)
-       ON CONFLICT (project_id, created_by, idempotency_key) DO NOTHING
-       RETURNING id, project_id AS "projectId", title, description, status,
-                 created_by AS "createdBy", created_at AS "createdAt", updated_at AS "updatedAt"`,
-      [randomUUID(), projectId, parsed.data.title, parsed.data.description ?? null, subjectId, idempotencyKey, requestDigest]
-    );
+      const requestDigest = createHash("sha256").update(JSON.stringify(parsed.data)).digest("hex");
+      const inserted = await client.query(
+        `INSERT INTO work_items
+           (id, project_id, title, description, status, created_by, idempotency_key, request_digest)
+         VALUES ($1, $2, $3, $4, 'queued', $5, $6, $7)
+         ON CONFLICT (project_id, created_by, idempotency_key) DO NOTHING
+         RETURNING id, project_id AS "projectId", title, description, status,
+                   created_by AS "createdBy", created_at AS "createdAt", updated_at AS "updatedAt"`,
+        [randomUUID(), projectId, parsed.data.title, parsed.data.description ?? null, subjectId, idempotencyKey, requestDigest]
+      );
 
-    if (inserted.rowCount === 1) {
-      return reply.code(201).send(inserted.rows[0]);
-    }
+      if (inserted.rowCount === 1) {
+        const workItem = inserted.rows[0];
+        await appendAuditEventInTransaction(client, {
+          projectId,
+          actorSubjectId: subjectId,
+          eventType: "work_item.created",
+          correlationId: request.id,
+          resourceType: "work_item",
+          resourceId: workItem.id,
+          payload: { workItemId: workItem.id, status: workItem.status, requestDigest }
+        });
+        await client.query("COMMIT");
+        return reply.code(201).send(workItem);
+      }
 
-    const existing = await pool.query(
-      `SELECT id, project_id AS "projectId", title, description, status,
-              created_by AS "createdBy", created_at AS "createdAt", updated_at AS "updatedAt",
-              request_digest AS "requestDigest"
-       FROM work_items
-       WHERE project_id = $1 AND created_by = $2 AND idempotency_key = $3
-       LIMIT 1`,
-      [projectId, subjectId, idempotencyKey]
-    );
-    if (existing.rowCount !== 1 || existing.rows[0].requestDigest !== requestDigest) {
-      return reply.code(409).send({ error: { code: "IDEMPOTENCY_CONFLICT", message: "Idempotency key was already used with a different request" } });
+      const existing = await client.query(
+        `SELECT id, project_id AS "projectId", title, description, status,
+                created_by AS "createdBy", created_at AS "createdAt", updated_at AS "updatedAt",
+                request_digest AS "requestDigest"
+         FROM work_items
+         WHERE project_id = $1 AND created_by = $2 AND idempotency_key = $3
+         LIMIT 1`,
+        [projectId, subjectId, idempotencyKey]
+      );
+      if (existing.rowCount !== 1 || existing.rows[0].requestDigest !== requestDigest) {
+        await client.query("ROLLBACK");
+        return reply.code(409).send({ error: { code: "IDEMPOTENCY_CONFLICT", message: "Idempotency key was already used with a different request" } });
+      }
+      const { requestDigest: _digest, ...workItem } = existing.rows[0];
+      await client.query("COMMIT");
+      return reply.code(200).send(workItem);
+    } catch (error) {
+      try { await client.query("ROLLBACK"); } catch { /* connection may already be aborted */ }
+      throw error;
+    } finally {
+      client.release();
     }
-    const { requestDigest: _digest, ...workItem } = existing.rows[0];
-    return reply.code(200).send(workItem);
   });
-
 
   app.get("/v1/integrations/status", { preHandler: authenticate }, async () => ({
     aiProviders: {
