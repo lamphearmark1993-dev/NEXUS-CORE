@@ -1,5 +1,5 @@
 import {describe,expect,it} from "vitest";
-import {evaluateToolInvocation,mcpServerRegistrationSchema,mcpToolDescriptorSchema} from "../../src/plugins/contracts.js";
+import {evaluateToolInvocation,mcpServerRegistrationSchema,mcpToolDescriptorSchema,toolInvocationPolicyPreviewSchema} from "../../src/plugins/contracts.js";
 const readTool={name:"search_docs",description:"Search approved project documents",inputSchema:{type:"object",properties:{query:{type:"string"}},required:["query"]},risk:"read_only",requiredScopes:["project.read"]} as const;
 describe("MCP gateway contracts and policy",()=>{
  it("requires HTTPS for remote servers and immutable revisions for approved servers",()=>{
@@ -21,6 +21,9 @@ describe("MCP gateway contracts and policy",()=>{
   expect(evaluateToolInvocation({serverApproved:true,tool:readTool,grantedScopes:["project.read"]}).allowed).toBe(true);
   expect(evaluateToolInvocation({serverApproved:true,tool:readTool,grantedScopes:[]}).allowed).toBe(false);
   expect(evaluateToolInvocation({serverApproved:false,tool:readTool,grantedScopes:["project.read"]}).allowed).toBe(false);
+ });
+ it("does not let a client claim human approval through the preview API",()=>{
+  expect(toolInvocationPolicyPreviewSchema.safeParse({serverApproved:true,tool:readTool,grantedScopes:["project.read"],explicitHumanApproval:true}).success).toBe(false);
  });
  it("blocks side effects until explicit human approval",()=>{
   const writeTool={...readTool,name:"create_issue",risk:"external_write"} as const;
