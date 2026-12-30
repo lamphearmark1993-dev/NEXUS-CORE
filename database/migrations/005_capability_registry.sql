@@ -20,6 +20,7 @@ CREATE TABLE IF NOT EXISTS upstream_sources (
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),
   UNIQUE (project_id, canonical_url, immutable_revision),
+  UNIQUE (id, project_id),
   CHECK (license_review_status <> 'approved' OR (license_spdx IS NOT NULL AND license_text_sha256 IS NOT NULL))
 );
 
@@ -60,28 +61,34 @@ CREATE TABLE IF NOT EXISTS capability_packs (
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),
   UNIQUE (project_id, capability_id),
+  UNIQUE (id, project_id),
   CHECK (integration_mode <> 'rejected' OR lifecycle_status = 'blocked'),
   CHECK (lifecycle_status <> 'production_eligible' OR (sbom_sha256 IS NOT NULL AND jsonb_array_length(test_evidence_refs) > 0))
 );
 
 CREATE TABLE IF NOT EXISTS capability_pack_sources (
-  capability_pack_id uuid NOT NULL REFERENCES capability_packs(id) ON DELETE CASCADE,
-  upstream_source_id uuid NOT NULL REFERENCES upstream_sources(id) ON DELETE RESTRICT,
+  project_id uuid NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+  capability_pack_id uuid NOT NULL,
+  upstream_source_id uuid NOT NULL,
   source_role text NOT NULL DEFAULT 'primary' CHECK (source_role IN ('primary','dependency','reference')),
   created_at timestamptz NOT NULL DEFAULT now(),
-  PRIMARY KEY (capability_pack_id, upstream_source_id)
+  PRIMARY KEY (project_id, capability_pack_id, upstream_source_id),
+  FOREIGN KEY (capability_pack_id, project_id) REFERENCES capability_packs(id, project_id) ON DELETE CASCADE,
+  FOREIGN KEY (upstream_source_id, project_id) REFERENCES upstream_sources(id, project_id) ON DELETE RESTRICT
 );
 
 CREATE TABLE IF NOT EXISTS capability_evidence (
   id uuid PRIMARY KEY,
-  capability_pack_id uuid NOT NULL REFERENCES capability_packs(id) ON DELETE CASCADE,
+  project_id uuid NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+  capability_pack_id uuid NOT NULL,
   evidence_type text NOT NULL CHECK (evidence_type IN ('test','benchmark','sbom','security_scan','license_review','build_provenance','manual_review')),
   evidence_uri text,
   evidence_sha256 char(64) CHECK (evidence_sha256 IS NULL OR evidence_sha256 ~ '^[a-f0-9]{64}$'),
   outcome text NOT NULL CHECK (outcome IN ('passed','failed','warning','pending')),
   details jsonb NOT NULL DEFAULT '{}'::jsonb CHECK (jsonb_typeof(details) = 'object'),
   recorded_by text NOT NULL,
-  recorded_at timestamptz NOT NULL DEFAULT now()
+  recorded_at timestamptz NOT NULL DEFAULT now(),
+  FOREIGN KEY (capability_pack_id, project_id) REFERENCES capability_packs(id, project_id) ON DELETE CASCADE
 );
 
 CREATE INDEX IF NOT EXISTS capability_evidence_pack_idx
