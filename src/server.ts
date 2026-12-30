@@ -193,9 +193,9 @@ export function buildServer() {
     } catch {
       return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Approval summary is invalid or contains sensitive fields" } });
     }
-    const actionDigest = digestApprovalAction(parsed.data.actionType, actionSummary as never);
+    const actionDigest = digestApprovalAction(projectId, parsed.data.actionType, actionSummary as never);
     const canonicalExpiry = expiresAt.toISOString();
-    const requestDigest = digestApprovalRequest(parsed.data.actionType, actionSummary as never, canonicalExpiry);
+    const requestDigest = digestApprovalRequest(projectId, parsed.data.actionType, actionSummary as never, canonicalExpiry);
     const subjectId = request.authenticatedSubject!.subjectId;
     const client = await pool.connect();
     try {
@@ -301,6 +301,10 @@ export function buildServer() {
       if (membership.rowCount === 0) {
         await client.query("ROLLBACK");
         return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Project not found" } });
+      }
+      if (request.authenticatedSubject!.claims["nexus:principal_type"] !== "human") {
+        await client.query("ROLLBACK");
+        return reply.code(403).send({ error: { code: "HUMAN_APPROVER_REQUIRED", message: "Only an authenticated human principal may decide an approval" } });
       }
       if (!["owner", "admin"].includes(membership.rows[0].role)) {
         await client.query("ROLLBACK");
