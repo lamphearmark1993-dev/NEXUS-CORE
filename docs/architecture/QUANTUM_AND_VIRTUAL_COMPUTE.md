@@ -5,7 +5,7 @@
 - Classical complex-amplitude state-vector simulation with 2^n basis states.
 - Gates: H, X, Y, Z, S, T, RX, RY, RZ, CNOT, CZ, and SWAP.
 - Sampled measurement with up to 64 most frequent output bitstrings.
-- Limits: 64 circuit operations, 10,000 shots, and 80 million state-operation units.
+- Limits: 64 circuit operations, 10,000 shots, and 50 million state-operation units.
 - Not physical quantum hardware; no quantum advantage, noise model, fault tolerance, calibration, or error correction.
 
 ## Workspace virtual computers
