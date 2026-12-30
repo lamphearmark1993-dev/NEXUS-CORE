@@ -37,7 +37,8 @@ NEXUS CORE is the coordination and governance foundation for the NEXUS platform.
 | Owner dashboard | Visibility into work, approvals, and system state | Planned |
 | Android client | Android 16 / API 36 target | Planned; not device-tested |
 | Test and security validation | Gemini adapter input tests and CI typecheck/build/test workflow | Initial tests; CI result pending |
-
+| Quantum and virtual compute | Bounded 20-qubit classical simulator and project-scoped VM configuration manifests | Initial implementation; CI/runtime evidence pending |
+| 3D and game creation | AI 3D asset generation, Blender processing, Unity/Unreal editor automation, game generation, and QA | Architecture specified; implementation planned |
 
 ## Current implementation snapshot
 
@@ -88,6 +89,7 @@ Directories will be added with their first substantive files; empty directories 
 7. Add separated AI roles and controlled tool execution.
 8. Validate security boundaries and integration behavior with automated tests.
 9. Validate Android 16 compatibility on supported devices/emulators before claiming support.
+10. Implement the 3D and game creation architecture in phased, testable increments.
 
 ## Definition of done
 
@@ -105,7 +107,10 @@ Project ownership, creator-owned intellectual property, funding, partner rights,
 - Keep generated artifacts and local environment files out of version control.
 - Require review and tests for authorization, approval, audit, and deployment changes.
 
-
 ## Quantum & Virtual Compute Mode
 
 The feature branch includes a bounded classical state-vector quantum circuit simulator supporting up to 20 logical qubits, common single-qubit gates, CNOT/CZ/SWAP, and sampled measurements. Workspace owners and members can generate virtual compute configuration manifests with starter, standard, compute, quantum-lab, or bounded custom profiles. A manifest is not a provisioned VM or physical quantum computer. No cloud resource is created and no provider billing is initiated. See [Quantum & Virtual Compute Mode](docs/architecture/QUANTUM_AND_VIRTUAL_COMPUTE.md).
+
+## AI 3D & Game Creation Studio
+
+The architecture specification defines natural-language-to-3D and game workflows across 3D asset generation, procedural worlds, characters and animation, Blender, Unity, Unreal Engine, complete game scaffolding, and automated QA. It proposes provider-neutral integrations with Tripo, Meshy, and Hyper3D Rodin, plus version-aware Unity CLI and Unreal MCP/Python adapters. These are candidate integrations and planned capabilities; no external provider, editor, GPU worker, or engine adapter is represented as connected or complete. See [AI 3D & Game Creation Studio](docs/architecture/AI_3D_GAME_CREATION_STUDIO.md).
