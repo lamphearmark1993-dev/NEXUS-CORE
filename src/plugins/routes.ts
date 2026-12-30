@@ -1,6 +1,6 @@
 import type {FastifyInstance } from "fastify";
 import { authenticate } from "../auth.js";
-import { getPluginCatalogSnapshot,toolInvocationPolicyInputSchema,evaluateToolInvocation } from "./contracts.js";
+import { getPluginCatalogSnapshot,toolInvocationPolicyPreviewSchema,evaluateToolInvocation } from "./contracts.js";
 
 export async function pluginRoutes(app:FastifyInstance){
  app.get("/v1/plugins/catalog",{preHandler:authenticate},async()=>({
@@ -9,8 +9,8 @@ export async function pluginRoutes(app:FastifyInstance){
   note:"Discovery candidates only. No candidate is installed or approved by catalogue presence."
  }));
  app.post("/v1/plugins/policy/preview",{preHandler:authenticate},async(request,reply)=>{
-  const parsed=toolInvocationPolicyInputSchema.safeParse(request.body);
+  const parsed=toolInvocationPolicyPreviewSchema.safeParse(request.body);
   if(!parsed.success)return reply.code(400).send({error:{code:"VALIDATION_ERROR",message:"Invalid tool invocation policy input"}});
-  return evaluateToolInvocation(parsed.data);
+  return evaluateToolInvocation({...parsed.data,explicitHumanApproval:false,taskPrincipal:"agent"});
  });
 }
