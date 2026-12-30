@@ -15,7 +15,7 @@ export interface QuantumSimulationResult {
   limitations: string[];
 }
 
-const MAX_QUBITS = 20, MAX_GATES = 64, MAX_SHOTS = 10_000, MAX_STATE_OPERATIONS = 80_000_000;
+const MAX_QUBITS = 20, MAX_GATES = 64, MAX_SHOTS = 10_000, MAX_STATE_OPERATIONS = 50_000_000;
 function assertInteger(value: number, min: number, max: number, label: string): void {
   if (!Number.isInteger(value) || value < min || value > max) throw new Error(`${label} must be an integer from ${min} to ${max}`);
 }
