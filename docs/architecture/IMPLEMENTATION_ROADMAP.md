@@ -180,3 +180,15 @@
 - [Outstanding] Implement model gateway, agent orchestrator, tool registry, policy decision point, approval service, scoped memory, eval harness, and OpenTelemetry-compatible tracing.
 - [Outstanding] Integrate capability packs into OS Studio, Console Studio, Creative Studio, and development workflows through stable contracts.
 - **Exit evidence:** complete manifests, reviewed licenses, pinned source revisions, SBOM/provenance, security and regression tests, benchmark results, and owner approval. Architecture documents alone do not establish implementation or production readiness.
+
+
+## Phase 8.11 — Capability Registry Foundation
+
+- [Implemented in branch] Added `src/capabilities/contracts.ts` with strict Zod contracts for upstream source manifests and capability packs.
+- [Implemented in branch] Added `database/migrations/005_capability_registry.sql` with upstream source, capability pack, source-link, and evidence tables.
+- [Implemented in branch] Added `tests/unit/capability-contracts.test.ts` for immutable revision hashes, HTTPS source URLs, license evidence, safe sandbox defaults, and production eligibility gates.
+- [Outstanding] Add authenticated project-scoped or platform-admin API routes for source/capability registration and discovery; enforce role authorization and audit every state change.
+- [Outstanding] Add transition service that prevents lifecycle promotion without required license, security, SBOM, and test evidence.
+- [Outstanding] Execute migration in a disposable test database and run typecheck, unit tests, and integration tests.
+- [Outstanding] Add curated candidate source records only after exact upstream revision and license metadata are verified.
+- **Current limit:** source intake and capability registry are not yet connected to a repository cloning/evaluation worker; no external code is fetched or executed by this registry foundation.
