@@ -150,3 +150,12 @@ External projects are not blindly copied. Each capability must pass source prove
 Architecture: `docs/architecture/CAPABILITY_HARVEST_AND_INTEGRATION_FRAMEWORK.md`
 
 **Status:** Architecture and candidate reference catalog only. No blanket repository import or full capability integration is claimed.
+
+
+### Capability registry API foundation
+
+NEXUS CORE now includes project-scoped capability/source registry contracts, database schema, and authenticated API routes for registering immutable upstream revisions, registering capability packs, reviewing license/security metadata, and requesting lifecycle transitions. Registry writes are audited, new sources always begin pending review, and composite foreign keys enforce project isolation.
+
+API routes are defined in `src/capabilities/routes.ts`. Migration: `database/migrations/005_capability_registry.sql`.
+
+**Implementation boundary:** no repository cloning, isolated evaluation, SBOM generation, security scanning, or verified integrations are claimed. Those require the next worker/evidence pipeline and successful test execution.
