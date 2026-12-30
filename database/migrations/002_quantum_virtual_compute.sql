@@ -5,7 +5,7 @@ CREATE TABLE IF NOT EXISTS compute_environments (
  kind TEXT NOT NULL CHECK(kind IN ('general_virtual','quantum_simulator')),
  profile TEXT NOT NULL CHECK(profile IN ('starter','standard','compute','quantum-lab','custom')),
  specification JSONB NOT NULL, state TEXT NOT NULL CHECK(state IN ('configured','provisioning','ready','stopped','failed')),
- generated_by TEXT NOT NULL, idempotency_key TEXT NOT NULL,
+ generated_by TEXT NOT NULL, idempotency_key TEXT NOT NULL, request_digest CHAR(64) NOT NULL CHECK(length(request_digest)=64),
  created_at TIMESTAMPTZ NOT NULL DEFAULT now(), updated_at TIMESTAMPTZ NOT NULL DEFAULT now(),
  UNIQUE(project_id,generated_by,idempotency_key)
 );
