@@ -169,3 +169,14 @@
 - [Outstanding] Prototype an original educational kernel separately from the practical distribution pipeline.
 - [Outstanding] Add security scanning, license compliance checks, signed artifact manifests, update/rollback tests, and human-controlled release gates.
 - **Exit evidence:** reproducible clean-checkout build, reviewed licenses for every included component, successful VM boot and tests, SBOM/provenance, vulnerability report, and owner approval before distribution. No OS or hardware support is claimed from architecture documentation alone.
+
+
+## Phase 8.10 — Capability Harvest and NEXUS AI Control Plane
+
+- [Architecture added] Added `docs/architecture/CAPABILITY_HARVEST_AND_INTEGRATION_FRAMEWORK.md` covering repository discovery, capability extraction, license/provenance/security review, capability-pack lifecycle, AI orchestration, tool policy, sandboxing, observability, and staged integration.
+- [Outstanding] Implement typed capability/source manifests and lifecycle enums; persist immutable upstream revisions, license review, dependency graph, security status, SBOM, and provenance.
+- [Outstanding] Implement source discovery connectors for GitHub and additional public forges; distinguish discovered references from approved code.
+- [Outstanding] Implement isolated clone/build/test workers with default-deny network, resource limits, artifact scanning, and reproducible build records.
+- [Outstanding] Implement model gateway, agent orchestrator, tool registry, policy decision point, approval service, scoped memory, eval harness, and OpenTelemetry-compatible tracing.
+- [Outstanding] Integrate capability packs into OS Studio, Console Studio, Creative Studio, and development workflows through stable contracts.
+- **Exit evidence:** complete manifests, reviewed licenses, pinned source revisions, SBOM/provenance, security and regression tests, benchmark results, and owner approval. Architecture documents alone do not establish implementation or production readiness.
