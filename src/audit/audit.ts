@@ -57,7 +57,7 @@ function stableStringify(value: JsonValue | CanonicalAuditEvent): string {
     const keys = Object.keys(record).sort();
     return `{${keys.map((key) => `${JSON.stringify(key)}:${stableStringify(record[key] as JsonValue)}`).join(",")}}`;
   }
-  return JSON.stringify(value);
+  return JSON.stringify(value) ?? "null";
 }
 
 function digestEvent(event: CanonicalAuditEvent): string {
