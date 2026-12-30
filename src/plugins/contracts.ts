@@ -11,14 +11,16 @@ export const mcpServerRegistrationSchema=z.object({
  publisher:z.string().trim().min(1).max(200),
  pinnedRevision:z.string().regex(/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/).optional(),
  approved:booleanSchema(),
- allowedScopes:z.array(z.enum(["project.read","repository.read","knowledge.read","workflow.read","project.write","repository.propose_change","workflow.execute","device.control"])).default([]),
+ requestedScopes:z.array(z.enum(["project.read","repository.read","knowledge.read","workflow.read","project.write","repository.propose_change","workflow.execute","device.control"])).default([]),
  networkHosts:z.array(z.string().trim().min(3).max(253).refine(host=>host.split(".").length>=2&&host.split(".").every(label=>/^[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?$/i.test(label)))).max(30).default([]),
 }).strict().superRefine((v,c)=>{
  if(v.transport==="streamable_http"||v.transport==="sse_legacy"){
+  if(v.executable)c.addIssue({code:z.ZodIssueCode.custom,path:["executable"],message:"Remote MCP servers cannot specify a local executable"});
   if(!v.endpoint)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"HTTP transports require a registered endpoint"});
   else {try{const u=new URL(v.endpoint);if(u.protocol!=="https:"||u.username||u.password)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"Remote MCP endpoints must use HTTPS without embedded credentials"});}catch{}}
  }
  if(v.transport==="stdio"&&!v.executable)c.addIssue({code:z.ZodIssueCode.custom,path:["executable"],message:"STDIO servers require an executable identifier"});
+ if(v.transport==="stdio"&&v.endpoint)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"STDIO servers cannot specify a remote endpoint"});
  if(v.approved&&(!v.pinnedRevision||v.pinnedRevision.length<40))c.addIssue({code:z.ZodIssueCode.custom,path:["pinnedRevision"],message:"Approved servers require an immutable pinned revision"});
 });
 function booleanSchema(){return z.boolean().default(false);}
