@@ -34,3 +34,10 @@ A release must be blocked if any of the following is true:
 ## Exceptions
 
 Any exception requires a documented risk owner, scope, compensating controls, expiry date, and explicit approval. No exception may silently weaken project isolation or human approval gates.
+
+
+## Approval workflow implementation status
+
+The feature branch now includes project-scoped approval proposal, listing, and decision endpoints. The server computes a canonical SHA-256 digest from the project, action type, and normalized action summary. Proposal and decision requests require idempotency keys. Summaries reject secret-like field names and are limited to 8 KB. Decisions are restricted to active project owners/admins with the OIDC claim `nexus:principal_type=human`; requesters cannot decide their own proposals. Expired requests cannot be approved. Request and decision events are appended in the same database transaction as the state change.
+
+Approval is a recorded authorization decision only. No external action executor is implemented or implied. The identity provider must be configured to issue and protect the human-principal claim before the decision endpoint can be used. PostgreSQL integration tests and security review remain required.
