@@ -31,6 +31,8 @@ describe("approval digest", () => {
   it("rejects secret-like fields", () => {
     expect(() => normalizeApprovalSummary({ apiKey: "do-not-store" })).toThrow(/sensitive/i);
     expect(() => normalizeApprovalSummary({ nested: { refresh_token: "do-not-store" } })).toThrow(/sensitive/i);
+    expect(() => normalizeApprovalSummary(JSON.parse('{"__proto__":{"polluted":true}}'))).toThrow(/unsafe/i);
+    expect(() => normalizeApprovalSummary({ constructor: "unsafe" })).toThrow(/unsafe/i);
   });
 
   it("rejects arrays, non-JSON values, and oversized summaries", () => {
