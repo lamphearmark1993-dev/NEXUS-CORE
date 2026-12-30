@@ -30,7 +30,7 @@ NEXUS CORE is the coordination and governance foundation for the NEXUS platform.
 | Authorization | Project membership checks and basic role enforcement on work-item creation | Partial implementation |
 | Work records | PostgreSQL schema plus project/work-item read/create endpoints and atomic work-item creation audit | Initial implementation; DB tests pending |
 | Approval queue | Approval schema and API contract; runtime workflow not implemented | Design/schema only |
-| Audit history | Audit schema and policy; integrity service not implemented | Design/schema only |
+| Audit history | Hash-chained event writer, append-only triggers, project audit reads, and chain verification | Initial implementation; DB tests pending |
 | API foundation | Fastify API, health checks, config validation, rate limits, OpenAPI draft | Initial implementation; CI pending |
 | AI provider adapters | Provider-neutral contract and Gemini SDK adapter; key not configured | Adapter implemented; not connected |
 | Google Workspace | Drive, Docs, and Sheets read adapters with per-file OAuth scope; no user authorization | Adapters scaffolded; not connected |
