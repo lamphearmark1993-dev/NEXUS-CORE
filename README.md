@@ -182,3 +182,8 @@ NEXUS now has architecture and validation contracts for human-guided scientific 
 ### 100-Helper Workforce and Auto-Continuation
 
 NEXUS CORE now defines a ranked catalogue of 100 specialist helper roles, natural-language domain routing, task/step contracts, approval classification, and a bounded auto-continuation decision engine. The engine pauses for human approval, unresolved blockers, disabled continuation, or exhausted budgets. Persistent orchestration workers and live multi-model execution remain future implementation work. See `docs/architecture/100_HELPER_WORKFORCE_AND_AUTO_CONTINUATION.md`.
+
+
+### Interface Themes and Repository Intelligence
+
+NEXUS now defines eight interface theme presets (Nebula Command, Aurora Glass, Obsidian Studio, Cyberpunk Neon, Solar Flare, Deep Ocean, Minimal Light, and Retro Terminal), plus typed repository registration and conservative update-policy contracts. Dependabot is configured to propose weekly npm and GitHub Actions dependency updates for this repository. Cross-repository continuous monitoring requires explicit provider installation and runtime credentials; repository changes remain reviewable pull requests and are not auto-merged or deployed. See `docs/architecture/INTERFACE_THEMES_AND_REPOSITORY_AUTOMATION.md`.
