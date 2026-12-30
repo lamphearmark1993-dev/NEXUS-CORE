@@ -287,3 +287,28 @@ These are examples for evaluation, not a blanket endorsement or a claim of integ
 ## Explicit non-claims
 
 This document does not mean NEXUS has harvested every public repository, imported these projects, gained access to vendor APIs, or implemented every listed capability. It defines the systematic process and target architecture. Actual integration and validation must be recorded per capability.
+ 
+
+## Implemented registry foundation
+
+The current NEXUS CORE branch now contains:
+
+- `src/capabilities/contracts.ts`: strict Zod contracts for upstream source manifests and capability packs.
+- `src/capabilities/routes.ts`: authenticated project-scoped endpoints for listing sources and capabilities, registering immutable source revisions, registering capability packs, reviewing source license/security status, and proposing lifecycle transitions.
+- `database/migrations/005_capability_registry.sql`: tenant-scoped source, capability, source-link, and evidence tables. Composite foreign keys prevent a capability in one project from linking to a source in another project.
+- `tests/unit/capability-contracts.test.ts`: schema tests for immutable revisions, HTTPS URLs, license evidence, sandbox defaults, and production gates.
+
+All new source records are forced to pending license and security review even if a submitted manifest claims approval. Only a human principal with project owner/admin privileges can record source reviews or request lifecycle promotion. Mutations use project membership locks and append audit events. Review notes are represented in the audit chain by a SHA-256 digest rather than storing the note text.
+
+### API surface
+
+- `GET /v1/projects/:projectId/capability-sources`
+- `POST /v1/projects/:projectId/capability-sources`
+- `POST /v1/projects/:projectId/capability-sources/:sourceId/review`
+- `GET /v1/projects/:projectId/capabilities`
+- `POST /v1/projects/:projectId/capability-packs`
+- `POST /v1/projects/:projectId/capabilities/:capabilityId/review`
+
+### Current execution boundary
+
+This is a registry and review API, not a repository execution service. It does not clone repositories, execute builds, scan dependencies, generate SBOMs, or independently verify tests. Lifecycle promotion beyond evaluation is blocked unless required evidence exists in the database; the evidence-writing worker/API is not yet implemented. The migration and test suite have not yet been executed in a real PostgreSQL/Node environment. No source is automatically approved or integrated.
