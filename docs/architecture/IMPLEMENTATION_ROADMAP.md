@@ -78,9 +78,14 @@
 ## Phase 8 — AI 3D & Game Creation Studio
 
 ### 8.1 Contracts and orchestration
-- Define versioned creative briefs, dependency graphs, jobs, assets, artifacts, provider connections, engine connections, and QA records.
-- Implement provider-neutral 3D generation contracts and engine-neutral project operations.
-- Add project isolation, idempotency, job cancellation, bounded retries, quotas, and audit events.
+- [Initial implementation] Added Zod contracts for creative briefs, job requests, engine identifiers, lifecycle states, and bounded asset metadata.
+- [Initial implementation] Added project-scoped creative brief creation/list endpoints and creative job create/list/detail endpoints.
+- [Initial implementation] Job creation enforces active project membership, optional brief ownership, idempotency, request digests, bounded priority/attempts, and atomic audit events.
+- [Initial implementation] Added migration `003_creative_studio.sql` for briefs, jobs, assets, provider/engine connection state, artifacts, and QA records.
+- [Initial implementation] Added OpenAPI descriptions and unit tests for contract validation.
+- [Outstanding] Implement provider-neutral 3D generation contracts and engine-neutral project operations.
+- [Outstanding] Add job cancellation, worker claiming/leases, bounded retries, quotas, and worker execution isolation.
+- [Outstanding] Execute migration and API integration tests against PostgreSQL; verify CI.
 
 ### 8.2 3D asset generation
 - Evaluate Tripo, Meshy, and Hyper3D Rodin against a fixed benchmark set.
