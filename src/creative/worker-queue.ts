@@ -168,7 +168,11 @@ export async function completeCreativeJob(
 export async function failCreativeJob(jobId: string, workerId: string, errorSummary: string): Promise<"queued" | "failed" | "stale"> {
   const id = z.string().uuid().parse(jobId);
   const worker = workerIdSchema.parse(workerId);
-  const summary = z.string().trim().min(1).max(2000).parse(errorSummary);
+  const rawSummary = z.string().trim().min(1).max(2000).parse(errorSummary);
+  const summary = rawSummary
+    .replace(/(api[_-]?key|authorization|bearer|token|secret|password)\\s*[:=]\\s*[^\\s,;]+/gi, "$1=[REDACTED]")
+    .replace(/[\\r\\n]+/g, " ")
+    .slice(0, 2000);
   const client = await pool.connect();
   try {
     await client.query("BEGIN");
@@ -200,7 +204,7 @@ export async function failCreativeJob(jobId: string, workerId: string, errorSumm
       correlationId: id,
       resourceType: "creative_job",
       resourceId: id,
-      payload: { workerId: worker, attemptCount: job.attempt_count, maxAttempts: job.max_attempts, errorSummary: summary }
+      payload: { workerId: worker, attemptCount: job.attempt_count, maxAttempts: job.max_attempts, errorDigest: createHash("sha256").update(summary).digest("hex") }
     });
     await client.query("COMMIT");
     return nextStatus;
