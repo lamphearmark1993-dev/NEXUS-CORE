@@ -215,7 +215,8 @@ export function buildServer() {
         ? "configured"
         : "not_configured",
       driveUserAuthorization: "not_connected",
-      docsApi: "not_implemented",
+      docsApiAdapter: "installed_not_connected",
+      sheetsApiAdapter: "installed_not_connected",
       gmailApi: "not_implemented"
     },
     note: "Configuration status only. No provider calls or synchronization are implied."
