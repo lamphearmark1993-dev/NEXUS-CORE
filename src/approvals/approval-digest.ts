@@ -40,14 +40,14 @@ export function normalizeApprovalSummary(value: unknown): Record<string, JsonVal
   return normalized as Record<string, JsonValue>;
 }
 
-export function digestApprovalAction(actionType: string, summary: Record<string, JsonValue>): string {
+export function digestApprovalAction(projectId: string, actionType: string, summary: Record<string, JsonValue>): string {
   return createHash("sha256")
-    .update(stable({ actionType, actionSummary: summary }))
+    .update(stable({ projectId, actionType, actionSummary: summary }))
     .digest("hex");
 }
 
-export function digestApprovalRequest(actionType: string, summary: Record<string, JsonValue>, expiresAt: string): string {
+export function digestApprovalRequest(projectId: string, actionType: string, summary: Record<string, JsonValue>, expiresAt: string): string {
   return createHash("sha256")
-    .update(stable({ actionType, actionSummary: summary, expiresAt }))
+    .update(stable({ projectId, actionType, actionSummary: summary, expiresAt }))
     .digest("hex");
 }
