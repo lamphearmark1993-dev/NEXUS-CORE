@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 type JsonValue = string | number | boolean | null | JsonValue[] | { [key: string]: JsonValue };
 
 const forbiddenKey = /(authorization|access.?token|refresh.?token|secret|password|api.?key|credential|cookie|private.?key)/i;
+const unsafeObjectKey = /^(?:__proto__|prototype|constructor)$/i;
 
 function normalize(value: unknown, depth = 0): JsonValue {
   if (depth > 10) throw new Error("Approval summary nesting exceeds the allowed depth");
@@ -10,9 +11,9 @@ function normalize(value: unknown, depth = 0): JsonValue {
   if (typeof value === "number" && Number.isFinite(value)) return value;
   if (Array.isArray(value)) return value.map((entry) => normalize(entry, depth + 1));
   if (typeof value === "object" && Object.getPrototypeOf(value) === Object.prototype) {
-    const result: Record<string, JsonValue> = {};
+    const result: Record<string, JsonValue> = Object.create(null) as Record<string, JsonValue>;
     for (const [key, entry] of Object.entries(value)) {
-      if (forbiddenKey.test(key)) throw new Error("Approval summary contains a prohibited sensitive field");
+      if (forbiddenKey.test(key) || unsafeObjectKey.test(key)) throw new Error("Approval summary contains a prohibited sensitive or unsafe field");
       result[key] = normalize(entry, depth + 1);
     }
     return result;
