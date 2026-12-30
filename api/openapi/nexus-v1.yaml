@@ -382,6 +382,93 @@ paths:
           $ref: "#/components/responses/Unauthenticated"
         "403":
           $ref: "#/components/responses/Forbidden"
+  /v1/projects/{projectId}/creative/briefs:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List project creative briefs
+      operationId: listCreativeBriefs
+      responses:
+        "200":
+          description: Authorized creative briefs
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project not found
+    post:
+      summary: Create a versioned natural-language creative brief
+      operationId: createCreativeBrief
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreativeBriefInput"
+      responses:
+        "201":
+          description: Brief stored and audit event appended
+        "400":
+          description: Invalid creative brief
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project not found
+  /v1/projects/{projectId}/creative/jobs:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List project creative jobs
+      operationId: listCreativeJobs
+      responses:
+        "200":
+          description: Authorized creative jobs and lifecycle state
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project not found
+    post:
+      summary: Queue a project-scoped creative job
+      operationId: createCreativeJob
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreativeJobInput"
+      responses:
+        "202":
+          description: Job queued for a worker; no provider call or execution is implied
+        "200":
+          description: Idempotent replay of an identical job request
+        "400":
+          description: Invalid creative job request
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project or brief not found
+        "409":
+          description: Idempotency key conflict
+  /v1/projects/{projectId}/creative/jobs/{jobId}:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+      - name: jobId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    get:
+      summary: Read a creative job and its lifecycle status
+      operationId: getCreativeJob
+      responses:
+        "200":
+          description: Authorized creative job
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Job not found
 components:
   securitySchemes:
     bearerAuth:
@@ -462,6 +549,80 @@ components:
         description:
           type: string
           maxLength: 10000
+    CreativeBriefInput:
+      type: object
+      required: [title, goal]
+      additionalProperties: false
+      properties:
+        title:
+          type: string
+          minLength: 1
+          maxLength: 160
+        goal:
+          type: string
+          minLength: 1
+          maxLength: 12000
+        engine:
+          type: string
+          enum: [unity, unreal, blender]
+        engineVersion:
+          type: string
+          maxLength: 80
+        platforms:
+          type: array
+          maxItems: 12
+          items:
+            type: string
+            maxLength: 80
+        genre:
+          type: string
+          maxLength: 120
+        artDirection:
+          type: string
+          maxLength: 4000
+        mechanics:
+          type: array
+          maxItems: 100
+          items:
+            type: string
+            maxLength: 500
+        constraints:
+          type: array
+          maxItems: 100
+          items:
+            type: string
+            maxLength: 500
+        allowExternalProviders:
+          type: boolean
+          default: false
+        budgetLimitUsd:
+          type: number
+          minimum: 0
+          maximum: 100000
+    CreativeJobInput:
+      type: object
+      required: [jobType]
+      additionalProperties: false
+      properties:
+        briefId:
+          type: string
+          format: uuid
+        jobType:
+          type: string
+          enum: [asset_generation, asset_processing, scene_generation, game_scaffold, engine_operation, build, qa, repair, export]
+        input:
+          type: object
+          additionalProperties: true
+        priority:
+          type: integer
+          minimum: 0
+          maximum: 100
+          default: 50
+        maxAttempts:
+          type: integer
+          minimum: 1
+          maximum: 5
+          default: 3
     ApprovalProposal:
       type: object
       required: [actionType, actionSummary, expiresAt]
