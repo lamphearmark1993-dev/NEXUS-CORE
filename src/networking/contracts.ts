@@ -25,7 +25,7 @@ export const vpnProfileSchema = z.object({
   if (value.mode === "self_hosted" && value.provider !== "nexus_self_hosted_wireguard") {
     ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["provider"], message: "Self-hosted profiles must use the NEXUS WireGuard provider type" });
   }
-  if (value.mode === "custom_configuration" && !value.configSecretRef) {
+  if (value.mode === "custom_configuration" && (!value.configSecretRef || !value.configSecretRef.startsWith("vault://"))) {
     ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["configSecretRef"], message: "Custom VPN configuration must reference an encrypted secret; never submit private keys inline" });
   }
   if (value.platform === "android_tv" && value.provider === "windscribe" && value.protocol === "openvpn") {
