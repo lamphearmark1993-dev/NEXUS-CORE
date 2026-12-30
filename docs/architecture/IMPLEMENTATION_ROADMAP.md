@@ -88,9 +88,12 @@
 - [Outstanding] Execute migration and API integration tests against PostgreSQL; verify CI.
 
 ### 8.2 3D asset generation
-- Evaluate Tripo, Meshy, and Hyper3D Rodin against a fixed benchmark set.
-- Implement a mock provider for CI and one live provider only after credentials, terms, data handling, and cost limits are approved.
-- Support text/image/multi-view inputs where provider capabilities permit, asynchronous job status, downloads, provenance, validation, and asset cataloging.
+- [Initial implementation] Added a server-side Meshy API v2 text-to-3D client with bounded prompt/model/format options, task polling, response validation, timeouts, and sanitized error handling.
+- [Initial implementation] Added optional server-side MESHY_API_KEY configuration and a non-secret integration status that distinguishes configured from connected.
+- [Outstanding] Add Meshy image/multi-image and processing workflows; add Tripo v3 and Rodin adapters behind the common provider contract.
+- [Outstanding] Evaluate providers against a fixed benchmark set and cost/rights/data-retention criteria.
+- [Outstanding] Implement mock provider for CI, provider usage/cost accounting, task worker, artifact downloads, provenance, validation, and asset catalog.
+- A configured API key alone must not trigger paid generation; the worker must enforce project policy, budget, and any required human approval.
 
 ### 8.3 Blender processing
 - Build an isolated Blender worker for mesh inspection, cleanup, UV/material checks, LODs, rigging metadata, rendering, and export.
