@@ -3,6 +3,7 @@
 
 CREATE TABLE IF NOT EXISTS upstream_sources (
   id uuid PRIMARY KEY,
+  project_id uuid NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
   canonical_url text NOT NULL CHECK (canonical_url LIKE 'https://%'),
   hosting_platform text NOT NULL CHECK (hosting_platform IN ('github','gitlab','codeberg','official_forge','vendor','other')),
   repository_name text NOT NULL CHECK (length(trim(repository_name)) BETWEEN 1 AND 200),
@@ -18,7 +19,7 @@ CREATE TABLE IF NOT EXISTS upstream_sources (
   created_by text NOT NULL,
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),
-  UNIQUE (canonical_url, immutable_revision),
+  UNIQUE (project_id, canonical_url, immutable_revision),
   CHECK (license_review_status <> 'approved' OR (license_spdx IS NOT NULL AND license_text_sha256 IS NOT NULL))
 );
 
@@ -27,7 +28,8 @@ CREATE INDEX IF NOT EXISTS upstream_sources_review_idx
 
 CREATE TABLE IF NOT EXISTS capability_packs (
   id uuid PRIMARY KEY,
-  capability_id text NOT NULL UNIQUE CHECK (capability_id ~ '^[a-z][a-z0-9_.-]{2,119}$'),
+  project_id uuid NOT NULL REFERENCES projects(id) ON DELETE CASCADE,
+  capability_id text NOT NULL CHECK (capability_id ~ '^[a-z][a-z0-9_.-]{2,119}$'),
   name text NOT NULL CHECK (length(trim(name)) BETWEEN 1 AND 160),
   domain text NOT NULL CHECK (domain IN (
     'ai_reasoning','knowledge_data','software_engineering','os_console',
@@ -57,6 +59,7 @@ CREATE TABLE IF NOT EXISTS capability_packs (
   created_by text NOT NULL,
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),
+  UNIQUE (project_id, capability_id),
   CHECK (integration_mode <> 'rejected' OR lifecycle_status = 'blocked'),
   CHECK (lifecycle_status <> 'production_eligible' OR (sbom_sha256 IS NOT NULL AND jsonb_array_length(test_evidence_refs) > 0))
 );
