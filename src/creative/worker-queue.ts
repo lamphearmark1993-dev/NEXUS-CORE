@@ -170,8 +170,8 @@ export async function failCreativeJob(jobId: string, workerId: string, errorSumm
   const worker = workerIdSchema.parse(workerId);
   const rawSummary = z.string().trim().min(1).max(2000).parse(errorSummary);
   const summary = rawSummary
-    .replace(/(api[_-]?key|authorization|bearer|token|secret|password)\\s*[:=]\\s*[^\\s,;]+/gi, "$1=[REDACTED]")
-    .replace(/[\\r\\n]+/g, " ")
+    .replace(/(api[_-]?key|authorization|bearer|token|secret|password)\s*[:=]\s*[^\s,;]+/gi, "$1=[REDACTED]")
+    .replace(/[\r\n]+/g, " ")
     .slice(0, 2000);
   const client = await pool.connect();
   try {
