@@ -312,7 +312,7 @@ components:
           maxLength: 10000
     ApprovalProposal:
       type: object
-      required: [actionType, actionSummary, actionDigest, expiresAt]
+      required: [actionType, actionSummary, expiresAt]
       additionalProperties: false
       properties:
         actionType:
@@ -322,11 +322,6 @@ components:
         actionSummary:
           type: object
           additionalProperties: true
-        actionDigest:
-          type: string
-          minLength: 64
-          maxLength: 64
-          pattern: "^[a-f0-9]{64}$"
         expiresAt:
           type: string
           format: date-time
