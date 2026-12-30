@@ -24,7 +24,7 @@ export class GoogleDriveAdapter {
     const pageSize = Math.min(Math.max(options.pageSize ?? 25, 1), 100);
     const response = await this.drive.files.list({
       pageSize,
-      pageToken: options.pageToken,
+      ...(options.pageToken ? { pageToken: options.pageToken } : {}),
       q: options.query ? `trashed = false and (${options.query})` : "trashed = false",
       orderBy: "modifiedTime desc",
       fields: "nextPageToken,files(id,name,mimeType,modifiedTime,webViewLink)"
