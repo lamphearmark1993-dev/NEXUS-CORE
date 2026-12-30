@@ -197,3 +197,8 @@ NEXUS now includes a typed, cross-domain discovery catalogue of 17 high-value up
 ### MCP Plugin Gateway foundation
 
 Added authenticated endpoints `GET /v1/plugins/catalog` and `POST /v1/plugins/policy/preview`, plus typed MCP server/tool contracts. The policy evaluator defaults to deny: unapproved servers and missing scopes are blocked; read-only tools may proceed only with granted scopes; external writes, financial actions, destructive operations, physical-device controls and code execution require explicit human approval. The preview API cannot self-assert server trust, permissions or approval; it fails closed until server registrations and grants are persisted. This is a policy foundation, not a live MCP transport or installed server runtime.
+
+
+### Persistent MCP server registry foundation
+
+Added migration `008_mcp_plugin_registry.sql` and project-scoped endpoints to list and register MCP servers and submit an approval decision. New registrations require an immutable revision and always begin pending; requested scopes are stored separately from granted permissions. Approval requires an authenticated human owner/admin and license, SBOM and security evidence references, with an audit event. The routes record configuration only: they do not launch local processes, connect to remote servers, verify evidence contents, or grant tool scopes. Migration execution and database integration tests remain pending.
