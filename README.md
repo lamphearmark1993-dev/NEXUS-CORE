@@ -114,3 +114,7 @@ The feature branch includes a bounded classical state-vector quantum circuit sim
 ## AI 3D & Game Creation Studio
 
 The architecture specification defines natural-language-to-3D and game workflows across 3D asset generation, procedural worlds, characters and animation, Blender, Unity, Unreal Engine, complete game scaffolding, and automated QA. It proposes provider-neutral integrations with Tripo, Meshy, and Hyper3D Rodin, plus version-aware Unity CLI and Unreal MCP/Python adapters. These are candidate integrations and planned capabilities; no external provider, editor, GPU worker, or engine adapter is represented as connected or complete. See [AI 3D & Game Creation Studio](docs/architecture/AI_3D_GAME_CREATION_STUDIO.md).
+
+### Initial Creative Studio implementation
+
+The feature branch now includes a project-scoped creative brief contract, brief creation/list endpoints, an idempotent creative job queue record API, job listing/detail endpoints, and migration `003_creative_studio.sql` for briefs, jobs, assets, provider and engine connection status, artifacts, and QA run metadata. Zod contracts and unit tests cover brief/job validation and bounds. These endpoints store and audit job requests; there is not yet a background worker, live 3D provider adapter, asset download pipeline, editor connection, or actual job execution. Database migration execution and CI results remain unverified.
