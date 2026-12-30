@@ -145,3 +145,14 @@
 - [Outstanding] Add rights-aware workflows for original genre-inspired games, authorized remakes, authorized ports, and clean-room compatibility implementations. A supplied ROM/file is not proof of reproduction or distribution rights.
 - [Outstanding] Integrate these targets with isolated workers, artifact storage, cost/approval controls, audit history, CI, and QA evidence.
 - **Exit evidence:** Passing end-to-end original 2D game build; passing SNES and N64 homebrew ROM builds and emulator tests; and a documented authorized port with parity tests. Emulator results must not be represented as physical hardware tests.
+
+
+## Phase 8.8 — Universal console platform
+
+- [Architecture added] Added `docs/architecture/UNIVERSAL_CONSOLE_PLATFORM.md` with a broad console/handheld catalogue, target adapter contract, access states, closed-console workflow, retro homebrew candidates, and separate emulator/devkit/retail/certification evidence.
+- [Outstanding] Add typed platform registry and adapter capability contracts, including hardware revisions, toolchain versions, rights/access status, asset profiles, build targets, and QA evidence.
+- [Outstanding] Prioritize public and maintained homebrew toolchains for NES, Game Boy/Color, GBA, SNES, Genesis, PS1, N64, DS, PSP, and Dreamcast after legal/license and reproducibility review.
+- [Outstanding] Research GameCube/Wii and other legacy platforms separately; do not use leaked or restricted SDKs.
+- [Outstanding] Implement authorized console SDK connections for Switch/Switch 2, PlayStation 4/5, and Xbox One/Series only after platform-holder approval and verified licensed access.
+- [Outstanding] Build isolated per-toolchain images, asset converters, emulator test runners, artifact storage, hardware test records, and a live compatibility matrix.
+- **Exit evidence:** Each target progresses independently from reproducible hello-world build to original sample game, emulator tests, devkit/retail hardware tests where available, and certification evidence for closed platforms. No platform inherits another platform's validation status.
