@@ -159,3 +159,8 @@ NEXUS CORE now includes project-scoped capability/source registry contracts, dat
 API routes are defined in `src/capabilities/routes.ts`. Migration: `database/migrations/005_capability_registry.sql`.
 
 **Implementation boundary:** no repository cloning, isolated evaluation, SBOM generation, security scanning, or verified integrations are claimed. Those require the next worker/evidence pipeline and successful test execution.
+
+
+### Tor and dark-web discovery foundation
+
+NEXUS CORE includes a project-scoped curated directory for public Tor v3 onion website references, with strict URL validation, full-text search, human moderation, and audit logging. It does not currently connect to Tor, crawl onion sites, or verify that a listed site is live. See `docs/architecture/TOR_DARK_WEB_DISCOVERY.md`.
