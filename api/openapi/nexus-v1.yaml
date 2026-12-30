@@ -1,0 +1,660 @@
+openapi: 3.1.0
+info:
+  title: NEXUS CORE API
+  version: 1.0.0-draft
+  description: >
+    Initial API implementation exists on a feature branch; deployment and identity-provider configuration are not verified.
+servers:
+  - url: https://api.example.invalid
+    description: Placeholder; replace after environment selection.
+security:
+  - bearerAuth: []
+paths:
+  /v1/me:
+    get:
+      summary: Return the authenticated subject context
+      operationId: getCurrentSubject
+      responses:
+        "200":
+          description: Authenticated subject context
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/SubjectContext"
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+  /v1/projects/{projectId}/audit-events/verify:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: Verify the project's audit hash chain (owner/admin only)
+      operationId: verifyAuditChain
+      responses:
+        "200":
+          description: Chain integrity verification result
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [valid, checkedEvents]
+                properties:
+                  valid:
+                    type: boolean
+                  checkedEvents:
+                    type: integer
+                  failureSequence:
+                    type: string
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+  /v1/integrations/status:
+    get:
+      summary: Return non-secret integration configuration status
+      operationId: getIntegrationStatus
+      responses:
+        "200":
+          description: Provider and Workspace configuration state; does not imply live authorization
+          content:
+            application/json:
+              schema:
+                type: object
+                additionalProperties: true
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+  /v1/projects:
+    get:
+      summary: List projects visible to the authenticated subject
+      operationId: listProjects
+      responses:
+        "200":
+          description: Authorized project list
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/Project"
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+  /v1/projects/{projectId}/work-items:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List project-scoped work items
+      operationId: listWorkItems
+      responses:
+        "200":
+          description: Authorized work items
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/WorkItem"
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+    post:
+      summary: Create a project work item
+      operationId: createWorkItem
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreateWorkItem"
+      responses:
+        "201":
+          description: Work item created
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/WorkItem"
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "409":
+          description: Idempotency conflict
+
+  /v1/projects/{projectId}/compute-environments:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List generated virtual compute configurations for a workspace
+      operationId: listComputeEnvironments
+      responses:
+        "200":
+          description: Workspace compute manifests; configured does not mean provisioned
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      additionalProperties: true
+    post:
+      summary: Generate a virtual computer configuration without provisioning billable infrastructure
+      operationId: generateComputeEnvironment
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [name, kind, profile]
+              additionalProperties: false
+              properties:
+                name:
+                  type: string
+                  minLength: 1
+                  maxLength: 100
+                kind:
+                  type: string
+                  enum: [general_virtual, quantum_simulator]
+                profile:
+                  type: string
+                  enum: [starter, standard, compute, quantum-lab, custom]
+                vcpu:
+                  type: integer
+                  minimum: 1
+                  maximum: 32
+                memoryGiB:
+                  type: integer
+                  minimum: 1
+                  maximum: 128
+                storageGiB:
+                  type: integer
+                  minimum: 10
+                  maximum: 2000
+                maxQubits:
+                  type: integer
+                  minimum: 1
+                  maximum: 20
+      responses:
+        "201":
+          description: Virtual compute manifest created; no infrastructure was provisioned
+        "400":
+          description: Invalid compute specification
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "409":
+          description: Idempotency key conflict
+  /v1/projects/{projectId}/quantum/simulations:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List recent quantum simulation summaries for a workspace
+      operationId: listQuantumSimulations
+      responses:
+        "200":
+          description: Recent simulation summaries and measurement outcomes
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Workspace not found
+    post:
+      summary: Run a bounded quantum circuit on the classical NEXUS state-vector simulator
+      operationId: runQuantumSimulation
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [qubits, gates]
+              additionalProperties: false
+              properties:
+                qubits:
+                  type: integer
+                  minimum: 1
+                  maximum: 20
+                computeEnvironmentId:
+                  type: string
+                  format: uuid
+                  description: Optional workspace quantum-simulator environment generated through the compute-environments endpoint.
+                shots:
+                  type: integer
+                  minimum: 1
+                  maximum: 10000
+                gates:
+                  type: array
+                  maxItems: 64
+                  items:
+                    oneOf:
+                      - type: object
+                        required: [gate, target]
+                        properties:
+                          gate:
+                            enum: [H, X, Y, Z, S, T]
+                          target:
+                            type: integer
+                      - type: object
+                        required: [gate, target, angle]
+                        properties:
+                          gate:
+                            enum: [RX, RY, RZ]
+                          target:
+                            type: integer
+                          angle:
+                            type: number
+                      - type: object
+                        required: [gate, control, target]
+                        properties:
+                          gate:
+                            enum: [CNOT, CZ, SWAP]
+                          control:
+                            type: integer
+                          target:
+                            type: integer
+      responses:
+        "201":
+          description: Simulation result and bounded measurement summary
+        "400":
+          description: Invalid circuit or simulator resource limit exceeded
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Workspace not found
+  /v1/projects/{projectId}/approvals:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List approvals visible to the caller
+      operationId: listApprovals
+      responses:
+        "200":
+          description: Authorized approval requests
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: "#/components/schemas/Approval"
+    post:
+      summary: Submit a proposed gated action for human review
+      operationId: createApproval
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/ApprovalProposal"
+      responses:
+        "202":
+          description: Approval request stored; action has not been executed
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/Approval"
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+  /v1/projects/{projectId}/approvals/{approvalId}/decision:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+      - name: approvalId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    post:
+      summary: Record an authorized human approval decision
+      operationId: decideApproval
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [decision, reviewedDigest]
+              additionalProperties: false
+              properties:
+                decision:
+                  type: string
+                  enum: [approve, reject]
+                reviewedDigest:
+                  type: string
+                  minLength: 64
+                  maxLength: 64
+                  pattern: "^[a-f0-9]{64}$"
+                  description: Must match the immutable project-scoped action digest.
+      responses:
+        "200":
+          description: Decision recorded; execution is a separately controlled step
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+        "409":
+          description: Expired, replayed, or digest-mismatched decision
+  /v1/projects/{projectId}/audit-events:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: Read authorized project audit events
+      operationId: listAuditEvents
+      responses:
+        "200":
+          description: Authorized audit events
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      type: object
+                      additionalProperties: true
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "403":
+          $ref: "#/components/responses/Forbidden"
+  /v1/projects/{projectId}/creative/briefs:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List project creative briefs
+      operationId: listCreativeBriefs
+      responses:
+        "200":
+          description: Authorized creative briefs
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project not found
+    post:
+      summary: Create a versioned natural-language creative brief
+      operationId: createCreativeBrief
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreativeBriefInput"
+      responses:
+        "201":
+          description: Brief stored and audit event appended
+        "400":
+          description: Invalid creative brief
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project not found
+  /v1/projects/{projectId}/creative/jobs:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+    get:
+      summary: List project creative jobs
+      operationId: listCreativeJobs
+      responses:
+        "200":
+          description: Authorized creative jobs and lifecycle state
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project not found
+    post:
+      summary: Queue a project-scoped creative job
+      operationId: createCreativeJob
+      parameters:
+        - $ref: "#/components/parameters/IdempotencyKey"
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: "#/components/schemas/CreativeJobInput"
+      responses:
+        "202":
+          description: Job queued for a worker; no provider call or execution is implied
+        "200":
+          description: Idempotent replay of an identical job request
+        "400":
+          description: Invalid creative job request
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Project or brief not found
+        "409":
+          description: Idempotency key conflict
+  /v1/projects/{projectId}/creative/jobs/{jobId}:
+    parameters:
+      - $ref: "#/components/parameters/ProjectId"
+      - name: jobId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    get:
+      summary: Read a creative job and its lifecycle status
+      operationId: getCreativeJob
+      responses:
+        "200":
+          description: Authorized creative job
+        "401":
+          $ref: "#/components/responses/Unauthenticated"
+        "404":
+          description: Job not found
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: Placeholder scheme; issuer, audience, and validation policy must be configured.
+  parameters:
+    ProjectId:
+      name: projectId
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema:
+        type: string
+        minLength: 16
+        maxLength: 128
+  responses:
+    Unauthenticated:
+      description: Authentication is missing or invalid
+    Forbidden:
+      description: Caller is not authorized for this resource or action
+  schemas:
+    SubjectContext:
+      type: object
+      required: [subjectId]
+      properties:
+        subjectId:
+          type: string
+        displayName:
+          type: string
+    Project:
+      type: object
+      required: [id, slug, name, status]
+      properties:
+        id:
+          type: string
+          format: uuid
+        slug:
+          type: string
+        name:
+          type: string
+        status:
+          type: string
+          enum: [active, archived]
+    WorkItem:
+      type: object
+      required: [id, projectId, title, status]
+      properties:
+        id:
+          type: string
+          format: uuid
+        projectId:
+          type: string
+          format: uuid
+        title:
+          type: string
+        description:
+          type: string
+        status:
+          type: string
+          enum: [queued, in_progress, blocked, completed, cancelled]
+    CreateWorkItem:
+      type: object
+      required: [title]
+      additionalProperties: false
+      properties:
+        title:
+          type: string
+          minLength: 1
+          maxLength: 200
+        description:
+          type: string
+          maxLength: 10000
+    CreativeBriefInput:
+      type: object
+      required: [title, goal]
+      additionalProperties: false
+      properties:
+        title:
+          type: string
+          minLength: 1
+          maxLength: 160
+        goal:
+          type: string
+          minLength: 1
+          maxLength: 12000
+        engine:
+          type: string
+          enum: [unity, unreal, blender]
+        engineVersion:
+          type: string
+          maxLength: 80
+        platforms:
+          type: array
+          maxItems: 12
+          items:
+            type: string
+            maxLength: 80
+        genre:
+          type: string
+          maxLength: 120
+        artDirection:
+          type: string
+          maxLength: 4000
+        mechanics:
+          type: array
+          maxItems: 100
+          items:
+            type: string
+            maxLength: 500
+        constraints:
+          type: array
+          maxItems: 100
+          items:
+            type: string
+            maxLength: 500
+        allowExternalProviders:
+          type: boolean
+          default: false
+        budgetLimitUsd:
+          type: number
+          minimum: 0
+          maximum: 100000
+    CreativeJobInput:
+      type: object
+      required: [jobType]
+      additionalProperties: false
+      properties:
+        briefId:
+          type: string
+          format: uuid
+        jobType:
+          type: string
+          enum: [asset_generation, asset_processing, scene_generation, game_scaffold, engine_operation, build, qa, repair, export]
+        input:
+          type: object
+          additionalProperties: true
+        priority:
+          type: integer
+          minimum: 0
+          maximum: 100
+          default: 50
+        maxAttempts:
+          type: integer
+          minimum: 1
+          maximum: 5
+          default: 3
+    ApprovalProposal:
+      type: object
+      required: [actionType, actionSummary, expiresAt]
+      additionalProperties: false
+      properties:
+        actionType:
+          type: string
+          minLength: 2
+          maxLength: 120
+        actionSummary:
+          type: object
+          additionalProperties: true
+        expiresAt:
+          type: string
+          format: date-time
+    Approval:
+      type: object
+      required: [id, projectId, actionType, actionDigest, status, expiresAt]
+      properties:
+        id:
+          type: string
+          format: uuid
+        projectId:
+          type: string
+          format: uuid
+        actionType:
+          type: string
+        actionDigest:
+          type: string
+        status:
+          type: string
+          enum: [pending, approved, rejected, expired]
+        expiresAt:
+          type: string
+          format: date-time
