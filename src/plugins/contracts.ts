@@ -56,3 +56,16 @@ export function getPluginCatalogSnapshot(){
   id,repository,url,purpose,domain,integrationStyle,priority,status,licenseFinding,licenseScopeNote,fit,securityNotes,prerequisites
  }));
 }
+
+export const mcpServerRegistrationRequestSchema=mcpServerRegistrationSchema.extend({
+ pinnedRevision:z.string().regex(/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/),
+ approved:z.literal(false).default(false)
+}).strict();
+export const mcpServerApprovalEvidenceSchema=z.object({
+ licenseSpdx:z.string().trim().min(1).max(120),
+ licenseTextSha256:z.string().regex(/^[a-f0-9]{64}$/),
+ licenseEvidenceUrl:z.string().url().refine(v=>v.startsWith("https://")),
+ sbomSha256:z.string().regex(/^[a-f0-9]{64}$/),
+ securityEvidenceUrl:z.string().url().refine(v=>v.startsWith("https://")),
+ securityReviewNotes:z.string().trim().min(20).max(4000)
+}).strict();
