@@ -18,7 +18,10 @@ const mcpServerRegistrationBaseSchema=z.object({
 function refineMcpServerRegistration(v:z.infer<typeof mcpServerRegistrationBaseSchema>,c:z.RefinementCtx){
  if(v.transport==="streamable_http"||v.transport==="sse_legacy"){
   if(!v.endpoint)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"HTTP transports require a registered endpoint"});
-  else {try{const u=new URL(v.endpoint);if(u.protocol!=="https:"||u.username||u.password)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"Remote MCP endpoints must use HTTPS without embedded credentials"});}catch{}}
+  else {try{const u=new URL(v.endpoint);if(u.protocol!=="https:"||u.username||u.password)c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"Remote MCP endpoints must use HTTPS without embedded credentials"});
+   const host=u.hostname.toLowerCase();
+   if(host==="localhost"||host.endsWith(".localhost")||host.endsWith(".local")||host.endsWith(".internal")||host.includes(":")||/^\\d{1,3}(?:\\.\\d{1,3}){3}$/.test(host))c.addIssue({code:z.ZodIssueCode.custom,path:["endpoint"],message:"Remote MCP endpoints cannot target local or IP-literal hosts"});
+   if(!v.networkHosts.includes(host))c.addIssue({code:z.ZodIssueCode.custom,path:["networkHosts"],message:"The endpoint hostname must appear in the requested network host allowlist"});}catch{}}
   if(v.executable)c.addIssue({code:z.ZodIssueCode.custom,path:["executable"],message:"Remote MCP servers cannot specify a local executable"});
  }
  if(v.transport==="stdio"&&!v.executable)c.addIssue({code:z.ZodIssueCode.custom,path:["executable"],message:"STDIO servers require an executable identifier"});
