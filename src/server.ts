@@ -8,6 +8,7 @@ import { authenticate } from "./auth.js";
 import { checkDatabase, pool } from "./db.js";
 import { appendAuditEventInTransaction, verifyProjectAuditChain } from "./audit/audit.js";
 import { digestApprovalAction, digestApprovalRequest, normalizeApprovalSummary } from "./approvals/approval-digest.js";
+import { simulateQuantumCircuit, type QuantumGate } from "./quantum/simulator.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -162,6 +163,209 @@ export function buildServer() {
     }
   });
 
+
+
+  app.get("/v1/projects/:projectId/compute-environments", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const membership = await pool.query(
+      "SELECT 1 FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' LIMIT 1",
+      [projectId, subjectId]
+    );
+    if (membership.rowCount === 0) return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Workspace not found" } });
+    const result = await pool.query(
+      `SELECT id, project_id AS "projectId", name, kind, profile, specification, state,
+              generated_by AS "generatedBy", created_at AS "createdAt", updated_at AS "updatedAt"
+       FROM compute_environments WHERE project_id=$1 ORDER BY created_at DESC LIMIT 100`,
+      [projectId]
+    );
+    return { items: result.rows };
+  });
+
+  app.post("/v1/projects/:projectId/compute-environments", {
+    preHandler: authenticate,
+    config: { rateLimit: { max: 10, timeWindow: "1 minute" } }
+  }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const idempotencyKey = request.headers["idempotency-key"];
+    if (typeof idempotencyKey !== "string" || idempotencyKey.length < 16 || idempotencyKey.length > 128) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Idempotency-Key header must contain 16 to 128 characters" } });
+    }
+    const schema = z.object({
+      name: z.string().trim().min(1).max(100),
+      kind: z.enum(["general_virtual", "quantum_simulator"]),
+      profile: z.enum(["starter", "standard", "compute", "quantum-lab", "custom"]),
+      vcpu: z.number().int().min(1).max(32).optional(),
+      memoryGiB: z.number().int().min(1).max(128).optional(),
+      storageGiB: z.number().int().min(10).max(2000).optional(),
+      maxQubits: z.number().int().min(1).max(20).optional()
+    }).strict();
+    const parsed = schema.safeParse(request.body);
+    if (!parsed.success) return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Invalid virtual computer specification" } });
+
+    const presets = {
+      starter: { vcpu: 2, memoryGiB: 4, storageGiB: 40 },
+      standard: { vcpu: 4, memoryGiB: 8, storageGiB: 100 },
+      compute: { vcpu: 8, memoryGiB: 32, storageGiB: 250 },
+      "quantum-lab": { vcpu: 4, memoryGiB: 16, storageGiB: 100 }
+    } as const;
+    const input = parsed.data;
+    const preset = input.profile === "custom" ? null : presets[input.profile];
+    if (input.profile === "custom" && (input.vcpu === undefined || input.memoryGiB === undefined || input.storageGiB === undefined)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Custom profiles require vcpu, memoryGiB, and storageGiB" } });
+    }
+    if (preset && (input.vcpu !== undefined || input.memoryGiB !== undefined || input.storageGiB !== undefined)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Preset profiles cannot override resource values" } });
+    }
+    if (input.kind === "quantum_simulator" && !["quantum-lab", "custom"].includes(input.profile)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Quantum simulator environments require the quantum-lab or custom profile" } });
+    }
+    if (input.kind === "general_virtual" && input.maxQubits !== undefined) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "maxQubits is only valid for quantum_simulator environments" } });
+    }
+    const resources = preset ?? { vcpu: input.vcpu!, memoryGiB: input.memoryGiB!, storageGiB: input.storageGiB! };
+    const specification = {
+      vcpu: resources.vcpu,
+      memoryGiB: resources.memoryGiB,
+      storageGiB: resources.storageGiB,
+      quantum: input.kind === "quantum_simulator" ? { simulator: "nexus-state-vector-v1", maxQubits: input.maxQubits ?? 20 } : null,
+      provisioning: "manifest-only"
+    };
+    const requestDigest = createHash("sha256").update(JSON.stringify({ name: input.name, kind: input.kind, profile: input.profile, specification })).digest("hex");
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const client = await pool.connect();
+    try {
+      await client.query("BEGIN");
+      const membership = await client.query(
+        "SELECT role FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' FOR SHARE",
+        [projectId, subjectId]
+      );
+      if (membership.rowCount === 0) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Workspace not found" } });
+      }
+      if (!["owner", "admin", "member"].includes(membership.rows[0].role)) {
+        await client.query("ROLLBACK");
+        return reply.code(403).send({ error: { code: "FORBIDDEN", message: "Insufficient workspace permissions" } });
+      }
+      const inserted = await client.query(
+        `INSERT INTO compute_environments
+         (id, project_id, name, kind, profile, specification, state, generated_by, idempotency_key, request_digest)
+         VALUES ($1,$2,$3,$4,$5,$6::jsonb,'configured',$7,$8,$9)
+         ON CONFLICT (project_id,generated_by,idempotency_key) DO NOTHING
+         RETURNING id, project_id AS "projectId", name, kind, profile, specification, state,
+                   generated_by AS "generatedBy", created_at AS "createdAt"`,
+        [randomUUID(), projectId, input.name, input.kind, input.profile, JSON.stringify(specification), subjectId, idempotencyKey, requestDigest]
+      );
+      if (inserted.rowCount === 0) {
+        const existing = await client.query(
+          `SELECT id, project_id AS "projectId", name, kind, profile, specification, state,
+                  generated_by AS "generatedBy", created_at AS "createdAt", request_digest AS "requestDigest"
+           FROM compute_environments WHERE project_id=$1 AND generated_by=$2 AND idempotency_key=$3 LIMIT 1`,
+          [projectId, subjectId, idempotencyKey]
+        );
+        if (existing.rowCount !== 1 || existing.rows[0].requestDigest !== requestDigest) {
+          await client.query("ROLLBACK");
+          return reply.code(409).send({ error: { code: "IDEMPOTENCY_CONFLICT", message: "Idempotency key was used for a different virtual computer specification" } });
+        }
+        const { requestDigest: _digest, ...environment } = existing.rows[0];
+        await client.query("COMMIT");
+        return reply.code(200).send(environment);
+      }
+      const environment = inserted.rows[0];
+      await appendAuditEventInTransaction(client, {
+        projectId, actorSubjectId: subjectId, eventType: "compute_environment.generated",
+        correlationId: request.id, resourceType: "compute_environment", resourceId: environment.id,
+        payload: { kind: input.kind, profile: input.profile, specification, state: "configured" }
+      });
+      await client.query("COMMIT");
+      return reply.code(201).send(environment);
+    } catch (error) {
+      try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
+      throw error;
+    } finally {
+      client.release();
+    }
+  });
+
+  app.post("/v1/projects/:projectId/quantum/simulations", {
+    preHandler: authenticate,
+    config: { rateLimit: { max: 5, timeWindow: "1 minute" } }
+  }, async (request, reply) => {
+    const projectId = (request.params as { projectId?: string }).projectId;
+    if (!projectId || !/^[0-9a-f]{8}-[0-9a-f]{4}-[1-8][0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/i.test(projectId)) {
+      return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "A valid projectId is required" } });
+    }
+    const gateSchemas = [
+      z.object({ gate: z.literal("H"), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("X"), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("Y"), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("Z"), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("S"), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("T"), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("RX"), target: z.number().int(), angle: z.number().finite() }).strict(),
+      z.object({ gate: z.literal("RY"), target: z.number().int(), angle: z.number().finite() }).strict(),
+      z.object({ gate: z.literal("RZ"), target: z.number().int(), angle: z.number().finite() }).strict(),
+      z.object({ gate: z.literal("CNOT"), control: z.number().int(), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("CZ"), control: z.number().int(), target: z.number().int() }).strict(),
+      z.object({ gate: z.literal("SWAP"), control: z.number().int(), target: z.number().int() }).strict()
+    ] as const;
+    const schema = z.object({
+      qubits: z.number().int().min(1).max(20),
+      gates: z.array(z.discriminatedUnion("gate", gateSchemas)).max(64),
+      shots: z.number().int().min(1).max(10_000).optional()
+    }).strict();
+    const parsed = schema.safeParse(request.body);
+    if (!parsed.success) return reply.code(400).send({ error: { code: "VALIDATION_ERROR", message: "Invalid quantum circuit or resource limits exceeded" } });
+
+    const subjectId = request.authenticatedSubject!.subjectId;
+    const client = await pool.connect();
+    try {
+      await client.query("BEGIN");
+      const membership = await client.query(
+        "SELECT 1 FROM project_memberships WHERE project_id=$1 AND subject_id=$2 AND status='active' FOR SHARE",
+        [projectId, subjectId]
+      );
+      if (membership.rowCount === 0) {
+        await client.query("ROLLBACK");
+        return reply.code(404).send({ error: { code: "NOT_FOUND", message: "Workspace not found" } });
+      }
+      let result;
+      try {
+        result = simulateQuantumCircuit({ qubits: parsed.data.qubits, gates: parsed.data.gates as QuantumGate[], shots: parsed.data.shots });
+      } catch (error) {
+        await client.query("ROLLBACK");
+        const message = error instanceof Error ? error.message : "Quantum simulation rejected";
+        return reply.code(400).send({ error: { code: "SIMULATION_REJECTED", message } });
+      }
+      const circuitDigest = createHash("sha256").update(JSON.stringify(parsed.data)).digest("hex");
+      const simulationId = randomUUID();
+      await client.query(
+        `INSERT INTO quantum_simulations
+         (id,project_id,created_by,qubits,gate_count,shots,circuit_digest,result_summary)
+         VALUES ($1,$2,$3,$4,$5,$6,$7,$8::jsonb)`,
+        [simulationId, projectId, subjectId, result.qubits, result.gateCount, result.shots, circuitDigest, JSON.stringify(result)]
+      );
+      await appendAuditEventInTransaction(client, {
+        projectId, actorSubjectId: subjectId, eventType: "quantum.simulation.completed",
+        correlationId: request.id, resourceType: "quantum_simulation", resourceId: simulationId,
+        payload: { qubits: result.qubits, gateCount: result.gateCount, shots: result.shots, circuitDigest, simulator: result.simulator }
+      });
+      await client.query("COMMIT");
+      return reply.code(201).send({ id: simulationId, circuitDigest, ...result });
+    } catch (error) {
+      try { await client.query("ROLLBACK"); } catch { /* transaction may already be aborted */ }
+      throw error;
+    } finally {
+      client.release();
+    }
+  });
 
   app.post("/v1/projects/:projectId/approvals", { preHandler: authenticate }, async (request, reply) => {
     const projectId = (request.params as { projectId?: string }).projectId;
