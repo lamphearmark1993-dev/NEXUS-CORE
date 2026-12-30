@@ -15,7 +15,7 @@ describe("approval digest", () => {
   it("binds the digest to the action type and summary", () => {
     const summary = normalizeApprovalSummary({ amount: 25, destination: "test" });
     expect(digestApprovalAction("project-1", "payment.proposal", summary)).not.toBe(digestApprovalAction("project-1", "contract.sign", summary));
-    expect(digestApprovalAction("payment.proposal", summary)).not.toBe(
+    expect(digestApprovalAction("project-1", "payment.proposal", summary)).not.toBe(
       digestApprovalAction("project-1", "payment.proposal", normalizeApprovalSummary({ amount: 26, destination: "test" }))
     );
   });
@@ -23,7 +23,7 @@ describe("approval digest", () => {
   it("binds expiry to the idempotent proposal digest", () => {
     const summary = normalizeApprovalSummary({ operation: "release" });
     expect(digestApprovalRequest("project-1", "release", summary, "2027-01-01T00:00:00.000Z")).not.toBe(
-      digestApprovalRequest("release", summary, "2027-01-02T00:00:00.000Z")
+      digestApprovalRequest("project-1", "release", summary, "2027-01-02T00:00:00.000Z")
     );
   });
 
