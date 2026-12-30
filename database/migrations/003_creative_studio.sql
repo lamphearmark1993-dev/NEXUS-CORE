@@ -42,7 +42,7 @@ CREATE TABLE IF NOT EXISTS creative_jobs (
   started_at timestamptz,
   finished_at timestamptz,
   updated_at timestamptz NOT NULL DEFAULT now(),
-  FOREIGN KEY (brief_id, project_id) REFERENCES creative_briefs(id, project_id) ON DELETE SET NULL,
+  FOREIGN KEY (brief_id) REFERENCES creative_briefs(id) ON DELETE SET NULL,
   FOREIGN KEY (parent_job_id) REFERENCES creative_jobs(id) ON DELETE SET NULL,
   UNIQUE (project_id, created_by, idempotency_key)
 );
@@ -128,7 +128,7 @@ CREATE TABLE IF NOT EXISTS creative_artifacts (
   metadata jsonb NOT NULL DEFAULT '{}'::jsonb CHECK (jsonb_typeof(metadata) = 'object'),
   created_at timestamptz NOT NULL DEFAULT now(),
   FOREIGN KEY (job_id) REFERENCES creative_jobs(id) ON DELETE SET NULL,
-  FOREIGN KEY (asset_id, project_id) REFERENCES creative_assets(id, project_id) ON DELETE SET NULL,
+  FOREIGN KEY (asset_id) REFERENCES creative_assets(id) ON DELETE SET NULL,
   UNIQUE (project_id, storage_key),
   UNIQUE (id, project_id)
 );
