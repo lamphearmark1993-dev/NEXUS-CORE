@@ -11,6 +11,6 @@ export async function pluginRoutes(app:FastifyInstance){
  app.post("/v1/plugins/policy/preview",{preHandler:authenticate},async(request,reply)=>{
   const parsed=toolInvocationPolicyPreviewSchema.safeParse(request.body);
   if(!parsed.success)return reply.code(400).send({error:{code:"VALIDATION_ERROR",message:"Invalid tool invocation policy input"}});
-  return evaluateToolInvocation({...parsed.data,explicitHumanApproval:false,taskPrincipal:"agent"});
+  return evaluateToolInvocation({serverApproved:false,tool:parsed.data.tool,grantedScopes:[],explicitHumanApproval:false,taskPrincipal:"agent"});
  });
 }
