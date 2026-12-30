@@ -119,3 +119,8 @@ A repository discovered through public search is not automatically one of the us
 8. Implement the first approved adapter: MCP TypeScript SDK integration in a test harness, followed by a read-only registry client.
 9. Add scheduled update discovery and PR preparation for connected repositories.
 10. Expand discovery continuously by user domain and NEXUS roadmap needs.
+
+
+## MCP gateway foundation now present in code
+
+The branch includes typed registration contracts for STDIO and remote HTTPS MCP server records, tool descriptor validation, and a policy evaluator. Authenticated API routes expose the discovery catalogue and a policy preview. The evaluator blocks unapproved servers, missing scopes and side-effecting tool calls without explicit human approval. This does not yet launch MCP processes, establish remote sessions, negotiate capabilities, persist server registrations, vault credentials, or execute tool calls. Those runtime components remain outstanding and must use isolated workers, egress controls, short-lived credentials, output validation and audit events.
