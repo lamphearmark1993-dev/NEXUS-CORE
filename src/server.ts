@@ -208,7 +208,7 @@ export function buildServer() {
 
   app.get("/v1/integrations/status", { preHandler: authenticate }, async () => ({
     aiProviders: {
-      googleGemini: config.geminiApiKey ? "configured" : "adapter_installed_key_missing"
+      googleGemini: !config.geminiApiKey ? "api_key_missing" : !config.geminiModel ? "model_selection_required" : "configured"
     },
     googleWorkspace: {
       driveOAuthClient: config.googleOAuthClientId && config.googleOAuthClientSecret && config.googleOAuthRedirectUri
