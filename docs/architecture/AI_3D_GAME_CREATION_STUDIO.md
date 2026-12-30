@@ -201,8 +201,9 @@ The current feature branch contains:
 - OpenAPI paths and request schemas for the initial brief/job endpoints.
 - Unit tests for brief/job validation and Meshy adapter behavior.
 - A server-side Meshy API v2 client for text-to-3D task creation and task polling, using bounded model/format options, response validation, request timeouts, and sanitized provider errors. Meshy credential configuration is optional and integration status reports configured-but-not-connected rather than connected.
+- Internal worker-queue primitives claim jobs concurrently with PostgreSQL SKIP LOCKED, maintain leases and heartbeats, transition job states, bound retries, recover expired leases, and append audit events.
 
-**Not yet implemented or verified:** database migration execution, passing CI, background job workers, approval-aware provider billing, Meshy API key configuration, live provider calls, downloaded artifact storage, asset validation workers, Blender execution, Unity/Unreal connections, UI, and runtime game builds. The Meshy client must only be invoked by a worker after cost and data-use policy checks and any required human approval.
+**Not yet implemented or verified:** database migration execution, passing CI, a continuously running background worker, approval-aware provider billing, Meshy API key configuration, live provider calls, downloaded artifact storage, asset validation workers, Blender execution, Unity/Unreal connections, UI, and runtime game builds. The Meshy client must only be invoked by a worker after cost and data-use policy checks and any required human approval.
 
 ## Phased implementation
 
