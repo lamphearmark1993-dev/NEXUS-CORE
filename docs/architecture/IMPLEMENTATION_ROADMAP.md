@@ -260,3 +260,15 @@
 - [Outstanding] Persist tasks, steps, checkpoints, artifacts, budgets, and resume cursors in PostgreSQL.
 - [Outstanding] Implement worker leases, multi-model execution, retry/backoff, cancellation, cost accounting, dashboard, and end-to-end verification.
 - [Current limit] The 100 helpers are defined and routable in code; they are not 100 live autonomous processes. Auto-continuation is currently a pure decision engine, not a running background service.
+
+
+## Phase 8.17 — Interface Themes and Repository Intelligence
+
+- [Implemented in branch] Added eight selectable semantic theme presets with Nebula Command as the default.
+- [Implemented in branch] Added typed repository registration, update-candidate and sync-run contracts across GitHub, GitLab, Bitbucket, Azure DevOps and local Git provider targets.
+- [Implemented in branch] Added conservative update eligibility rules that exclude major dependency updates and high/critical-risk candidates from automatic preparation.
+- [Implemented in branch] Added tests for theme catalogue integrity, default/fallback behavior, and repository update safety.
+- [Implemented in branch] Added Dependabot weekly npm and GitHub Actions update PR configuration for NEXUS-CORE.
+- [Outstanding] Build actual theme-aware client UI and theme picker.
+- [Outstanding] Implement persistent repository registry, GitHub App/provider adapters, webhook/polling monitor, isolated update branches, automated checks, SBOM and review dashboard.
+- [Important boundary] The connected GitHub listing currently exposes three repositories. NEXUS-CORE is the active development repo; `mmmm` is empty; `awesome-nodejs` needs tree/default-branch inspection. Account-wide monitoring is not active until NEXUS has an explicitly authorized provider installation and runtime credentials.
