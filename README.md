@@ -164,3 +164,8 @@ API routes are defined in `src/capabilities/routes.ts`. Migration: `database/mig
 ### Tor and dark-web discovery foundation
 
 NEXUS CORE includes a project-scoped curated directory for public Tor v3 onion website references, with strict URL validation, full-text search, human moderation, and audit logging. It does not currently connect to Tor, crawl onion sites, or verify that a listed site is live. See `docs/architecture/TOR_DARK_WEB_DISCOVERY.md`.
+
+
+### VPN Studio, Developer Lab, and AI Casting
+
+NEXUS CORE now defines typed contracts for user-managed VPN profiles (WireGuard/OpenVPN and supported provider adapters), explicit connection toggles, isolated developer experiments, and paired casting sessions for Google Cast, Miracast, AirPlay, DLNA, and a NEXUS Web Receiver. These are architecture/contracts only: no VPN tunnel or casting session is currently operational. See `docs/architecture/VPN_STUDIO_AND_DEVICE_CASTING.md`.
