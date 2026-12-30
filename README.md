@@ -104,3 +104,8 @@ Project ownership, creator-owned intellectual property, funding, partner rights,
 - Never commit credentials, API keys, private customer data, or production secrets.
 - Keep generated artifacts and local environment files out of version control.
 - Require review and tests for authorization, approval, audit, and deployment changes.
+
+
+## Quantum & Virtual Compute Mode
+
+The feature branch includes a bounded classical state-vector quantum circuit simulator supporting up to 20 logical qubits, common single-qubit gates, CNOT/CZ/SWAP, and sampled measurements. Workspace owners and members can generate virtual compute configuration manifests with starter, standard, compute, quantum-lab, or bounded custom profiles. A manifest is not a provisioned VM or physical quantum computer. No cloud resource is created and no provider billing is initiated. See [Quantum & Virtual Compute Mode](docs/architecture/QUANTUM_AND_VIRTUAL_COMPUTE.md).
