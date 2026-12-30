@@ -12,6 +12,7 @@ import { simulateQuantumCircuit, type QuantumGate } from "./quantum/simulator.js
 import { creativeBriefSchema, creativeJobRequestSchema } from "./creative/contracts.js";
 import { capabilityRoutes } from "./capabilities/routes.js";
 import { torDirectoryRoutes } from "./tor/routes.js";
+import { vpnControlRoutes } from "./networking/routes.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -25,6 +26,7 @@ export function buildServer() {
   app.register(rateLimit, { max: 100, timeWindow: "1 minute" });
   app.register(capabilityRoutes);
   app.register(torDirectoryRoutes);
+  app.register(vpnControlRoutes);
 
   app.get("/health/live", async () => ({ status: "ok" }));
 
