@@ -14,6 +14,7 @@ import { capabilityRoutes } from "./capabilities/routes.js";
 import { torDirectoryRoutes } from "./tor/routes.js";
 import { vpnControlRoutes } from "./networking/routes.js";
 import { pluginRoutes } from "./plugins/routes.js";
+import { mcpRegistryRoutes } from "./plugins/registry-routes.js";
 
 export function buildServer() {
   const app = Fastify({
@@ -29,6 +30,7 @@ export function buildServer() {
   app.register(torDirectoryRoutes);
   app.register(vpnControlRoutes);
   app.register(pluginRoutes);
+  app.register(mcpRegistryRoutes);
 
   app.get("/health/live", async () => ({ status: "ok" }));
 
