@@ -20,7 +20,7 @@ export const upstreamSourceManifestSchema = z.object({
   canonicalUrl: httpsUrl,
   hostingPlatform: z.enum(["github", "gitlab", "codeberg", "official_forge", "vendor", "other"]),
   repositoryName: z.string().trim().min(1).max(200),
-  immutableRevision: z.string().trim().min(7).max(128).regex(/^[A-Za-z0-9._/-]+$/),
+  immutableRevision: z.string().trim().regex(/^(?:[a-f0-9]{40}|[a-f0-9]{64})$/),
   releaseTag: z.string().trim().max(128).optional(),
   sourceSha256: z.string().regex(/^[a-f0-9]{64}$/).optional(),
   licenseSpdx: z.string().trim().min(1).max(120).optional(),
