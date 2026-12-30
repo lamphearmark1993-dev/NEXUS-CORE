@@ -172,3 +172,8 @@ NEXUS CORE now defines typed contracts for user-managed VPN profiles (WireGuard/
 
 
 The VPN Studio foundation now includes authenticated, project-scoped VPN profile APIs and queued connection-intent records. Profiles start disconnected; enable/disable requests are not reported as connected until a trusted device agent verifies native tunnel state. See `docs/architecture/VPN_STUDIO_AND_DEVICE_CASTING.md`.
+
+
+### Science & Astronomy Studio and NEXUS Media Center
+
+NEXUS now has architecture and validation contracts for human-guided scientific development, astronomy and space-science projects, full-screen authorized television/radio playback, and rights-aware free-film discovery. Candidate repositories and public data sources are documented for review; no third-party code or media streams are automatically imported. Science jobs default to offline sandboxing, and film playback requires human confirmation and item-level rights evidence. See `docs/architecture/SCIENCE_ASTRONOMY_AND_MEDIA_CENTER.md`.
