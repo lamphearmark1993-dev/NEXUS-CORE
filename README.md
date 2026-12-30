@@ -177,3 +177,8 @@ The VPN Studio foundation now includes authenticated, project-scoped VPN profile
 ### Science & Astronomy Studio and NEXUS Media Center
 
 NEXUS now has architecture and validation contracts for human-guided scientific development, astronomy and space-science projects, full-screen authorized television/radio playback, and rights-aware free-film discovery. Candidate repositories and public data sources are documented for review; no third-party code or media streams are automatically imported. Science jobs default to offline sandboxing, and film playback requires human confirmation and item-level rights evidence. See `docs/architecture/SCIENCE_ASTRONOMY_AND_MEDIA_CENTER.md`.
+
+
+### 100-Helper Workforce and Auto-Continuation
+
+NEXUS CORE now defines a ranked catalogue of 100 specialist helper roles, natural-language domain routing, task/step contracts, approval classification, and a bounded auto-continuation decision engine. The engine pauses for human approval, unresolved blockers, disabled continuation, or exhausted budgets. Persistent orchestration workers and live multi-model execution remain future implementation work. See `docs/architecture/100_HELPER_WORKFORCE_AND_AUTO_CONTINUATION.md`.
