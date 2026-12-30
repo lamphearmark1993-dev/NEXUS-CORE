@@ -187,3 +187,8 @@ NEXUS CORE now defines a ranked catalogue of 100 specialist helper roles, natura
 ### Interface Themes and Repository Intelligence
 
 NEXUS now defines eight interface theme presets (Nebula Command, Aurora Glass, Obsidian Studio, Cyberpunk Neon, Solar Flare, Deep Ocean, Minimal Light, and Retro Terminal), plus typed repository registration and conservative update-policy contracts. Dependabot is configured to propose weekly npm and GitHub Actions dependency updates for this repository. Cross-repository continuous monitoring requires explicit provider installation and runtime credentials; repository changes remain reviewable pull requests and are not auto-merged or deployed. See `docs/architecture/INTERFACE_THEMES_AND_REPOSITORY_AUTOMATION.md`.
+
+
+### Universal Plugin Discovery and Integration
+
+NEXUS now includes a typed, cross-domain discovery catalogue of 17 high-value upstream repositories covering MCP, AI orchestration, durable workflows, automation, observability, evaluation, retrieval, supply-chain security, astronomy, notebooks, media, smart-home and project management. All candidates are explicitly marked `discovered`; none are claimed as installed or approved. The integration program requires immutable revisions, exact license/NOTICE review, SBOM and security scanning, sandbox evaluation, typed adapters, least-privilege scopes and human approval. See `docs/architecture/UNIVERSAL_PLUGIN_DISCOVERY_AND_INTEGRATION.md`.
