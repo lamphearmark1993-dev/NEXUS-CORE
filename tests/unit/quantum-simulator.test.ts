@@ -21,6 +21,12 @@ describe("NEXUS quantum state-vector simulator", () => {
     const swapped=simulateQuantumCircuit({qubits:2,gates:[{gate:"X",target:0},{gate:"SWAP",control:0,target:1}],shots:10});
     expect(swapped.topOutcomes).toEqual([{bitstring:"10",count:10,frequency:1}]);
   });
+  it("supports RX and RY rotations", () => {
+    const rx=simulateQuantumCircuit({qubits:1,gates:[{gate:"RX",target:0,angle:Math.PI}],shots:10});
+    const ry=simulateQuantumCircuit({qubits:1,gates:[{gate:"RY",target:0,angle:Math.PI}],shots:10});
+    expect(rx.topOutcomes).toEqual([{bitstring:"1",count:10,frequency:1}]);
+    expect(ry.topOutcomes).toEqual([{bitstring:"1",count:10,frequency:1}]);
+  });
   it("supports rotations, phase and swap gates", () => {
     const r=simulateQuantumCircuit({qubits:2,gates:[{gate:"H",target:0},{gate:"RZ",target:1,angle:Math.PI/2},{gate:"CZ",control:0,target:1},{gate:"SWAP",control:0,target:1}],shots:100});
     expect(r.stateDimension).toBe(4);
