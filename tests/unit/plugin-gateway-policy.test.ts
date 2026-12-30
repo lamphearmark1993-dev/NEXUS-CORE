@@ -3,7 +3,7 @@ import {evaluateToolInvocation,mcpServerRegistrationSchema,mcpToolDescriptorSche
 const readTool={name:"search_docs",description:"Search approved project documents",inputSchema:{type:"object",properties:{query:{type:"string"}},required:["query"]},risk:"read_only",requiredScopes:["project.read"]} as const;
 describe("MCP gateway contracts and policy",()=>{
  it("requires HTTPS for remote servers and immutable revisions for approved servers",()=>{
-  const base={serverId:"trusted-server",displayName:"Trusted",transport:"streamable_http",publisher:"NEXUS",endpoint:"https://mcp.example.com/mcp"};
+  const base={serverId:"trusted-server",displayName:"Trusted",transport:"streamable_http",publisher:"NEXUS",endpoint:"https://mcp.example.com/mcp",networkHosts:["mcp.example.com"]};
   expect(mcpServerRegistrationSchema.safeParse(base).success).toBe(true);
   expect(mcpServerRegistrationSchema.safeParse({...base,endpoint:"http://mcp.example.com/mcp"}).success).toBe(false);
   expect(mcpServerRegistrationSchema.safeParse({...base,approved:true}).success).toBe(false);
