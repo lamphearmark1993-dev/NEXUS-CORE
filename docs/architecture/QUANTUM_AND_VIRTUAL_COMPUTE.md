@@ -25,3 +25,24 @@ Actual cloud provisioning, paid usage, public networking, or external execution 
 - Simulation is bounded by qubit, gate, shot, and operation limits.
 - No arbitrary shell execution, host access, or code execution endpoint is provided.
 - CPU-intensive simulation requires worker isolation and stricter production rate limits.
+
+## API workflow
+
+1. Generate a workspace quantum computer by creating a compute environment with kind "quantum_simulator" and profile "quantum-lab". The response includes a compute-environment ID and a manifest-only state.
+2. Submit a circuit to the quantum simulations endpoint. Include the compute-environment ID to bind the run to that generated configuration; the API verifies that it belongs to the same workspace and that the requested qubit count does not exceed its configured capacity.
+3. Retrieve recent results from the workspace quantum simulations endpoint.
+
+Example Bell-state circuit (qubit 0 is the least-significant state-vector bit):
+
+```json
+{
+  "qubits": 2,
+  "gates": [
+    { "gate": "H", "target": 0 },
+    { "gate": "CNOT", "control": 0, "target": 1 }
+  ],
+  "shots": 2048
+}
+```
+
+Expected measurement support is concentrated on bitstrings 00 and 11. Sampling frequencies vary between runs.
