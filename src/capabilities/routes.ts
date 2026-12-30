@@ -1,4 +1,4 @@
-import { randomUUID } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import type { FastifyInstance, FastifyReply, FastifyRequest } from "fastify";
 import type { PoolClient } from "pg";
 import { z } from "zod";
@@ -80,6 +80,22 @@ export async function capabilityRoutes(app: FastifyInstance) {
     return { items: result.rows };
   });
 
+  app.get("/v1/projects/:projectId/capability-sources", { preHandler: authenticate }, async (request, reply) => {
+    const projectId = (request.params as Params).projectId;
+    if (!validProjectId(projectId)) return error(reply, 400, "VALIDATION_ERROR", "A valid projectId is required");
+    const access = await projectRole(request, reply, projectId);
+    if (!access) return;
+    const result = await pool.query(
+      `SELECT id, canonical_url AS "canonicalUrl", hosting_platform AS "hostingPlatform",
+              repository_name AS "repositoryName", immutable_revision AS "immutableRevision",
+              source_sha256 AS "sourceSha256", license_spdx AS "licenseSpdx",
+              license_review_status AS "licenseReviewStatus", security_review_status AS "securityReviewStatus",
+              archived, attribution_required AS "attributionRequired", created_at AS "createdAt", updated_at AS "updatedAt"
+       FROM upstream_sources WHERE project_id=$1 ORDER BY updated_at DESC LIMIT 100`,
+      [projectId]
+    );
+    return { items: result.rows };
+  });
   app.post("/v1/projects/:projectId/capability-sources", { preHandler: authenticate }, async (request, reply) => {
     const projectId = (request.params as Params).projectId;
     if (!validProjectId(projectId)) return error(reply, 400, "VALIDATION_ERROR", "A valid projectId is required");
@@ -239,7 +255,7 @@ export async function capabilityRoutes(app: FastifyInstance) {
       await appendAuditEventInTransaction(client, {
         projectId: params.projectId, actorSubjectId: access.subjectId, eventType: "capability_source.reviewed",
         correlationId: request.id, resourceType: "upstream_source", resourceId: params.sourceId,
-        payload: { licenseReviewStatus: parsed.data.licenseReviewStatus, securityReviewStatus: parsed.data.securityReviewStatus, reviewNote: parsed.data.reviewNote }
+        payload: { licenseReviewStatus: parsed.data.licenseReviewStatus, securityReviewStatus: parsed.data.securityReviewStatus, reviewNoteDigest: createHash("sha256").update(parsed.data.reviewNote).digest("hex") }
       });
       await client.query("COMMIT");
       return updated.rows[0];
@@ -296,14 +312,14 @@ export async function capabilityRoutes(app: FastifyInstance) {
         await client.query("ROLLBACK");
         return error(reply, 409, "SOURCE_REVIEW_INCOMPLETE", "Every upstream source must pass license and security review before integration approval");
       }
-      if (["verified", "production_eligible"].includes(target)) {
+      if (["sandbox_evaluated", "verified", "production_eligible"].includes(target)) {
         const tests = await client.query(
           "SELECT 1 FROM capability_evidence WHERE capability_pack_id=$1 AND evidence_type='test' AND outcome='passed' LIMIT 1",
           [current.id]
         );
-        if (tests.rowCount === 0 || !current.sbom_sha256) {
+        if (tests.rowCount === 0 || (["verified", "production_eligible"].includes(target) && !current.sbom_sha256)) {
           await client.query("ROLLBACK");
-          return error(reply, 409, "VERIFICATION_EVIDENCE_REQUIRED", "Verification requires an SBOM hash and at least one passing test evidence record");
+          return error(reply, 409, "VERIFICATION_EVIDENCE_REQUIRED", "Sandbox evaluation requires passing test evidence; verification and production eligibility also require an SBOM hash");
         }
       }
       const updated = await client.query(
@@ -313,7 +329,7 @@ export async function capabilityRoutes(app: FastifyInstance) {
       await appendAuditEventInTransaction(client, {
         projectId: params.projectId, actorSubjectId: access.subjectId, eventType: "capability_pack.lifecycle_changed",
         correlationId: request.id, resourceType: "capability_pack", resourceId: current.id,
-        payload: { capabilityId: params.capabilityId, previousStatus: current.lifecycle_status, targetStatus: target, reviewNote: parsed.data.reviewNote }
+        payload: { capabilityId: params.capabilityId, previousStatus: current.lifecycle_status, targetStatus: target, reviewNoteDigest: createHash("sha256").update(parsed.data.reviewNote).digest("hex") }
       });
       await client.query("COMMIT");
       return updated.rows[0];
