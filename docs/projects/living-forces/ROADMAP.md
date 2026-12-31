@@ -66,6 +66,12 @@ Follow the [Global Establishment Program](GLOBAL_ESTABLISHMENT_PROGRAM.md) as th
 
 **Exit evidence:** Each gate has dated supporting records, responsible approvers, and documented unresolved risks. A written plan alone does not pass a gate.
 
+
+
+### Scientific independence and expert review
+
+Use the [Proposed Scientific Advisory Board Charter](SCIENTIFIC_ADVISORY_BOARD_CHARTER.md) as the draft framework for independent scientific review, expert selection, conflict management, research integrity, corrections, and domain-specific review panels. It is not adopted and no advisors are appointed. Establishment and recruitment remain subject to lawful governance approval, resources, consent, and documented appointment.
+
 ## Open decisions
 
 - Legal jurisdiction and entity type: TBD — verification required.
