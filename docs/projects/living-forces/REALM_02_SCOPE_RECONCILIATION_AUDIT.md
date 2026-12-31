@@ -40,7 +40,7 @@ A society can receive more than one disposition where its legacy material is use
 | 033 | Pulsars | Stellar spectroscopy | C — rewrite drafted | General spectroscopy methods are assigned to 036; pulsar-specific multiwavelength profiles remain an applied method in 033. A canonical pulsar charter has been drafted around emission, timing, rotational dynamics, millisecond-pulsar recycling, relativistic binaries, timing arrays, and populations. Independent specialist review remains open. |
 | 034 | Black Hole Astrophysics | Stellar composition and metallicity | C — rewrite drafted | Abundance and metallicity material remains assigned for transfer to 045 (population interpretation) and 035/Realm 8 (nucleosynthetic yields). A canonical black-hole charter draft now covers formation, strong gravity, accretion, jets, gravitational-wave mergers, supermassive growth, and evidence grading for intermediate-mass candidates. Independent specialist review remains open. |
 | 035 | Stellar Nucleosynthesis | Stellar nuclear processes and element production | A | Retain; explicitly distinguish reaction physics, stellar yields, and observed abundance constraints. |
-| 036 | Stellar Spectroscopy | Stellar rotation and angular momentum | C/D | Transfer rotation material to 038; rewrite 036 around spectra, line formation, radiative transfer, calibration, abundances, and inference uncertainty. |
+| 036 | Stellar Spectroscopy | Stellar rotation and angular momentum | C — rewrite drafted | Rotation and angular-momentum theory remain assigned for transfer to 038. A canonical shared-methods charter draft now covers stellar spectral acquisition, reduction, calibration, line formation, atmosphere/radiative-transfer models, classification, parameter and abundance inference, radial velocities, survey pipelines, and reproducibility. Specialist applications remain with their owning societies. Independent review remains open. |
 | 037 | Stellar Magnetism | Stellar magnetic fields | A/B | Retain; normalize legacy wording as a synonymous earlier label and define dynamo, field measurement, and magnetic activity boundaries. |
 | 038 | Stellar Rotation | Variable stars | C/D | Transfer variability/time-domain classification to 040; rewrite 038 around rotation measurements, angular-momentum evolution, internal transport, and rotation/activity coupling. |
 | 039 | Binary Star Systems | Binary and multiple star systems | A | Retain; define orbital dynamics, mass exchange, eclipsing systems, and interaction pathways. |
@@ -170,3 +170,12 @@ The rewrite contains seven research divisions, proposed research and education p
 The displaced stellar-composition/metallicity focus is not discarded: the scope plan assigns abundance/population interpretation to 045 and nucleosynthetic yield mechanisms to 035 and Realm 8.
 
 **Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, data-release audit, transfer-ledger implementation, and final editorial approval remain OPEN. Society 034 is not activated, staffed, funded, or endorsed by any named contributor.
+
+
+## 036 — Stellar Spectroscopy charter rewrite progress
+
+The canonical Society 036 body has been replaced with a shared-methods charter for stellar spectroscopy across optical, ultraviolet, infrared, and selected high-energy regimes. It contains seven divisions, research and education programs, data and inference standards, contributor candidates, and current survey/observatory resources.
+
+The former Society 036 focus on stellar rotation and angular momentum is explicitly preserved as legacy material and assigned to Society 038. Society 036 owns shared spectroscopic methods; specialist societies retain scientific interpretation and application ownership. Abundance measurement methods are in scope here, while abundance-pattern and Galactic chemical-evolution interpretation remains with 045 and 035/Realm 8 as appropriate.
+
+**Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
