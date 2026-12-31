@@ -44,7 +44,7 @@ A society can receive more than one disposition where its legacy material is use
 | 037 | Stellar Magnetism | Stellar magnetic fields | A/B | Retain; normalize legacy wording as a synonymous earlier label and define dynamo, field measurement, and magnetic activity boundaries. |
 | 038 | Stellar Rotation | Variable stars | C — rewrite drafted | Variable-star classification and time-domain program material remain assigned for transfer to 040. A canonical rotation charter draft now covers initial rotation, internal angular-momentum transport, rotational mixing, magnetic braking, asteroseismic constraints, and rotation in massive/evolved/interacting stars. Independent specialist review remains open. |
 | 039 | Binary Star Systems | Binary and multiple star systems | A | Retain; define orbital dynamics, mass exchange, eclipsing systems, and interaction pathways. |
-| 040 | Variable Stars | Stellar mergers and interactions | C/D | Transfer merger and mass-transfer topics to 039 (with links to 041/042 as outcomes); rewrite 040 around intrinsic/extrinsic variability, pulsation, eclipses, eruptions, and time-domain methods. |
+| 040 | Variable Stars | Stellar mergers and interactions | C — rewrite drafted | The former merger/interactions mandate is preserved as legacy scope and transferred primarily to 039, with explosive/merger-transient outcomes coordinated with 041–044 and remnants with 049–050. A canonical variable-star charter draft now covers pulsation, eclipsing/ellipsoidal variability, eruptive and cataclysmic variables, long-period/irregular variability, flares, activity modulation, time-domain surveys, and reproducible classification. Independent review remains open. |
 | 041 | Supernovae | Supernovae | A | Retain; distinguish supernova classes, progenitor evidence, explosion models, and uncertainty. |
 | 042 | Novae and Recurrent Novae | Supernova remnants | C/D | Transfer remnant material to 049; rewrite 042 around classical/recurrent novae, accreting white dwarfs, thermonuclear runaways, and ejecta. |
 | 043 | Planetary Nebulae | White dwarfs | C/D | Transfer white-dwarf material to 031; rewrite 043 around nebular formation, morphology, ionization, central stars, and shaping mechanisms. |
@@ -188,5 +188,14 @@ The canonical Society 038 body has been replaced with a rotation-specific charte
 The seven research divisions and programs include an Angular-Momentum Transport Model Challenge, Core-to-Surface Rotation Observatory, Magnetic Braking and Spin-Down Program, Young-Star Rotation archive, and a rotation-model interface for Society 050.
 
 The former Society 038 variable-star focus is preserved as legacy material and assigned to Society 040. Society 036 retains shared spectroscopic measurement methods; 037 owns stellar magnetism; 039 owns general binary dynamics.
+
+**Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
+
+
+## 040 — Variable Stars charter rewrite progress
+
+The canonical Society 040 body has been replaced with a variable-star-specific charter. It contains seven research divisions, core research questions, proposed programs, detailed time-series and classification standards, historical foundations, contemporary research candidates, and current TESS/Gaia/ZTF/OGLE/AAVSO starting resources.
+
+The former Society 040 stellar-merger/interactions material is preserved as legacy content and assigned primarily to Society 039, with transient and remnant outcomes coordinated with 041–044 and 049–050. The new charter explicitly separates intrinsic variability, geometric variability, rotation/activity signals, transient events, and instrumental confounders.
 
 **Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
