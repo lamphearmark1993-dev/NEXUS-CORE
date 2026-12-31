@@ -1,7 +1,9 @@
 # The Living Forces Project
 ## 500 Societies of Life
 
-**Founding vision:** Understanding existence. Protecting life. Exploring what is possible.
+**Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.
+
+**Project message:** 500 Societies. One Living World.
 
 **Founding principle:** Study, protect, understand, and responsibly work with the forces and systems that make existence possible.
 
@@ -58,6 +60,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Candidate research register — Batch 04: Global representation](CANDIDATE_REGISTER_BATCH_04.md)
 - [Complete 500 Societies Master Directory](500_SOCIETIES_MASTER_DIRECTORY.md)
 - [Realm 1 Charter Pack — Cosmic Existence (001–025)](REALM_01_COSMIC_EXISTENCE_CHARTER_PACK.md)
+- [Realm 2 Charter Pack — Stars and Stellar Life Cycles (026–050)](REALM_02_STARS_AND_STELLAR_LIFE_CYCLES_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
