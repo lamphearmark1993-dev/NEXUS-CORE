@@ -11,7 +11,7 @@
 - Clear legacy-body/title mismatches: 15.
 - Legacy focus substantially aligned with canonical identity: 2 (037, 039).
 - No explicit legacy focus note: 8 (026–030, 035, 041, 046); these bodies appear aligned at a high level based on their stated mandates.
-- The 15 mismatched bodies require a substantive rewrite or formally approved scope transfer. Their current text must not be treated as a completed charter for the canonical society.
+- All 15 mismatched bodies now have substantive replacement draft text in the charter pack and documented transfer destinations where required. This closes the initial editorial rewrite task, but does not constitute scientific peer review, final transfer-ledger implementation, or activation approval.
 - The 2 aligned legacy focus notes should be normalized as historical wording rather than retained as an unresolved mismatch.
 - No numbering, canonical title, or master-directory entry is altered.
 
@@ -54,7 +54,7 @@ A society can receive more than one disposition where its legacy material is use
 | 047 | Helioseismology | Stellar winds and mass loss | C — rewrite drafted | The former stellar-wind mandate is preserved as legacy content and transferred to 048. The canonical 047 charter now covers global and local helioseismology, oscillation modes, inversions, internal rotation and flows, convection, magnetic perturbations, solar-cycle dynamics, and instrument/pipeline validation. Independent review remains open. |
 | 048 | Stellar Winds | Stellar environments and space-weather drivers | C — rewrite drafted | Stellar-wind launching, acceleration, magnetic/radiative driving, mass-loss diagnostics, evolved-star outflows, circumstellar interaction, and feedback are now the core scope. Solar-specific wind context coordinates with 046; seismic constraints with 047; planetary and terrestrial consequences transfer to Realms 3 and 4. |
 | 049 | Stellar Remnants | Stellar explosive and transient events | C — rewrite drafted | Transient discovery/classification is transferred to 040–042 and Realm 1. The canonical 049 remit now integrates comparative remnant demographics and formation channels, multi-messenger populations, natal kicks, binary/cluster populations, and supernova-remnant evolution while preserving specialist ownership in 031, 032, and 034. |
-| 050 | Stellar Evolution Modelling | Stellar populations and Galactic archaeology | C/D — rewrite drafted | Transfer population science and Galactic archaeology to 045, coordinating galaxy-scale interpretation with Realm 1. Society 050 now covers computational stellar structure/evolution, microphysics, mixing, mass loss, binary coupling, code verification, calibration, uncertainty quantification, model grids, emulators, and reproducibility. |
+| 050 | Stellar Evolution Modelling | Stellar populations and Galactic archaeology | C/D — rewritten draft | Transfer population science and Galactic archaeology to 045, coordinating galaxy-scale interpretation with Realm 1. Society 050 now covers computational stellar structure/evolution, microphysics, mixing, mass loss, binary coupling, code verification, calibration, uncertainty quantification, model grids, emulators, and reproducibility. |
 
 ## Transfer ledger
 
@@ -118,7 +118,7 @@ NASA's public educational overview describes stellar birth from gas and dust, pr
 
 **Identity gate:** PASS (canonical IDs and titles remain unchanged).  
 **Initial scope diagnosis:** COMPLETE for editorial triage.  
-**Charter-content alignment:** OPEN for 15 societies pending replacement text; 2 aligned legacy labels need normalization; remaining societies require final editorial review.  
+**Charter-content alignment:** Replacement draft text now exists for all 15 initially mismatched societies; formal transfer-ledger implementation, independent scientific review, normalization of aligned legacy labels, and final editorial review remain OPEN.  
 **Scientific peer review:** NOT PERFORMED.  
 **Legal formation, staffing, funding, partnerships, and operations:** NOT ESTABLISHED.
 
@@ -217,3 +217,13 @@ The canonical Society 043 body has been replaced with a planetary-nebula-specifi
 The former Society 043 white-dwarf focus is preserved as legacy scope and transferred primarily to Society 031. The new charter retains the nebular envelope and its evolutionary connection to the central star, while coordinating central-star structure with 031, binary shaping with 039, winds with 048, and population/chemical interpretation with 045, 035, and Realm 8.
 
 **Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
+
+## 050 — Stellar Evolution Modelling charter rewrite progress
+
+The canonical Society 050 body has been replaced with a stellar-evolution-modelling charter. It covers stellar structure and microphysics, nuclear networks, convection and boundary mixing, rotation and internal transport, mass-loss and binary coupling, numerical methods, code verification, calibration, uncertainty quantification, model grids, emulators, synthetic observables, and reproducibility.
+
+The rewrite contains seven research divisions, ten proposed research and education programs, explicit verification-versus-validation-versus-calibration standards, numerical convergence requirements, emulator safeguards, historical foundations, contemporary research candidates, and selected 2011–2026 literature and software resources. Recent evidence includes the 2026 MIST updates, Dartmouth Stellar Evolution Emulator, public YREC release, precision-asteroseismology emulator benchmarks, updated massive-star mass-loss prescriptions, and rapid binary stellar-evolution frameworks.
+
+The former Society of Stellar Populations and Galactic Archaeology mandate is retained as legacy material and transferred to Society 045 — Stellar Populations. Society 050 provides evolutionary tracks, isochrones, synthetic observables, and uncertainty-bearing model products; galaxy-scale interpretation coordinates with Realm 1.
+
+**Status:** Draft rewrite committed and verified in the canonical charter pack. The initial 15/15 substantive rewrite drafts are now present. Independent scientific peer review, contributor verification, bibliography audit, formal transfer-ledger implementation, normalization of aligned legacy labels, and final editorial approval remain OPEN. No society is activated, staffed, funded, or endorsed by named candidates.
