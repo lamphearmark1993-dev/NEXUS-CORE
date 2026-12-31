@@ -188,3 +188,14 @@ The charter contains seven research divisions, proposed research and education p
 The former merger/interactions focus is preserved and transferred primarily to Society 039, with transient outcomes coordinated across 041–044 and remnant outcomes with 049–050. This preserves the legacy content without allowing it to override the canonical directory title.
 
 **Status:** Society 040 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+
+## 18. Superseding Society 042 charter progress
+
+The canonical Society 042 — Novae and Recurrent Novae body has been rewritten to cover accreting white dwarfs, thermonuclear ignition/runaway, classical and recurrent novae, symbiotic systems, ejecta and shocks, multiwavelength evolution, recurrence histories, nucleosynthetic yields, and survey discovery.
+
+The charter contains seven research divisions, proposed research and education programs, detailed observational and modeling standards, historical contributors, contemporary research candidates, and selected literature spanning the 2021 classical-nova review and 2024–2025 primary research.
+
+The former supernova-remnant focus is preserved and transferred to Society 049. Nova shells and super-remnants remain an explicit interface, while general remnant science belongs to 049. This prevents confusing nonterminal nova eruptions with terminal supernova explosions or unrelated transient mechanisms.
+
+**Status:** Society 042 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
