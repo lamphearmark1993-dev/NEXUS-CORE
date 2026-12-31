@@ -832,7 +832,7 @@ These are research-fit references and possible consultation candidates only. No 
 - Starrfield, S. et al. (2024), *Hydrodynamic Simulations of Oxygen–Neon Classical Novae as Galactic 7Li Producers and Potential Accretion-induced Collapse Progenitors*, Astrophysical Journal 962, 191: https://doi.org/10.3847/1538-4357/ad1836
 - Shara, M. M. et al. (2024), *The Newly Discovered Nova Super-remnant Surrounding Recurrent Nova T Coronae Borealis*, Astrophysical Journal Letters 977, L48: https://doi.org/10.3847/2041-8213/ad991e
 - Godon, P. et al. (2024), *The Accelerating Decline of the Mass Transfer Rate in the Recurrent Nova T Pyxidis*, Astrophysical Journal 974, 202: https://doi.org/10.3847/1538-4357/ad7463
-- Starrfield, S. et al. (2025), *Survival of the Accretion Disk in LMC Recurrent Nova 1968-12a: UV–X-Ray Case Study of the 2024 Eruption*, Astrophysical Journal 994, 229: https://doi.org/10.3847/1538-4357/ae13e1
+- Basu, J. et al. (2025), *Survival of the Accretion Disk in LMC Recurrent Nova 1968-12a: UV–X-Ray Case Study of the 2024 Eruption*, Astrophysical Journal 994, 229: https://doi.org/10.3847/1538-4357/ae13e1
 - Shara, M. M. et al. (2025), *A 70 pc Diameter Nova Superremnant Surrounding the Recurrent Nova RS Ophiuchi*, Astronomical Journal 170, 56: https://doi.org/10.3847/1538-3881/addb44
 - *Multiple outflows and delayed ejections revealed by early imaging of novae* (2025), Nature Astronomy: https://doi.org/10.1038/s41550-025-02725-1
 - NASA, [What's a Nova? Inside the Chaos of Erupting and Exploding Stars](https://science.nasa.gov/universe/whats-a-nova-inside-the-chaos-of-erupting-and-exploding-stars/).
