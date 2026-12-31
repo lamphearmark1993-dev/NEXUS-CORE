@@ -1,0 +1,125 @@
+# Realm 2 — Substantive Charter Scope Reconciliation Audit
+## Stars and Stellar Life Cycles — Societies 026–050
+
+**Decision basis:** Option A taxonomy. The master directory remains the canonical identity source. No society number or canonical title is changed by this audit.
+
+**Audit status:** Initial documentary scope audit completed. This is a structured editorial assessment of the current charter pack, not an independent scientific peer review and not an activation approval.
+
+## Executive findings
+
+- Canonical identity range reviewed: 026–050 (25 societies).
+- Clear legacy-body/title mismatches: 15.
+- Legacy focus substantially aligned with canonical identity: 2 (037, 039).
+- No explicit legacy focus note: 8 (026–030, 035, 041, 046); these bodies appear aligned at a high level based on their stated mandates.
+- The 15 mismatched bodies require a substantive rewrite or formally approved scope transfer. Their current text must not be treated as a completed charter for the canonical society.
+- The 2 aligned legacy focus notes should be normalized as historical wording rather than retained as an unresolved mismatch.
+- No numbering, canonical title, or master-directory entry is altered.
+
+NASA's public stellar-life-cycle overview supports the broad distinction among stellar formation, main-sequence evolution, giant phases, white dwarfs, supernovae, neutron stars, and black holes. NASA also treats pulsars as observable neutron-star systems, and planetary nebulae as expelled outer layers around evolved stellar cores. These distinctions are useful baseline checks, not a substitute for specialist review. See the source register at the end.
+
+## Disposition key
+
+- **A — Aligned:** Current detailed mandate is materially consistent with canonical identity.
+- **B — Retain as a subtopic:** Legacy material is relevant within the canonical society's scope and can remain as a defined division or initiative.
+- **C — Transfer / coordinate:** Legacy material belongs primarily under another canonical society or realm; preserve its provenance and cross-link it.
+- **D — Rewrite required:** The current detailed mandate does not define the canonical society adequately. Draft a replacement charter body before activation.
+
+A society can receive more than one disposition where its legacy material is useful elsewhere but its own canonical mandate still requires replacement.
+
+## Numbered change and scope map
+
+| ID | Canonical society | Current detailed-body focus / legacy focus | Disposition | Recommended treatment |
+|---|---|---|---|---|
+| 026 | Stellar Formation | Stellar formation | A | Retain; strengthen observational and model-validation requirements. |
+| 027 | Protostellar Systems | Protostars and immediate environments | A | Retain; keep disk/planetary-system boundary with Realm 3 explicit. |
+| 028 | Main-Sequence Stars | Main-sequence stellar structure and fusion | A | Retain; define mass, composition, and lifetime scope. |
+| 029 | Red Giant Evolution | Red giant evolution | A | Retain; coordinate nucleosynthesis and planetary-nebula transitions. |
+| 030 | Supergiant Stars | Supergiants; Wolf–Rayet focus appears as legacy at 031 | A/B | Retain canonical body; accept Wolf–Rayet stars as a specialist division where scientifically appropriate, with clear evolutionary caveats. |
+| 031 | White Dwarfs | Wolf–Rayet stars | C/D | Transfer Wolf–Rayet material to 030 as a massive-star specialist topic; rewrite 031 around white-dwarf structure, cooling, atmospheres, composition, debris, and binary evolution. |
+| 032 | Neutron Stars | Stellar atmospheres | C/D | Move general stellar-atmosphere methods to 036 as a shared spectroscopy/modeling division; rewrite 032 around neutron-star structure, dense matter, cooling, magnetic fields, and binaries. |
+| 033 | Pulsars | Stellar spectroscopy | C/D | Transfer spectroscopy methods to 036; rewrite 033 around pulsar emission, timing, populations, glitches, magnetars where appropriate, and relativistic tests. |
+| 034 | Black Hole Astrophysics | Stellar composition and metallicity | C/D | Transfer abundance/metallicity material to 045 and 035 as appropriate; rewrite 034 around black-hole astrophysics, accretion, jets, strong gravity, and stellar-mass versus supermassive distinctions. |
+| 035 | Stellar Nucleosynthesis | Stellar nuclear processes and element production | A | Retain; explicitly distinguish reaction physics, stellar yields, and observed abundance constraints. |
+| 036 | Stellar Spectroscopy | Stellar rotation and angular momentum | C/D | Transfer rotation material to 038; rewrite 036 around spectra, line formation, radiative transfer, calibration, abundances, and inference uncertainty. |
+| 037 | Stellar Magnetism | Stellar magnetic fields | A/B | Retain; normalize legacy wording as a synonymous earlier label and define dynamo, field measurement, and magnetic activity boundaries. |
+| 038 | Stellar Rotation | Variable stars | C/D | Transfer variability/time-domain classification to 040; rewrite 038 around rotation measurements, angular-momentum evolution, internal transport, and rotation/activity coupling. |
+| 039 | Binary Star Systems | Binary and multiple star systems | A | Retain; define orbital dynamics, mass exchange, eclipsing systems, and interaction pathways. |
+| 040 | Variable Stars | Stellar mergers and interactions | C/D | Transfer merger and mass-transfer topics to 039 (with links to 041/042 as outcomes); rewrite 040 around intrinsic/extrinsic variability, pulsation, eclipses, eruptions, and time-domain methods. |
+| 041 | Supernovae | Supernovae | A | Retain; distinguish supernova classes, progenitor evidence, explosion models, and uncertainty. |
+| 042 | Novae and Recurrent Novae | Supernova remnants | C/D | Transfer remnant material to 049; rewrite 042 around classical/recurrent novae, accreting white dwarfs, thermonuclear runaways, and ejecta. |
+| 043 | Planetary Nebulae | White dwarfs | C/D | Transfer white-dwarf material to 031; rewrite 043 around nebular formation, morphology, ionization, central stars, and shaping mechanisms. |
+| 044 | Star Clusters | Neutron stars | C/D | Transfer neutron-star material to 032; rewrite 044 around open/globular/young clusters, dynamics, stellar populations, and formation environments. |
+| 045 | Stellar Populations | Stellar-origin black holes | C/D | Transfer black-hole material to 034; rewrite 045 around population synthesis, ages, abundances, kinematics, selection functions, and Galactic archaeology. |
+| 046 | Solar Physics | Solar interior, atmosphere, magnetic activity, variability | A | Retain; preserve safe-observation requirements and coordinate terrestrial space-weather impacts with Realm 4. |
+| 047 | Helioseismology | Stellar winds and mass loss | C/D | Transfer stellar-wind material to 048; rewrite 047 around solar oscillations, helioseismic inversions, internal rotation, and measurement systematics. |
+| 048 | Stellar Winds | Stellar environments and space-weather drivers | C/D | Transfer planetary/terrestrial impacts to Realms 3 and 4 and solar-specific material to 046; rewrite 048 around stellar wind launching, acceleration, mass-loss rates, and circumstellar feedback. |
+| 049 | Stellar Remnants | Stellar explosive and transient events | C/D | Transfer transient detection/classification to 041/042 and time-domain methods to 040; rewrite 049 as a comparative study of white dwarfs, neutron stars, and stellar-mass black holes, with explicit boundaries to 031–034. |
+| 050 | Stellar Evolution Modelling | Stellar populations and Galactic archaeology | C/D | Transfer population/Galactic archaeology material to 045 and coordinate with Realm 1; rewrite 050 around computational stellar-evolution codes, input physics, numerical methods, calibration, verification, and reproducibility. |
+
+## Transfer ledger
+
+The following cross-links should preserve the intellectual work already present in the pack without misrepresenting it as the canonical charter:
+
+1. Wolf–Rayet stars → 030 Supergiant Stars (specialist division; also coordinate with massive-star evolution and supernova research).
+2. Stellar atmospheres → 036 Stellar Spectroscopy (shared methods division), with applications cross-linked to 026–030 and 046.
+3. Stellar spectroscopy → 036 Stellar Spectroscopy.
+4. Stellar composition and metallicity → 045 Stellar Populations for population interpretation; 035 for nucleosynthesis and yield context.
+5. Stellar rotation/angular momentum → 038 Stellar Rotation.
+6. Stellar magnetic fields → 037 Stellar Magnetism (retain; normalize label).
+7. Variable stars → 040 Variable Stars.
+8. Binary/multiple systems → 039 Binary Star Systems (retain; normalize title wording).
+9. Stellar mergers/interactions → 039 Binary Star Systems, with outcomes cross-linked to 041, 042, 044, and 045 as appropriate.
+10. Supernova remnants → 049 Stellar Remnants (as one component, not the entire remit).
+11. White dwarfs → 031 White Dwarfs.
+12. Neutron stars → 032 Neutron Stars.
+13. Stellar-origin black holes → 034 Black Hole Astrophysics.
+14. Stellar winds/mass loss → 048 Stellar Winds.
+15. Stellar environments/space-weather drivers → split by causal level: stellar drivers in 048; solar-specific mechanisms in 046; planetary/terrestrial effects in Realms 3 and 4.
+16. Explosive/transient events → 041 Supernovae, 042 Novae and Recurrent Novae, and 040 Variable Stars according to event class and timescale.
+17. Stellar populations/Galactic archaeology → 045 Stellar Populations; galaxy-scale interpretation coordinates with Realm 1.
+
+## Required rewrite sequence
+
+Recommended order minimizes dependency conflicts:
+
+1. **031–034:** White dwarfs, neutron stars, pulsars, and black-hole astrophysics.
+2. **036–040:** Spectroscopy, magnetism normalization, rotation, binary systems, and variable stars.
+3. **042–045:** Novae, planetary nebulae, star clusters, and stellar populations.
+4. **047–050:** Helioseismology, stellar winds, stellar remnants, and stellar-evolution modeling.
+5. Final consistency pass on 026–030, 035, 037, 039, 041, and 046.
+
+For every rewrite, preserve the existing text in version history or a clearly labelled archival appendix; do not silently erase legacy research material. Update cross-society links only after the receiving society's scope is defined.
+
+## Canonical charter requirements for the rewrite
+
+Every replacement society body should include:
+- canonical title and a one-sentence mandate;
+- inclusion and exclusion boundaries;
+- core research questions;
+- disciplines and methods;
+- research divisions and example initiatives;
+- evidence standards, uncertainty, data provenance, and reproducibility;
+- education and public communication outputs;
+- cross-society dependencies;
+- ethics, safety, and data/IP conditions;
+- measures of quality and annual review criteria.
+
+## Scientific baseline and limitations
+
+NASA's public educational overview describes stellar birth from gas and dust, protostars, main-sequence fusion, mass-dependent evolution, red giants, planetary nebulae, white dwarfs, supernovae, neutron stars, and black holes. NASA's star-type material separately describes white dwarfs and neutron stars, and explains pulsars as neutron stars whose beams are observed as periodic pulses. These sources support the broad taxonomy used in this audit; specialist details and all revised charter claims still require current primary literature and independent subject-matter review.
+
+### Sources
+- NASA Science, “Stars”: https://science.nasa.gov/universe/stars/
+- NASA Science, “Types of Stars”: https://science.nasa.gov/universe/stars/types/
+- NASA Science, “Stars in an Exoplanet World”: https://science.nasa.gov/exoplanets/stars/
+- NASA Science, “Star Lifecycle”: https://science.nasa.gov/mission/webb/star-lifecycle/
+
+## Gate decision
+
+**Identity gate:** PASS (canonical IDs and titles remain unchanged).  
+**Initial scope diagnosis:** COMPLETE for editorial triage.  
+**Charter-content alignment:** OPEN for 15 societies pending replacement text; 2 aligned legacy labels need normalization; remaining societies require final editorial review.  
+**Scientific peer review:** NOT PERFORMED.  
+**Legal formation, staffing, funding, partnerships, and operations:** NOT ESTABLISHED.
+
+No society in Realm 2 should be represented as operational or scientifically validated solely because this audit is complete.
