@@ -63,6 +63,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Realm 2 Charter Pack — Stars and Stellar Life Cycles (026–050)](REALM_02_STARS_AND_STELLAR_LIFE_CYCLES_CHARTER_PACK.md)
 - [Realm 3 Charter Pack — Earth and Planetary Systems (051–075)](REALM_03_EARTH_AND_PLANETARY_SYSTEMS_CHARTER_PACK.md)
 - [Realm 4 Charter Pack — Atmosphere and Weather (076–100)](REALM_04_ATMOSPHERE_AND_WEATHER_CHARTER_PACK.md)
+- [Realm 5 Charter Pack — Water and the Hydrological Cycle (101–125)](REALM_05_WATER_AND_HYDROLOGICAL_CYCLE_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
