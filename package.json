@@ -1,0 +1,9 @@
+{
+  "name": "nexus-core-policy-prototype",
+  "version": "3.5.6",
+  "private": true,
+  "type": "module",
+  "description": "NEXUS CORE 3.5 owner-governed authorization, approval and audit policy prototype",
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" }
+}
