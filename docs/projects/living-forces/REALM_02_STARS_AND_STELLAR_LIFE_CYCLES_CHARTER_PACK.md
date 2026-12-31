@@ -1425,15 +1425,103 @@ These are selected starting points, not a systematic review. Verify complete aut
 
 ### 050 — Society of Stellar Evolution Modelling
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Populations and Galactic Archaeology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Populations and Galactic Archaeology. The legacy population and Galactic-archaeology remit is transferred to Society 045 — Stellar Populations, with galaxy-scale interpretation coordinated with Realm 1. Its historical text is superseded as the primary Society 050 mandate, not discarded.
 
-**Mandate:** Study groups of stars as records of the formation, evolution, and chemical history of galaxies.  
-**Boundary:** Stellar populations and their interpretation; galaxy-scale structure and cosmological context coordinate with Realm 1.  
-**Core questions:** How do age, composition, motion, and location reveal population histories? How are population models tested? What biases shape stellar surveys?  
-**Programs and outputs:** Stellar-population literacy guide; public survey-data exercises; documented case studies of population inference.  
-**Expertise:** Galactic astronomy, stellar evolution, spectroscopy, astrometry, statistics, computational modeling.  
-**Measures:** Selection functions disclosed; independent catalogue comparisons; uncertainty-aware histories.  
-**Collaborates with:** 028–029, 034–036, 043–045, Realm 1 galaxy evolution.
+**Mandate:** Develop, verify, validate, compare, and responsibly apply computational and analytical models of stellar structure and evolution. Establish reproducible methods connecting stellar initial conditions and physical inputs to observable properties, evolutionary pathways, mass loss, interaction outcomes, and final states. The society is the modelling-methods and model-integration hub for Realm 2; it does not take ownership of the observational or physical specialist domains of the other societies.
+
+**Scope:** One-dimensional stellar structure and evolution; selected multidimensional and reduced-order approaches where appropriate; equations of state, radiative and conductive opacities, nuclear reaction networks, neutrino losses, convection and boundary mixing, rotation and angular-momentum transport, magnetic and wave-mediated transport, diffusion and mixing, mass loss, atmosphere and boundary conditions, numerical solvers and mesh/time-step control, calibration and uncertainty quantification, single-star and binary evolution, population-synthesis interfaces, model grids and emulators, synthetic observables, code verification, validation, reproducibility, and long-term preservation of model data products.
+
+**Boundary and interfaces:**
+- Society 045 — Stellar Populations owns stellar-population inference, Galactic archaeology, and population histories. Society 050 provides evolutionary tracks, isochrones, synthetic observables, and model uncertainties as inputs; it does not reclaim the transferred population-science mandate.
+- Society 036 — Stellar Spectroscopy owns spectroscopic methods and stellar-atmosphere analysis. Society 050 models interior and boundary physics and coordinates atmosphere/spectral transformations with 036.
+- Society 037 — Stellar Magnetism owns stellar magnetic phenomena; Society 038 — Stellar Rotation owns rotation and angular-momentum evolution. Society 050 implements agreed physical prescriptions and quantifies their model consequences without absorbing those specialist remits.
+- Society 039 — Binary and Multiple Star Systems owns binary-system science; Society 050 develops and tests stellar-structure and evolution components used in binary calculations, coordinating with specialist binary-evolution and population-synthesis codes.
+- Society 040 — Variable Stars owns variable-star phenomena; Society 050 supplies evolutionary structures and tracks for pulsation and variability calculations, while pulsation-specific nonlinear modelling is coordinated with the relevant specialist groups.
+- Societies 041–042 own supernovae and novae; Society 049 owns comparative stellar remnants and supernova-remnant aftermaths; Societies 031–034 own their specialist remnant physics. Society 050 models progenitor evolution and connects model endpoints to those societies' constraints.
+- Society 048 — Stellar Winds owns wind launching, diagnostics, and mass-loss physics. Society 050 implements mass-loss prescriptions as explicit, versioned, uncertainty-bearing model inputs.
+- Society 047 — Helioseismology provides seismic constraints on the solar interior; Society 050 uses them for solar-model calibration and validation, while 047 retains the observational inversion remit.
+- Realm 1 owns galaxy evolution and cosmological context. Society 050 provides stellar-evolution kernels and synthetic population ingredients without duplicating galaxy-scale science.
+
+**Core research questions:**
+1. How do uncertainties in opacities, nuclear reaction rates, equations of state, convection, boundary mixing, diffusion, and atmosphere boundary conditions propagate into predicted stellar lifetimes and observables?
+2. Which model ingredients can be constrained independently by the Sun, eclipsing binaries, clusters, asteroseismology, spectroscopy, interferometry, and well-characterized benchmark stars?
+3. How should stellar models represent rotation, magnetic fields, internal waves, angular-momentum transport, and chemical mixing across mass and evolutionary state?
+4. How can mass loss, accretion, mass transfer, mergers, and binary interactions be coupled consistently to internal structure and evolutionary timescales?
+5. What are the limits of one-dimensional hydrostatic models, and where are multidimensional hydrodynamics, magnetohydrodynamics, or targeted simulations necessary?
+6. How should stellar evolution grids be designed to resolve rapid transitions, rare phases, composition dimensions, and high-dimensional parameter degeneracies?
+7. When can machine-learning emulators accelerate inference without concealing interpolation error, extrapolation risk, or systematic model discrepancy?
+8. How can independent stellar-evolution codes be compared using shared physical test cases, controlled inputs, and reproducible numerical experiments?
+9. How should synthetic observables incorporate atmospheres, bolometric corrections, extinction, rotation, surface inhomogeneity, and instrumental passbands?
+10. How do model uncertainties affect ages, masses, radii, chemical yields, remnant outcomes, binary merger rates, and stellar population interpretations?
+11. What documentation, data formats, software tests, provenance, and versioning are required for long-term reproducibility?
+12. How can educational models communicate the difference between a physical law, a numerical approximation, a calibrated prescription, and an empirical correction?
+
+**Seven research divisions:**
+1. **050-A — Stellar Structure, Microphysics and Nuclear Networks:** equations of state, radiative/conductive opacities, nuclear reaction rates, neutrino processes, composition evolution, and microphysics uncertainty.
+2. **050-B — Convection, Mixing, Rotation and Internal Transport:** convection criteria, overshooting, entrainment, semiconvection, thermohaline mixing, diffusion, rotation, magnetic and wave-mediated transport, and angular-momentum coupling.
+3. **050-C — Mass Loss, Accretion and Binary-Coupled Evolution:** wind and eruptive mass-loss inputs, accretion, mass transfer, stripping, mergers, common-envelope interfaces, and coupling to binary evolution frameworks.
+4. **050-D — Numerical Methods, Code Verification and Benchmarking:** hydrostatic solvers, mesh and timestep control, convergence, conservation, regression tests, independent-code comparisons, and numerical error budgets.
+5. **050-E — Model Grids, Calibration and Uncertainty Quantification:** grid design, parameter sensitivity, Bayesian calibration, discrepancy models, covariance, emulator training data, and uncertainty propagation.
+6. **050-F — Synthetic Observables, Asteroseismic and Multimessenger Validation:** tracks, isochrones, spectra and photometry interfaces, oscillation diagnostics, solar and stellar benchmarks, and cross-society validation.
+7. **050-G — Binary/Population Interfaces, Open Software and Reproducibility:** interoperable model outputs, population-synthesis interfaces, documented software releases, data provenance, containers/environments, tutorials, and long-term archives.
+
+**Proposed research and education programs:**
+- **Stellar Evolution Code Comparison Laboratory:** execute shared benchmark problems across MESA, YREC, GARSTEC, GENEC, BaSTI, PARSEC, and other eligible codes, recording versions, physics choices, numerical tolerances, and differences rather than assuming equivalence.
+- **Solar Calibration and Helioseismic Constraint Program:** test solar models against calibrated solar observables and Society 047 inversion constraints, documenting parameter degeneracies and independent validation targets.
+- **Microphysics Sensitivity and Uncertainty Atlas:** quantify how equations of state, opacity tables, nuclear rates, screening, neutrino losses, and composition mixtures affect tracks and lifetimes.
+- **Convection and Boundary-Mixing Benchmark Network:** compare mixing-length, overshoot, entrainment, semiconvection, and boundary prescriptions against clusters, eclipsing binaries, asteroseismology, and advanced evolutionary phases.
+- **Rotation and Internal Transport Model Challenge:** benchmark angular-momentum and chemical-transport prescriptions against rotation distributions, asteroseismic splittings, and surface abundance constraints in coordination with 037–038.
+- **Mass-Loss and Binary-Evolution Coupling Suite:** implement traceable Society 048 mass-loss inputs and compare single-star and binary outcomes under alternative wind, transfer, and merger prescriptions.
+- **Stellar Model Grid and Emulator Repository:** publish versioned grids and validated surrogate models with coverage maps, training provenance, error estimates, and explicit extrapolation warnings.
+- **Synthetic Observation and Survey Validation Program:** transform theoretical outputs into observable quantities and compare with Gaia, TESS, Kepler, APOGEE, eclipsing-binary, interferometric, and cluster benchmarks where data rights permit.
+- **Advanced Phases and Endpoint Consistency Project:** test model behaviour from pre-main-sequence evolution through advanced burning and remnant formation, with specialist societies validating their relevant endpoints.
+- **Open Stellar Modelling Education and Reproducibility Suite:** maintain documented tutorials, reference inlists/input files, unit tests, versioned notebooks, and accessible examples for learners and researchers.
+
+**Methods and evidence standards:**
+- Every model result must identify code name, release/version, revision or commit, compiler and numerical environment where relevant, input files, physical options, reaction network, opacity/EOS tables, and data provenance.
+- Distinguish code verification (does the implementation solve its stated equations correctly?) from validation (does the model reproduce independent observations?) and calibration (which parameters were tuned to which data?).
+- Report mesh and timestep convergence, conservation checks, solver tolerances, numerical failures, and sensitivity to resolution and stopping criteria.
+- Disclose all adjustable parameters and priors, including mixing length, overshooting, semiconvection, mass loss, rotation, diffusion, and boundary conditions. Do not present calibrated values as universal constants.
+- Use independent benchmarks where possible: the Sun, detached eclipsing binaries, interferometric radii, cluster turnoffs, asteroseismic constraints, white-dwarf cooling sequences, and well-characterized stars across mass and composition.
+- Keep observational uncertainties, input-physics uncertainties, numerical errors, and model discrepancy as separate terms before combining them in a stated uncertainty budget.
+- For grid interpolation and emulators, publish training-domain coverage, sampling strategy, validation splits, error metrics, calibration of predictive intervals, and out-of-domain detection. Never silently extrapolate.
+- For machine-learning surrogates, compare against held-out full-physics calculations, test rare/rapid evolutionary phases, inspect failure modes, and retain the ability to reproduce selected points with the underlying physical code.
+- For rotation, magnetic transport, convection, and mixing, document the adopted formalism and parameterization; alternative plausible prescriptions should be compared rather than hidden in a single default.
+- For mass loss and binary evolution, identify the source and validity range of every prescription, distinguish stable from eruptive phases, and propagate uncertainties into final masses and remnant/merger predictions.
+- Synthetic observables must state atmosphere libraries, bolometric corrections, passbands, extinction assumptions, surface effects, rotation/gravity darkening where relevant, and any empirical recalibration.
+- Preserve failed runs, null results, alternative model families, and known limitations. Do not select a preferred model solely because it matches the calibration set.
+- Release machine-readable tracks, isochrones, metadata, scripts, and reproducible environments under explicit licences wherever possible; cite upstream codes and acknowledge their developers.
+- No code comparison or benchmark is a certification of a software package. Independent maintainers and subject experts must review the protocol and results.
+
+**Selected scientific starting literature and software resources:**
+- Paxton, B., et al. (2011). Modules for Experiments in Stellar Astrophysics (MESA). *The Astrophysical Journal Supplement Series, 192*, 3. https://doi.org/10.1088/0067-0049/192/1/3
+- Paxton, B., et al. (2013). Modules for Experiments in Stellar Astrophysics (MESA): Planets, Oscillations, Rotation, and Massive Stars. *The Astrophysical Journal Supplement Series, 208*, 4. https://doi.org/10.1088/0067-0049/208/1/4
+- Paxton, B., et al. (2015). Modules for Experiments in Stellar Astrophysics (MESA): Binaries, Pulsations, and Explosions. *The Astrophysical Journal Supplement Series, 220*, 15. https://doi.org/10.1088/0067-0049/220/1/15
+- Jermyn, A. S., et al. (2023). Modules for Experiments in Stellar Astrophysics (MESA): Time-dependent Convection, Energy Conservation, Automatic Differentiation, and Infrastructure. *The Astrophysical Journal Supplement Series, 265*, 15. https://doi.org/10.3847/1538-4365/acae8d
+- Dotter, A., et al. (2026). MESA Isochrones and Stellar Tracks. II. Models with α-enhanced Chemical Composition. *The Astrophysical Journal Supplement Series, 283*, 64. https://doi.org/10.3847/1538-4365/ae48f3
+- Bauer, E. B., et al. (2026). MESA Isochrones and Stellar Tracks. III. The White Dwarf Cooling Sequence. *The Astrophysical Journal Supplement Series, 283*, 41. https://doi.org/10.3847/1538-4365/ae401e
+- Ying, J. (M.), Chaboyer, B., Cargile, P. A., Du, W., & Dufresne, G. (2026). Dartmouth Stellar Evolution Emulator (DSEE). 1. Generative Stellar Evolution Model Database. *The Astrophysical Journal, 1003*, 8. https://doi.org/10.3847/1538-4357/ae5d36
+- Pinsonneault, M. H., et al. (2026). The YREC Stellar Evolution Code: Public Data Release. *The Astrophysical Journal, 1006*, 220. https://doi.org/10.3847/1538-4357/ae71cf
+- Ziółkowska, O., Smolec, R., Thoul, A., Singh Rathour, R., & Hocdé, V. (2026). Toward a Comprehensive Grid of Cepheid Models with MESA. II. Impact of Physical and Numerical Assumptions on Elemental Abundances. *The Astrophysical Journal Supplement Series, 282*, 45. https://doi.org/10.3847/1538-4365/ae27d0
+- Gluck, N., Bellinger, E. P., Liang, Y., Farag, E., Saunders, N., Kalici, S., Lindsay, C. J., & Basu, S. (2026). Benchmarking Machine Learning Emulators of Stellar Evolution for Precision Asteroseismology. *The Astrophysical Journal, 1010*, 33. https://doi.org/10.3847/1538-4357/aea14e
+- Merritt, J. D., et al. (2026). Implications of Modern Mass-loss Rates for Massive Stars. *The Astrophysical Journal, 1005*, 79. https://doi.org/10.3847/1538-4357/ae75fd
+- Brček, A., Hirai, R., Mandel, I., & Lower, H. (2026). Evolution of Massive Main-sequence Stars in Rapid Population Synthesis. I. Framework and Implementation. *The Astrophysical Journal, 1002*, 78. https://doi.org/10.3847/1538-4357/ae5b76
+- Public software and data resources: MESA and its test suite/documentation; MIST model grids and Zenodo releases; YREC public release; Dartmouth Stellar Evolution Database and DSEE; BaSTI; PARSEC; GARSTEC; GENEC; BPASS; COMPAS; COSMIC; cogsworth. Verify each release, licence, supported physics, and version before reuse.
+
+**Potential historical contributors for educational context:** Arthur S. Eddington (stellar structure and energy generation); Martin Schwarzschild (stellar evolution and convection); Henyey, Forbes, and related collaborators (numerical stellar-evolution methods); Rudolf Kippenhahn (stellar structure and evolution); Peter Eggleton (stellar evolution and binary modelling); Icko Iben Jr. (stellar evolution and late stages); Bohdan Paczyński (stellar evolution and binary astrophysics); John N. Bahcall (solar models and neutrino constraints). Attribute contributions precisely and avoid implying sole authorship of collaborative developments.
+
+**Contemporary research candidates for independent profile verification:** Bill Paxton (MESA architecture and stellar modelling); Aaron Dotter (MIST grids); Evan Bauer (stellar and white-dwarf evolution); Lars Bildsten (stellar structure and compact-object evolution); Earl Patrick Bellinger (stellar inference and emulators); Marc H. Pinsonneault (YREC and stellar populations/model calibration); Jennifer L. van Saders (stellar rotation and evolution); Jamie Tayar (stellar models and survey calibration); Brian Chaboyer (stellar evolution models); Phillip A. Cargile (stellar modelling and inference); Matteo Cantiello (convection and massive-star structure); Selma de Mink (massive stars and binary evolution); Ilya Mandel (binary population synthesis); Mathieu Renzo (massive-star evolution and transients); Tom Wagg (binary evolution and Galactic dynamics); O. Ziółkowska and R. Smolec (Cepheid model grids and pulsation/evolution interface). These are research leads only, not appointments, invitations, endorsements, or evidence of consent.
+
+**Performance and quality measures:**
+- Versioned benchmark suite with reproducible inputs, expected diagnostics, convergence criteria, and independent review.
+- Publicly documented model grids with explicit composition, mass, and evolutionary-phase coverage and uncertainty metadata.
+- Cross-code comparisons that explain differences in input physics and numerical choices rather than reducing them to a single score.
+- Validated emulators with calibrated uncertainty, coverage maps, out-of-domain warnings, and reference full-model checks.
+- Demonstrated validation against independent solar, binary, cluster, asteroseismic, and remnant constraints.
+- Traceable cross-society inputs for winds, rotation, magnetism, spectroscopy, pulsation, binaries, populations, and remnants.
+- Reproducible educational resources and software/data releases with explicit licensing, provenance, and correction history.
+
+**Society 050 legacy transfer note:** The former Society of Stellar Populations and Galactic Archaeology mandate is transferred to Society 045 — Stellar Populations. The legacy text is retained as historical material; it is not silently deleted. Society 050 becomes the modelling-methods society for stellar structure and evolution. Its outputs support Society 045 and the rest of Realm 2 through versioned tracks, isochrones, synthetic observables, calibrated physical prescriptions, and uncertainty metadata. Galaxy-scale interpretation remains coordinated with Realm 1.
 
 ## 3. Shared governance and operating standards
 
