@@ -166,3 +166,14 @@ The charter contains seven research divisions, proposed research and education p
 The former rotation/angular-momentum focus remains preserved and is assigned to Society 038. Scientific ownership boundaries keep population-level abundance interpretation with Society 045 and nucleosynthetic yield context with Society 035/Realm 8, while specialist societies retain their own applications of spectroscopy.
 
 **Status:** Society 036 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+
+## 16. Superseding Society 038 charter progress
+
+The canonical Society 038 — Stellar Rotation body has been rewritten around stellar angular-momentum acquisition, internal transport, core-envelope coupling, rotational mixing, magnetic braking, asteroseismic constraints, surface rotation, and rotation in massive, evolved, and interacting stars.
+
+The charter contains seven research divisions, proposed research and education programs, detailed measurement and model-validation standards, historical contributors, contemporary researcher candidates, and selected scientific references on angular-momentum transport, asteroseismic modeling of fast rotators, and weakened magnetic braking.
+
+The former variable-star focus is preserved and assigned to Society 040. Shared spectroscopic methods remain with 036, stellar magnetism with 037, and general binary dynamics with 039.
+
+**Status:** Society 038 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
