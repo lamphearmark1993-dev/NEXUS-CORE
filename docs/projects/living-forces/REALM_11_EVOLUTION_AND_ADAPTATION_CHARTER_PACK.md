@@ -1,5 +1,7 @@
 # Realm 11 Charter Pack — Evolution and Adaptation (251–275)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -56,7 +58,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 ## 6. Individual society charters
 
-### 251. Society of Foundations and History of Evolutionary Thought
+### 251 — Society of Evolutionary Theory
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Foundations and History of Evolutionary Thought. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study the development of evolutionary biology, its central concepts, evidence, and changing scientific explanations.
 
@@ -73,7 +77,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 252. Society of Natural Selection and Adaptation
+### 252 — Society of Natural Selection
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Natural Selection and Adaptation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate how heritable variation and differential reproductive success change populations across generations.
 
@@ -90,7 +96,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 253. Society of Mutation, Variation and Evolutionary Change
+### 253 — Society of Sexual Selection
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mutation, Variation and Evolutionary Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study mutation and other sources of heritable variation that provide material for evolutionary change.
 
@@ -107,7 +115,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 254. Society of Genetic Drift and Neutral Evolution
+### 254 — Society of Speciation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetic Drift and Neutral Evolution. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine random changes in allele frequencies, neutral processes, bottlenecks, and founder effects.
 
@@ -124,7 +134,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 255. Society of Gene Flow and Population Connectivity
+### 255 — Society of Adaptive Radiation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Gene Flow and Population Connectivity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study migration, dispersal, gene flow, and their effects on genetic structure and evolutionary trajectories.
 
@@ -141,7 +153,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 256. Society of Sexual Selection and Reproductive Strategies
+### 256 — Society of Evolutionary Development
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Sexual Selection and Reproductive Strategies. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate mate choice, competition, reproductive signals, and variation in reproductive success.
 
@@ -158,7 +172,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 257. Society of Adaptation, Constraint and Trade-offs
+### 257 — Society of Phylogenetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Adaptation, Constraint and Trade-offs. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore adaptive traits alongside developmental, historical, genetic, and ecological constraints and trade-offs.
 
@@ -175,7 +191,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 258. Society of Speciation and Reproductive Isolation
+### 258 — Society of Molecular Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Speciation and Reproductive Isolation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study processes through which populations diverge and reproductive isolation evolves.
 
@@ -192,7 +210,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 259. Society of Phylogenetics and the Tree of Life
+### 259 — Society of Coevolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Phylogenetics and the Tree of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate methods for reconstructing evolutionary relationships and representing common ancestry.
 
@@ -209,7 +229,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 260. Society of Macroevolution and Large-Scale Patterns
+### 260 — Society of Evolutionary Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Macroevolution and Large-Scale Patterns. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study long-term evolutionary patterns, major radiations, extinction, and changes in biodiversity through deep time.
 
@@ -226,7 +248,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 261. Society of Microevolution and Contemporary Change
+### 261 — Society of Behavioral Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microevolution and Contemporary Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine evolutionary change within populations over observable or experimentally studied timescales.
 
@@ -243,7 +267,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 262. Society of Coevolution and Biological Interactions
+### 262 — Society of Human Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Coevolution and Biological Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study reciprocal evolutionary influences among interacting species, including mutualisms, antagonisms, and host associations.
 
@@ -260,7 +286,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 263. Society of Evolutionary Developmental Biology
+### 263 — Society of Plant Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolutionary Developmental Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore how changes in developmental processes contribute to the evolution of form and biological diversity.
 
@@ -277,7 +305,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 264. Society of Convergent and Divergent Evolution
+### 264 — Society of Animal Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Convergent and Divergent Evolution. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Compare independent evolution of similar traits and divergence from shared ancestry under different conditions.
 
@@ -294,7 +324,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 265. Society of Evolutionary Ecology and Environmental Change
+### 265 — Society of Microbial Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolutionary Ecology and Environmental Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study how ecological conditions shape evolutionary processes and how evolution can alter ecological relationships.
 
@@ -311,7 +343,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 266. Society of Fossils and the Evolutionary Record
+### 266 — Society of Island Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fossils and the Evolutionary Record. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate fossil evidence, preservation, dating context, transitional patterns, and the reconstruction of ancient life.
 
@@ -328,7 +362,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 267. Society of Extinction, Survival and Evolutionary Turnover
+### 267 — Society of Evolutionary Genomics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Extinction, Survival and Evolutionary Turnover. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study extinction processes, background and mass-extinction patterns, survival, and post-extinction diversification.
 
@@ -345,7 +381,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 268. Society of Biogeography and the Distribution of Life
+### 268 — Society of Evolutionary Mathematics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Biogeography and the Distribution of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore how geography, geological history, dispersal, isolation, and environmental change shape the distribution of organisms.
 
@@ -362,7 +400,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 269. Society of Island Evolution and Adaptive Radiation
+### 269 — Society of Fossil Evidence
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Island Evolution and Adaptive Radiation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study isolation, colonization, diversification, and ecological opportunity in island and island-like systems.
 
@@ -379,7 +419,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 270. Society of Human Evolution and Shared Ancestry
+### 270 — Society of Extinction Dynamics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Evolution and Shared Ancestry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine evidence for human evolutionary history, variation, migration, and relationships with other primates.
 
@@ -396,7 +438,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 271. Society of Evolution of Microbial Life and Resistance
+### 271 — Society of Adaptation to Climate
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolution of Microbial Life and Resistance. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study microbial evolution, rapid population change, horizontal gene transfer, and the evolution of resistance.
 
@@ -413,7 +457,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 272. Society of Artificial Selection and Domestication
+### 272 — Society of Evolutionary Medicine Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Artificial Selection and Domestication. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate human-directed selection, domestication histories, crop and livestock evolution, and unintended consequences.
 
@@ -430,7 +476,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 273. Society of Evolutionary Medicine and Health Literacy
+### 273 — Society of Life History Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolutionary Medicine and Health Literacy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain evolutionary perspectives on pathogens, host responses, trade-offs, and biological variation for general education.
 
@@ -447,7 +495,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 274. Society of Evolution, Biodiversity and Conservation Futures
+### 274 — Society of Evolutionary Origins
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolution, Biodiversity and Conservation Futures. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Connect evolutionary processes with conservation priorities, adaptive capacity, genetic diversity, and resilience.
 
@@ -464,7 +514,9 @@ Speciation can occur through different pathways. Reproductive isolation, ecologi
 
 **Measures of progress:** Traceable evidence; appropriate methods; reproducible analyses; accurate uncertainty statements; independent review; ethical provenance; and timely corrections.
 
-### 275. Society of Evolution Education, Evidence and Scientific Literacy
+### 275 — Society of Evolution Education
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolution Education, Evidence and Scientific Literacy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote accurate, inclusive, evidence-based understanding of evolution and the nature of scientific explanation.
 
