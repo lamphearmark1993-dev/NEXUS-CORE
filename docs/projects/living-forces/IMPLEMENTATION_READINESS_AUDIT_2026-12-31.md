@@ -9,7 +9,7 @@
 
 The repository already contains the major planning artifacts. The next step is not to recreate the master directory or draft another constitution. It is to reconcile the canonical society identities and then progress through the Global Establishment Program's gates in order.
 
-A material naming conflict exists across Societies 451–500:
+A material naming conflict was identified across Societies 001–500. It has since been resolved at the identity/title layer under Option A; see `TAXONOMY_RECONCILIATION_REPORT_OPTION_A.md`. The detailed charter scope review remains open for 465 legacy blueprint focuses. The original finding below is retained as historical audit context:
 
 - The master directory was committed at 2026-12-31 07:50:42 UTC (`cbf61119bcd53eeb5a631a670caa461858a1ac61`).
 - Realm 19's charter pack was committed later at 2026-12-31 08:16:27 UTC (`0497fedc2e5df2c956b88fa23408d1427904c4b8`).
@@ -17,7 +17,7 @@ A material naming conflict exists across Societies 451–500:
 
 A comparison of the numbered society headings found **0 exact title matches out of 25** between the master directory and Realm 19 charter pack, and **0 exact title matches out of 25** between the master directory and Realm 20 charter pack. The numbering ranges match, but the names and subject allocations differ. Recent conversational drafts for 451–500 introduce a further, third set of titles and must not be treated as canonical repository records.
 
-This is a blocking content-integrity issue for the 451–500 segment. Do not silently rename, renumber, delete, or merge any of these records.
+At the time of the original audit this was a blocking content-integrity issue. The owner subsequently approved Option A: the master directory remains canonical and all 20 realm pack headings were reconciled. The old blueprint titles are preserved in numbered notes and change maps. Do not silently delete or merge the legacy material.
 
 ## 2. Repository artifacts verified
 
@@ -59,7 +59,8 @@ The NEXUS-CORE repository also states that it is an architecture and implementat
 
 | Gate | Current assessment | Evidence needed to advance |
 |---|---|---|
-| G0 — Baseline | **Partially complete / blocked by roster conflict** | Resolve canonical names and numbering for 451–500; record approved source-of-truth decision; preserve prior versions |
+| G0 — Identity baseline | **PASS** | 500 unique IDs and titles match between the master directory and 20 realm packs; numbered change maps and validator committed |
+| G0 — Scope consistency | **OPEN** | Review 465 preserved legacy blueprint focuses and align mandates/programs without losing provenance |
 | G1 — Legal route | **Not passed** | Jurisdiction and entity decision supported by qualified legal/tax advice; name and IP clearance |
 | G2 — Governance | **Not passed** | Reconciled governing documents, legal review, formal adoption by the valid authority, dated resolutions |
 | G3 — Core people | **Not passed** | Transparent selection, qualification checks, consent, conflict disclosures, valid appointments |
@@ -104,3 +105,10 @@ No title changes are made by this audit. The default recommendation is to select
 The project has a substantial documentary foundation, including all 20 realm packs, a 500-entry directory, proposed governance documents, pilot charters, candidate research registers, and a stage-gated establishment program. The immediate blocker is not a lack of planning documents; it is consistency and formal decision control.
 
 **Current overall status:** Planning baseline substantially documented; G0 requires taxonomy reconciliation; G1–G6 remain unpassed. No legal organization, appointed leadership, membership body, funded program, active pilot, or institutional partnership is established by these repository files.
+
+
+## 9. Superseding status update — Option A
+
+The project owner approved Option A. The master directory remains the canonical naming authority. All 20 realm charter packs have been updated to use its society titles. A post-update comparison verified 500 master entries, 500 unique realm-pack entries, and 500 exact title matches with zero remaining identity mismatches. The 465 changed legacy titles are preserved in the five numbered taxonomy maps. See `TAXONOMY_RECONCILIATION_REPORT_OPTION_A.md` and `scripts/validate_living_forces_taxonomy.py`.
+
+The earlier audit's taxonomy blocker is therefore closed at the identifier/title layer. Substantive scope alignment remains open, as do legal, governance, appointment, operational, pilot, and expansion gates.
