@@ -5,7 +5,7 @@
 **Status:** Proposed intellectual-reference register; not appointments, endorsements, memberships, or confirmed collaborations.  
 **Selection standard:** Match documented scientific contributions to the canonical society mandate; include historical pioneers and contemporary researchers; seek geographic and methodological breadth; preserve scientific disagreement and uncertainty.
 
-> **Important scope control:** This register follows the canonical identities in `500_SOCIETIES_MASTER_DIRECTORY.md`. The current Realm 2 charter pack contains multiple legacy-body/title mismatches. For example, canonical Society 031 is White Dwarfs while its detailed body still describes Wolf–Rayet stars; Society 032 is Neutron Stars while its body describes stellar atmospheres; Society 033 is Pulsars while its body describes spectroscopy; Society 034 is Black Hole Astrophysics while its body describes composition/metallicity. Similar displacement continues through much of the pack. This register does not silently validate those bodies. The separate substantive scope audit must reconcile each body before activation.
+> **Important scope control:** This register follows the canonical identities in `500_SOCIETIES_MASTER_DIRECTORY.md`. The current Realm 2 charter pack contains multiple legacy-body/title mismatches. For example, canonical Society 031 is White Dwarfs and Society 032 is Neutron Stars; their replacement charter drafts have now been committed. Society 033 is Pulsars while its detailed body still describes spectroscopy; Society 034 is Black Hole Astrophysics while its body describes composition/metallicity. Further mismatches remain documented in the scope audit. This register does not silently validate those bodies. The separate substantive scope audit must reconcile each body before activation.
 
 ## How to use this register
 
@@ -55,12 +55,13 @@
 - **Starting evidence:** Chandra Observatory biography of Chandrasekhar; institutional profiles and publications of Tremblay and Gänsicke to be verified in the bibliography pass.
 
 ### 032 — Society of Neutron Stars
-- **Historical legacy:** Walter Baade (Germany/United States) and Fritz Zwicky (Switzerland/United States; proposed neutron stars in connection with supernovae); Jocelyn Bell Burnell (Northern Ireland/United Kingdom; discovery of pulsars).
-- **Contemporary candidates:** Anna Watts (Netherlands; neutron-star bursts, starquakes, and dense matter); Deepto Chakrabarty (India/United States; observational high-energy astrophysics and neutron-star physics).
-- **Potential contribution:** Constrain dense matter, magnetic fields, thermal behavior, and neutron-star structure using multiwavelength and timing evidence.
-- **Scope warning:** The existing detailed charter body is about stellar atmospheres, not neutron stars.
-- **Starting evidence:** University of Amsterdam profile of Watts; MIT profile of Chakrabarty; historical discovery literature.
-
+- **Historical legacy:** Walter Baade (Germany/United States) and Fritz Zwicky (Switzerland/United States; proposed neutron stars in connection with supernovae); J. Robert Oppenheimer (United States) and George M. Volkoff (Canada/United States; foundational relativistic neutron-star structure calculation); Lev Landau (Russian/Soviet scientific tradition; early theoretical work on dense stellar matter).
+- **Pulsar-discovery bridge:** Jocelyn Bell Burnell (Northern Ireland/United Kingdom) is essential to the observational history of neutron stars through pulsar discovery, but her primary society placement is 033 — Pulsars. Her work is cross-referenced here rather than counted as a neutron-star structure appointment.
+- **Contemporary candidates:** Anna L. Watts (Netherlands; X-ray timing, bursts, and dense matter); Deepto Chakrabarty (United States; neutron-star high-energy astrophysics and accreting binaries); Victoria M. Kaspi (Canada; neutron stars, magnetars, and multiwavelength observations); Duncan Galloway (Australia; neutron-star binaries, accretion, and X-ray bursts); Manoneeta Chakraborty (India; neutron stars, magnetars, X-ray binaries, and burst physics); Feryal Özel (United States; compact objects and neutron-star structure, subject to current affiliation verification).
+- **Potential contribution:** Constrain dense matter, neutron-star structure, crust/core physics, thermal evolution, magnetic fields, accretion, and merger outcomes through multi-messenger evidence and explicit uncertainty analysis.
+- **Scope boundary:** Society 032 leads neutron-star structure and matter physics. Society 033 leads pulsar emission and timing; Society 036 leads general spectroscopy methods; Society 037 leads general stellar magnetism. Neutron-star-specific applications remain coordinated within 032.
+- **Starting evidence:** [University of Amsterdam profile of Anna Watts](https://www.uva.nl/en/profile/w/a/a.l.watts/a.l.watts.html); [MIT profile of Deepto Chakrabarty](https://physics.mit.edu/faculty/deepto-chakrabarty/); [McGill profile of Victoria Kaspi](https://www.physics.mcgill.ca/~vkaspi/); [Monash profile of Duncan Galloway](https://research.monash.edu/en/persons/duncan-galloway/); [IIT Indore profile of Manoneeta Chakraborty](https://people.iiti.ac.in/~manoneeta/); [National Academies astronomy decadal survey profile of compact-object research](https://www.nationalacademies.org/read/26141/chapter/27); Tsang et al. (2024), [equation of state from nuclear experiments and neutron-star observations](https://www.nature.com/articles/s41550-023-02161-z); Brandes and Weise (2025), [NICER constraints on the neutron-star equation of state](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.034005).
+- **Selection caution:** Candidates are literature and consultation recommendations only. No consent, appointment, affiliation, review, or endorsement is implied; verify current roles, publications, conflicts, and availability before outreach.
 ### 033 — Society of Pulsars
 - **Historical legacy:** Jocelyn Bell Burnell (Northern Ireland/United Kingdom; first discovery of radio pulsars); Antony Hewish (United Kingdom; radio astronomy and pulsar discovery).
 - **Contemporary candidates:** Victoria Kaspi (Canada; pulsars, magnetars, and compact objects); Ingrid Stairs (Canada; pulsar timing and tests of gravity).
@@ -214,3 +215,12 @@
 - Several entries require a stronger primary institutional source before publication as final recommendations.
 - Current status, affiliations, and contact routes must be rechecked immediately before any outreach.
 - The next work package is the Realm 2 charter-body scope audit, society by society, followed by a source-verification pass on every named contributor.
+
+
+## Society 032 — Neutron Star contributor and evidence update
+
+The Society 032 candidate register has been expanded and aligned with the rewritten canonical charter. Historical coverage now includes the Baade–Zwicky proposal and the Oppenheimer–Volkoff relativistic structure work. Jocelyn Bell Burnell is retained as a cross-society historical bridge to 033 — Pulsars rather than being treated as a neutron-star structure candidate.
+
+Living literature candidates span the Netherlands, United States, Canada, Australia, and India. The register includes institutional-profile links for Anna Watts, Deepto Chakrabarty, Victoria Kaspi, Duncan Galloway, and Manoneeta Chakraborty, with Feryal Özel marked for current affiliation verification. Candidate names remain unconfirmed recommendations, not appointees or endorsers.
+
+Starting research references now include 2024–2025 work on nuclear and astronomical equation-of-state constraints, NICER data, and gravitational-wave probes. The register is a starting map, not a systematic literature review; independent specialist review remains required.
