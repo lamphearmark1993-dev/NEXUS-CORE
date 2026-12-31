@@ -53,6 +53,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Ranks and offices](RANKS.md)
 - [Membership rules](MEMBERSHIP.md)
 - [Implementation roadmap](ROADMAP.md)
+- [Global Establishment Program](GLOBAL_ESTABLISHMENT_PROGRAM.md)
 - [Global contribution and capability registry](GLOBAL_CONTRIBUTION_REGISTRY.md)
 - [Founding candidate research register](FOUNDING_CANDIDATE_REGISTER.md)
 - [Candidate research register — Batch 02](CANDIDATE_REGISTER_BATCH_02.md)
