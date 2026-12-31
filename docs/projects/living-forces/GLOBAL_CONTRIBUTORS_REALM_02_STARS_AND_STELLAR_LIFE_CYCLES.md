@@ -109,12 +109,12 @@
 - **Starting evidence:** Caltech profile of Fuller; peer-reviewed binary-star catalogues and institutional profiles to be added.
 
 ### 040 — Society of Variable Stars
-- **Historical legacy:** Henrietta Swan Leavitt (United States; period-luminosity relation); Ejnar Hertzsprung (Denmark; stellar classification and variable-star research).
-- **Contemporary candidates:** Rainer Klement (Germany; stellar populations and time-domain/stellar research); researchers leading AAVSO and survey-based variable-star programs, selected by documented contributions and current roles.
-- **Potential contribution:** Pulsation, eclipses, eruptions, long-term monitoring, citizen-science validation, and time-domain data quality.
-- **Scope warning:** The existing detailed charter body is about stellar mergers and interactions, not variable stars.
-- **Starting evidence:** AAVSO historical archive and current survey collaboration publications; candidate-specific verification remains required.
-
+- **Historical and foundational contributors:** Henrietta Swan Leavitt (United States; Cepheid period–luminosity relation); Ejnar Hertzsprung (Denmark; stellar classification and early period–luminosity work); Harlow Shapley (United States; RR Lyrae and globular-cluster distance work); Boris V. Kukarkin (Russia/USSR; variable-star cataloguing and classification); Cecilia Payne-Gaposchkin (United Kingdom/United States; stellar astrophysics and variable-star/population interpretation).
+- **Contemporary research candidates:** Ai-Ying Zhou (TESS-based variable discovery and classification, including pulsators and eclipsing systems); Zsófia Bognár and Ádám Sódor (pulsating variables and TESS synthesis); Albert Bruch (cataclysmic variables and TESS light curves); Patryk Iwanek (OGLE variable-star populations); Jae Woo Lee (eclipsing systems with pulsating components); Brian F. Healy and Michael W. Coughlin (ZTF variable-source classification and computational time-domain methods); AAVSO observers and data-science contributors to be identified by documented records and current program leadership.
+- **Potential contribution:** Pulsation, eclipses, eruptions, long-period and irregular variability, flares, activity cycles, time-domain surveys, automated classification, long-baseline monitoring, and citizen-science data quality.
+- **Scope boundary:** Society 040 leads intrinsic/extrinsic stellar variability and light-curve classification. Society 039 leads binary architecture, interactions, and merger physics; 037/038 lead magnetism and angular-momentum evolution; 036 supplies spectroscopy methods; 041–044 and 049 lead event-specific explosive/transient and remnant physics; Realm 3 leads planetary transits.
+- **Starting evidence:** Bognár & Sódor (2025), [Selected Results on Variable Stars Observed by TESS](https://arxiv.org/abs/2509.06478); Zhou (2025), [Variability Census IV](https://doi.org/10.3847/2515-5172/adbf14); Healy et al. (2024), [ZTF Source Classification Project III](https://doi.org/10.3847/1538-4365/ad33c6); Audenaert (2025), [Machine learning in variable-star research](https://doi.org/10.1007/s10509-025-04460-5); Bruch (2024), [TESS cataclysmic-variable light curves](https://doi.org/10.3847/1538-4365/ad43ec); Iwanek (2025), [OGLE variable-star review](https://doi.org/10.3390/universe11090304); [AAVSO](https://www.aavso.org/).
+- **Selection caution:** All names and communities are research references and possible consultation candidates only. No consent, appointment, review, institutional affiliation, or endorsement is implied. Verify current roles, publication fit, availability, and conflicts before outreach.
 ### 041 — Society of Supernovae
 - **Historical legacy:** Walter Baade and Fritz Zwicky (Germany/Switzerland/United States; supernova concept and classification); William Fowler (United States; nuclear astrophysics).
 - **Contemporary candidates:** Alex Filippenko (United States; supernova observations and classification); Lars Bildsten (United States; stellar explosions, thermonuclear processes, and transients).
@@ -252,3 +252,8 @@ The selected evidence set links to current ANU and GALAH survey documentation, r
 The contributor map now includes foundational work on rotation-age relations, stellar winds, rotating stellar structure, and transport theory, alongside current researchers in asteroseismology, internal gravity waves, magnetic braking, and stellar evolution modeling.
 
 The selected evidence set includes the 2019 Annual Review synthesis of angular-momentum transport, the 2023 review of asteroseismic modeling of fast rotators, the 2024 weakened-magnetic-braking study, and current institutional research profiles. All listed individuals remain research-fit candidates only; participation and endorsement are not implied.
+
+
+## Society 040 — Variable Stars contributor and evidence update
+
+The contributor map now covers the historical distance-scale foundations of variable-star astronomy and contemporary work in TESS-based pulsator discovery, eclipsing/pulsating systems, cataclysmic variables, OGLE long-baseline populations, and ZTF automated classification. The selected evidence set includes 2024–2026 research and survey resources. Names are research-fit candidates only, not confirmed participants or endorsers.
