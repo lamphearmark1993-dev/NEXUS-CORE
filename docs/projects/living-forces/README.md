@@ -57,6 +57,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Candidate research register — Batch 03](CANDIDATE_REGISTER_BATCH_03.md)
 - [Candidate research register — Batch 04: Global representation](CANDIDATE_REGISTER_BATCH_04.md)
 - [Complete 500 Societies Master Directory](500_SOCIETIES_MASTER_DIRECTORY.md)
+- [Realm 1 Charter Pack — Cosmic Existence (001–025)](REALM_01_COSMIC_EXISTENCE_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
