@@ -93,6 +93,8 @@ Each society has a unique number, a working title, and a concise proposed missio
 
 ## Stars and Stellar Life Cycles — Societies 26–50
 
+**Global contributor register:** [Realm 2 — historical and contemporary contributor recommendations](GLOBAL_CONTRIBUTORS_REALM_02_STARS_AND_STELLAR_LIFE_CYCLES.md). These are research recommendations only, not appointments or endorsements.
+
 ### 026 — Society of Stellar Formation
 **Proposed mission:** Advance rigorous, ethical study of stellar formation; support education, evidence preservation, open scientific exchange, and practical applications that respect life and the natural world.
 
