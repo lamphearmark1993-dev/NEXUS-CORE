@@ -1,5 +1,7 @@
 # Realm 9 Charter Pack — Cells and Biological Foundations (201–225)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -47,7 +49,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 ## 5. Individual society charters
 
-### 201. Society of Cell Theory and the Nature of Cells
+### 201 — Society of Cell Structure
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cell Theory and the Nature of Cells. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Establish a rigorous, accessible understanding of cell theory, cellular organization, and the evidence supporting cells as fundamental units of life.
 
@@ -64,7 +68,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 202. Society of Prokaryotic Cell Biology
+### 202 — Society of Cell Membranes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Prokaryotic Cell Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study the structures, functions, diversity, and adaptations of bacterial and archaeal cells.
 
@@ -81,7 +87,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 203. Society of Eukaryotic Cell Biology
+### 203 — Society of Cell Signalling
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Eukaryotic Cell Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate eukaryotic cellular organization, compartmentalization, and diversity across life.
 
@@ -98,7 +106,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 204. Society of Cell Membranes and Biological Barriers
+### 204 — Society of Cell Metabolism
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cell Membranes and Biological Barriers. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study membrane composition, structure, transport, signaling, and barrier functions.
 
@@ -115,7 +125,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 205. Society of Organelles and Intracellular Compartments
+### 205 — Society of Cell Division
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Organelles and Intracellular Compartments. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate the structures, origins, functions, and interactions of organelles and cellular compartments.
 
@@ -132,7 +144,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 206. Society of Cytoskeleton and Cellular Architecture
+### 206 — Society of Stem Cell Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cytoskeleton and Cellular Architecture. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study actin, microtubules, intermediate filaments, and their roles in cell shape and organization.
 
@@ -149,7 +163,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 207. Society of Cellular Metabolism and Energy Conversion
+### 207 — Society of Developmental Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cellular Metabolism and Energy Conversion. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore metabolic pathways, energy transformation, and regulation within cells.
 
@@ -166,7 +182,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 208. Society of Cellular Respiration and Bioenergetics
+### 208 — Society of Molecular Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cellular Respiration and Bioenergetics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study energy-conserving processes, mitochondrial and microbial bioenergetics, and cellular energy balance.
 
@@ -183,7 +201,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 209. Society of Photosynthesis and Cellular Light Energy
+### 209 — Society of Biochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Photosynthesis and Cellular Light Energy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate photosynthetic structures, light capture, carbon fixation, and related energy pathways.
 
@@ -200,7 +220,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 210. Society of Protein Synthesis and Ribosome Biology
+### 210 — Society of Structural Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Protein Synthesis and Ribosome Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study transcription-linked translation, ribosome structure, protein synthesis, and regulation.
 
@@ -217,7 +239,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 211. Society of RNA Biology and Cellular Regulation
+### 211 — Society of Protein Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of RNA Biology and Cellular Regulation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate RNA classes, processing, localization, regulation, and cellular functions.
 
@@ -234,7 +258,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 212. Society of Protein Folding and Cellular Quality Control
+### 212 — Society of RNA Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Protein Folding and Cellular Quality Control. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study protein folding, chaperones, degradation, and cellular proteostasis.
 
@@ -251,7 +277,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 213. Society of Cell Signaling and Communication
+### 213 — Society of Enzyme Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cell Signaling and Communication. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate signaling pathways, receptors, second messengers, and cell-to-cell communication.
 
@@ -268,7 +296,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 214. Society of Cellular Transport and Intracellular Trafficking
+### 214 — Society of Cellular Imaging
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cellular Transport and Intracellular Trafficking. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study vesicular transport, membrane trafficking, molecular motors, and intracellular logistics.
 
@@ -285,7 +315,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 215. Society of Cell Division and the Cell Cycle
+### 215 — Society of Organelle Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cell Division and the Cell Cycle. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study cell-cycle regulation, mitosis, meiosis interfaces, checkpoints, and division mechanisms.
 
@@ -302,7 +334,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 216. Society of Cell Differentiation and Developmental Foundations
+### 216 — Society of Mitochondrial Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cell Differentiation and Developmental Foundations. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate how cells acquire specialized identities and contribute to development and tissue organization.
 
@@ -319,7 +353,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 217. Society of Stem Cells and Cellular Potency
+### 217 — Society of Cellular Stress
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stem Cells and Cellular Potency. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study stem-cell properties, potency, self-renewal, differentiation, and model systems.
 
@@ -336,7 +372,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 218. Society of Cellular Aging and Senescence
+### 218 — Society of Cellular Repair
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cellular Aging and Senescence. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate cellular aging, senescence, damage responses, and variation across organisms and cell types.
 
@@ -353,7 +391,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 219. Society of Cell Death and Cellular Stress Responses
+### 219 — Society of Cellular Aging
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cell Death and Cellular Stress Responses. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study programmed cell death, regulated cell-death pathways, stress adaptation, and cellular injury responses.
 
@@ -370,7 +410,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 220. Society of Cellular Immunity and Host Defense Foundations
+### 220 — Society of Biophysics of Life
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cellular Immunity and Host Defense Foundations. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study cellular components of immune recognition, defense, and host-microbe interactions.
 
@@ -387,7 +429,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 221. Society of Cellular Microenvironments and Extracellular Matrix
+### 221 — Society of Synthetic Cell Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cellular Microenvironments and Extracellular Matrix. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate extracellular matrix, cell adhesion, mechanical cues, and local cellular environments.
 
@@ -404,7 +448,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 222. Society of Microscopy and Cellular Imaging
+### 222 — Society of Systems Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microscopy and Cellular Imaging. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Advance understanding of light, electron, fluorescence, and advanced imaging methods used to study cells.
 
@@ -421,7 +467,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 223. Society of Single-Cell Biology and Cellular Heterogeneity
+### 223 — Society of Cellular Adaptation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Single-Cell Biology and Cellular Heterogeneity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study cell-to-cell variation using single-cell molecular, imaging, and computational approaches.
 
@@ -438,7 +486,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 224. Society of Synthetic and Systems Cell Biology
+### 224 — Society of Cellular Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Synthetic and Systems Cell Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore quantitative models and responsible engineering approaches for understanding cellular systems.
 
@@ -455,7 +505,9 @@ This realm is not a medical provider, clinical laboratory, biotechnology company
 
 **Measures of progress:** Transparent methods; traceable data; reproducibility; accurate communication of uncertainty; independent review; and correction of errors.
 
-### 225. Society of Cellular Foundations Education and Research Integrity
+### 225 — Society of Biological Measurement
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cellular Foundations Education and Research Integrity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote accurate cell biology education, reproducible methods, and responsible public communication.
 
