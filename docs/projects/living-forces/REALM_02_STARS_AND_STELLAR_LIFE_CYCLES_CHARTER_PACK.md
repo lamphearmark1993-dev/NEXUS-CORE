@@ -1,5 +1,7 @@
 # Realm 2 Charter Pack — Stars and Stellar Life Cycles (Societies 026–050)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **Project:** The Living Forces Project — 500 Societies of Life  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -108,7 +110,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Well-sourced case studies; explicit model limitations; documented data provenance.  
 **Collaborates with:** 031, 035, 041–042, 045, 050.
 
-### 031 — Society of Wolf–Rayet Stars
+### 031 — Society of White Dwarfs
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Wolf–Rayet Stars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study evolved massive stars with strong winds and distinctive emission-line spectra, including their structure and evolutionary context.  
 **Boundary:** Wolf–Rayet stellar properties and populations; supernova outcomes are coordinated with 041–042.  
 **Core questions:** How do massive stars expose processed layers? What drives dense stellar winds? How do metallicity and environment influence these phases?  
@@ -117,7 +122,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Spectral interpretations independently checked; uncertainties and competing classifications reported.  
 **Collaborates with:** 030, 035, 041–042, 045.
 
-### 032 — Society of Stellar Atmospheres
+### 032 — Society of Neutron Stars
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Atmospheres. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Understand the outer layers of stars, including temperature structures, pressure, opacity, and atmospheric processes that shape observed radiation.  
 **Boundary:** Stellar atmospheres; planetary atmospheres remain Realm 4 and Realm 3 according to context.  
 **Core questions:** How are atmospheric structures inferred? How do opacity and composition affect spectra? What are the limits of atmosphere models?  
@@ -126,7 +134,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Reproducible spectral analyses; model assumptions disclosed; reference spectra properly licensed and attributed.  
 **Collaborates with:** 033–035, 038, 046–047.
 
-### 033 — Society of Stellar Spectroscopy
+### 033 — Society of Pulsars
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Spectroscopy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study stellar spectra as evidence of temperature, composition, motion, magnetic effects, and physical conditions.  
 **Boundary:** Spectral methods and interpretation; atomic-data research is coordinated with relevant physics and chemistry societies.  
 **Core questions:** How are spectral lines measured and interpreted? How do instrument resolution and calibration affect conclusions? How are abundance estimates validated?  
@@ -135,7 +146,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Documented calibration; uncertainty propagation; reproducible workflows; proper instrument metadata.  
 **Collaborates with:** 032, 034–035, 038, 046–047.
 
-### 034 — Society of Stellar Composition and Metallicity
+### 034 — Society of Black Hole Astrophysics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Composition and Metallicity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Examine stellar chemical composition and metallicity as records of formation environments and cosmic chemical evolution.  
 **Boundary:** Stellar abundance measurement and interpretation; broad element chemistry and nucleosynthesis mechanisms coordinate with Realm 8 and Society 035.  
 **Core questions:** How are abundances inferred? What systematic effects influence metallicity estimates? How do stellar populations trace enrichment history?  
@@ -153,7 +167,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Clear separation of established results and open questions; model sensitivity analysis; expert review.  
 **Collaborates with:** 029–031, 034, 041–043, Realm 8.
 
-### 036 — Society of Stellar Rotation and Angular Momentum
+### 036 — Society of Stellar Spectroscopy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Rotation and Angular Momentum. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate stellar rotation, angular-momentum transport, and their effects on stellar structure, activity, and evolution.  
 **Boundary:** Rotation and internal transport in stars; planetary orbital dynamics are coordinated with Realm 3.  
 **Core questions:** How do stars gain and lose angular momentum? How does rotation change with age? How do internal transport processes affect evolutionary predictions?  
@@ -162,7 +179,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Method comparison; selection effects disclosed; reproducible parameter estimation.  
 **Collaborates with:** 027–029, 037, 038, 046, 050.
 
-### 037 — Society of Stellar Magnetic Fields
+### 037 — Society of Stellar Magnetism
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Magnetic Fields. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study magnetic fields in stars, their generation, evolution, and observable effects.  
 **Boundary:** Stellar magnetism; planetary magnetospheres are coordinated with Realm 3 and space-weather impacts with Realm 4.  
 **Core questions:** How do dynamos operate in different stellar interiors? How are magnetic fields measured? How do magnetic cycles influence stellar behavior?  
@@ -171,7 +191,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Measurement limitations explicit; independent data/model comparisons; clear uncertainty reporting.  
 **Collaborates with:** 036, 038–039, 046, 048, Realm 4.
 
-### 038 — Society of Variable Stars
+### 038 — Society of Stellar Rotation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Variable Stars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study stars whose observed brightness or spectra change over time, including pulsating, eruptive, eclipsing, and other variable systems.  
 **Boundary:** Stellar variability and time-domain methods; binary geometry is coordinated with 039.  
 **Core questions:** What physical mechanisms drive variability? How do cadence and selection affect detection? How can citizen-science observations be validated?  
@@ -180,7 +203,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Reproducible classifications; quality controls for contributed observations; clear cadence limitations.  
 **Collaborates with:** 033, 036–037, 039, 046, 049.
 
-### 039 — Society of Binary and Multiple Star Systems
+### 039 — Society of Binary Star Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Binary and Multiple Star Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate stars bound in binary and multiple systems, including orbital dynamics, mass exchange, mergers, and observational inference.  
 **Boundary:** Stellar components and interactions; exoplanetary systems are coordinated with Realm 3.  
 **Core questions:** How are masses and orbits measured? How does mass transfer alter evolution? Under what conditions can systems merge?  
@@ -189,7 +215,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Orbital solutions reproducible; assumptions and degeneracies stated; source data cited.  
 **Collaborates with:** 038, 040–042, 045, 050.
 
-### 040 — Society of Stellar Mergers and Interactions
+### 040 — Society of Variable Stars
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Mergers and Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study close stellar encounters, mergers, mass-transfer outcomes, and other interactions that substantially alter stellar evolution.  
 **Boundary:** Stellar interactions; gravitational-wave observations coordinate with Realm 1 and relevant compact-object societies.  
 **Core questions:** How do interactions change stellar structure and lifetimes? What evidence identifies merger products? How do models account for uncertain initial conditions?  
@@ -207,7 +236,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Classification confidence explicit; model and observation distinguished; timely corrections.  
 **Collaborates with:** 030–031, 035, 040, 042–043, 049.
 
-### 042 — Society of Supernova Remnants
+### 042 — Society of Novae and Recurrent Novae
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Supernova Remnants. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Examine the expanding structures left by stellar explosions and their evolution, composition, shocks, and interaction with surrounding matter.  
 **Boundary:** Remnant physics; broader interstellar-medium processes coordinate with relevant astrophysical communities.  
 **Core questions:** How do shock waves evolve? What do remnant spectra reveal? How do remnants distribute energy and enriched material?  
@@ -216,7 +248,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Multiwavelength provenance; uncertainty-aware interpretation; reproducible educational analyses.  
 **Collaborates with:** 035, 041, 043–045.
 
-### 043 — Society of White Dwarfs
+### 043 — Society of Planetary Nebulae
+
+> **Legacy blueprint focus (preserved for traceability):** Society of White Dwarfs. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study compact stellar remnants supported primarily by electron degeneracy pressure, including their formation, cooling, composition, and binary interactions.  
 **Boundary:** White dwarf structure and evolution; explosive binary outcomes coordinate with 041 and compact-object research.  
 **Core questions:** How do white dwarfs cool? What do their atmospheres reveal? How do binary interactions change their evolution?  
@@ -225,7 +260,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Model assumptions visible; ages and masses reported with uncertainties; data traceability.  
 **Collaborates with:** 029, 035, 039–041, 050.
 
-### 044 — Society of Neutron Stars
+### 044 — Society of Star Clusters
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Neutron Stars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study neutron stars as dense compact remnants, including their structure, rotation, magnetic fields, emission, and binary environments.  
 **Boundary:** Neutron-star astrophysics; gravitational-wave and high-energy observations coordinate with Realm 1 and relevant observational communities.  
 **Core questions:** What can observations reveal about matter at extreme density? How do pulsars evolve? How do mergers constrain compact-object physics?  
@@ -234,7 +272,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Clear separation of observation and equation-of-state inference; independent review; uncertainty disclosure.  
 **Collaborates with:** 045, 049, 050, Realm 1 gravitational-wave and cosmic-structure societies.
 
-### 045 — Society of Black Holes of Stellar Origin
+### 045 — Society of Stellar Populations
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Black Holes of Stellar Origin. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study black holes formed through stellar evolution and collapse, including observational signatures and interactions with companion stars.  
 **Boundary:** Stellar-origin black holes and their progenitor pathways; supermassive black holes and broader galactic nuclei are coordinated with Realm 1.  
 **Core questions:** How are stellar-mass black holes detected? What can binary systems reveal? How do formation channels differ?  
@@ -252,7 +293,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Safety review of all public observing guidance; reliable data sources; accessible explanation of uncertainty.  
 **Collaborates with:** 028, 032–038, 047–048, Realm 4.
 
-### 047 — Society of Stellar Winds and Mass Loss
+### 047 — Society of Helioseismology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Winds and Mass Loss. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate the outflows of matter from stars across evolutionary stages and their effects on stellar evolution and surrounding environments.  
 **Boundary:** Stellar winds and mass loss; planetary atmospheric consequences coordinate with Realm 3 and Realm 4.  
 **Core questions:** What drives winds in different stellar classes? How are mass-loss rates inferred? How do winds shape circumstellar and interstellar environments?  
@@ -261,7 +305,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Rate estimates with uncertainty; model dependencies disclosed; comparisons across methods.  
 **Collaborates with:** 029–032, 037, 046, 048.
 
-### 048 — Society of Stellar Environments and Space Weather Drivers
+### 048 — Society of Stellar Winds
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Environments and Space Weather Drivers. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study how stellar activity, radiation, winds, and eruptive events influence the environments around stars and planets.  
 **Boundary:** Stellar drivers and astrophysical context; impacts on planetary systems and atmospheres coordinate with Realm 3 and Realm 4.  
 **Core questions:** How does stellar activity vary across stellar types and ages? What can be inferred about radiation and particle environments? How should uncertainty be communicated in habitability discussions?  
@@ -270,7 +317,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Avoidance of unsupported habitability claims; transparent assumptions; cross-realm review.  
 **Collaborates with:** 026–027, 037, 046–047, Realm 3 and Realm 4.
 
-### 049 — Society of Stellar Explosive and Transient Events
+### 049 — Society of Stellar Remnants
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Explosive and Transient Events. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study short-lived or rapidly changing stellar and compact-object events, their detection, classification, and physical interpretation.  
 **Boundary:** Time-domain stellar and compact-object transients; broader cosmic transient populations coordinate with Realm 1.  
 **Core questions:** How are transient events detected and classified? What are the limits of rapid follow-up? How can open alert systems improve reproducibility?  
@@ -279,7 +329,10 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 **Measures:** Alert provenance; false-positive awareness; classification confidence; reproducible workflows.  
 **Collaborates with:** 038–042, 044–045, Realm 1 transient astronomy.
 
-### 050 — Society of Stellar Populations and Galactic Archaeology
+### 050 — Society of Stellar Evolution Modelling
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Populations and Galactic Archaeology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study groups of stars as records of the formation, evolution, and chemical history of galaxies.  
 **Boundary:** Stellar populations and their interpretation; galaxy-scale structure and cosmological context coordinate with Realm 1.  
 **Core questions:** How do age, composition, motion, and location reveal population histories? How are population models tested? What biases shape stellar surveys?  
