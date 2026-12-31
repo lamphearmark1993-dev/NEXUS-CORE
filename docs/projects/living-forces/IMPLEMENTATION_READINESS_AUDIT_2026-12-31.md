@@ -135,3 +135,12 @@ The canonical Society 032 — Neutron Stars body has been rewritten in the Realm
 The contributor register has been expanded with historical foundations, international living research candidates, institutional profile links, and a selected 2024–2025 bibliography. Jocelyn Bell Burnell is cross-referenced as a pulsar-history bridge to Society 033 rather than placed as a neutron-star structure specialist.
 
 **Status:** Society 032 draft rewrite committed; independent scientific review, citation audit, contributor verification, transfer-ledger work, and final editorial approval remain open. No society activation, appointment, funding, or partnership is implied. G1–G6 remain unpassed.
+
+
+## 13. Superseding Society 033 charter progress
+
+The canonical Society 033 — Pulsars body has been rewritten in the Realm 2 charter pack. The draft defines pulsar emission and magnetospheres, pulse profiles and polarization, precision timing, glitches and rotational evolution, millisecond-pulsar recycling, relativistic binary tests, pulsar populations, and pulsar timing arrays.
+
+The contributor register has been expanded to distinguish Jocelyn Bell Burnell's discovery contribution from the separate historical roles of Antony Hewish, Thomas Gold, Franco Pacini, and Donald Backer. Contemporary research candidates and institutional profiles are included. The bibliography includes 2023–2025 pulsar-timing-array literature, with explicit cautions about noise modeling, spatial correlations, and source interpretation.
+
+**Status:** Society 033 draft rewrite committed; independent scientific and statistical review, source verification, transfer-ledger work, and editorial approval remain open. The charter does not claim a unique PTA gravitational-wave source population, project endorsement, or operational activation. G1–G6 remain unpassed.
