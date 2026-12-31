@@ -1,0 +1,79 @@
+# The Living Forces Project
+## 500 Societies of Life
+
+**Founding vision:** Understanding existence. Protecting life. Exploring what is possible.
+
+**Founding principle:** Study, protect, understand, and responsibly work with the forces and systems that make existence possible.
+
+**Founder attribution:** The founding concept and project identity are attributed to Mark Lamphear in the project's working historical record. This is not a statement that a legal entity has been formed or that particular legal rights have been registered.
+
+## Status
+
+This is a proposed educational, scientific, research, discovery, and conservation initiative. The 500 societies are conceptual bodies, not 500 incorporated organizations or currently staffed membership associations.
+
+No society, council, office, or rank is represented as legally established or occupied unless a dated appointment or formation record is added and verified.
+
+## The 20 realms
+
+1. Cosmic existence (1–25)
+2. Stars and stellar life cycles (26–50)
+3. Earth and planetary systems (51–75)
+4. Atmosphere and weather (76–100)
+5. Water and hydrological cycle (101–125)
+6. Oceans and marine existence (126–150)
+7. Geological and mineral existence (151–175)
+8. Elements and natural chemistry (176–200)
+9. Cells and biological foundations (201–225)
+10. Genetics and inheritance (226–250)
+11. Evolution and adaptation (251–275)
+12. Microorganisms and invisible life (276–300)
+13. Fungi and decomposition (301–325)
+14. Plants and botanical life (326–350)
+15. Animals and living creatures (351–375)
+16. Ecosystems and interdependence (376–400)
+17. Human biological existence (401–425)
+18. Mind, perception, and consciousness (426–450)
+19. Natural cycles and planetary renewal (451–475)
+20. Life's deepest principles (476–500)
+
+## Five coordinating councils
+
+- Cosmic Council: societies 1–100
+- Earth Council: societies 101–200
+- Biological Council: societies 201–350
+- Living World Council: societies 351–450
+- Continuity Council: societies 451–500
+
+## Project files
+
+- [Constitution](CONSTITUTION.md)
+- [Governance model](GOVERNANCE.md)
+- [Ranks and offices](RANKS.md)
+- [Membership rules](MEMBERSHIP.md)
+- [Implementation roadmap](ROADMAP.md)
+
+## Non-negotiable principles
+
+- Nature and life are not owned by the project.
+- Scientific claims must be evidence-based, reviewable, and open to correction.
+- Membership boundaries may protect private spaces, confidential records, and legitimate safety needs; they must not be used to threaten, harass, persecute, or deny outsiders' basic rights.
+- Members receive fair procedures and protection against arbitrary disciplinary action.
+- Leadership authority is limited, documented, and accountable.
+- No rank, membership, appointment, legal status, funding, partnership, or research result is presumed to exist without evidence.
+- The project must respect privacy, applicable law, research ethics, biodiversity, and conservation standards.
+
+## Current establishment status
+
+| Item | Status |
+|---|---|
+| Project concept and 20-realm framework | Proposed baseline |
+| Five-council model | Proposed |
+| Constitution and bylaws | Draft; legal review required |
+| Rank and membership framework | Proposed |
+| Legal entity and jurisdictional filings | TBD — verification required |
+| Officers and council appointments | Vacant / not appointed |
+| Members and admission records | None established in this repository |
+| Research programs and results | TBD — to be established and documented |
+| Funding, partnerships, facilities | TBD — verification required |
+
+This repository is a planning and governance record. It does not by itself create an organization, confer legal rights, or establish ownership over any natural system.
