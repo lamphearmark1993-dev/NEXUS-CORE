@@ -174,11 +174,13 @@
 - **Starting evidence:** Puls, Vink & Najarro (2008), DOI 10.1007/s00159-008-0015-8; Vink (2022), DOI 10.1146/annurev-astro-052920-094949; ud-Doula & Owocki (2002), DOI 10.1086/341543; Cranmer & Saar (2011), DOI 10.1088/0004-637X/741/1/54; Decin et al. (2020), DOI 10.1126/science.abb1229.
 
 ### 049 — Society of Stellar Remnants
-- **Historical legacy:** Subrahmanyan Chandrasekhar (India/United States; compact stellar remnants); Jocelyn Bell Burnell (Northern Ireland/United Kingdom; pulsars as neutron-star evidence).
-- **Contemporary candidates:** Pier-Emmanuel Tremblay (France/United Kingdom; white dwarfs); Anna Watts (Netherlands; neutron stars and dense matter).
-- **Potential contribution:** Compare white dwarfs, neutron stars, and stellar-origin black holes without collapsing distinct physical classes into one category.
-- **Scope warning:** The existing detailed charter body is about explosive and transient events, not the full canonical stellar-remnant scope.
-- **Starting evidence:** Chandra Observatory biography; University of Amsterdam profile of Watts; current white-dwarf research profiles.
+- **Historical foundations:** Subrahmanyan Chandrasekhar (white-dwarf structure and limiting mass); Walter Baade and Fritz Zwicky (supernovae and compact-star concepts); Jocelyn Bell Burnell and Antony Hewish (pulsar discovery); Franco Pacini (rotating neutron-star energy source); Yakov B. Zel'dovich (relativistic astrophysics and compact objects); Russell Hulse and Joseph Taylor (binary pulsar and relativistic tests). Attribute contributions precisely.
+- **Contemporary research candidates:** Pier-Emmanuel Tremblay (white-dwarf populations); Simon Blouin (white-dwarf interiors and crystallization); Mukremin Kilic (white-dwarf populations); Anna L. Watts (neutron-star structure and dense matter); Deepto Chakrabarty and Cole Miller (NICER/neutron-star observations and inference); Vicky Kalogera (compact-binary populations); Ilya Mandel (compact-object populations and gravitational waves); Maya Fishbach (gravitational-wave population inference); Kyle Kremer (cluster compact objects); Jacco Vink, Tea Temim, and Samar Safi-Harb (supernova remnants and compact-object environments).
+- **Potential contribution:** Comparative remnant demographics, formation channels, natal kicks, binary/cluster retention, multi-messenger population inference, and the evolution of supernova remnants.
+- **Specialist boundaries:** Detailed white-dwarf physics remains with 031; neutron-star structure and dense matter with 032; stellar-origin black-hole physics with 034. Society 049 integrates comparative populations and post-explosion remnant environments.
+- **Legacy transfer:** The former transient discovery/classification remit is transferred to Societies 040–042 and Realm 1 as appropriate. Society 049 retains the post-explosion supernova-remnant phase.
+- **Verification requirements:** Confirm current institutional profiles, recent research fit, and bibliography before outreach. Candidate inclusion is not appointment, invitation, consent, affiliation, or endorsement.
+- **Starting evidence:** Tremblay et al. (2024), DOI 10.1016/j.newar.2024.101705; Kilic et al. (2025), DOI 10.3847/1538-4357/ad9bb3; Bauer et al. (2026), DOI 10.3847/1538-4365/ae401e; Rutherford et al. (2024), DOI 10.3847/2041-8213/ad5f02; Brandes & Weise (2025), DOI 10.1103/PhysRevD.111.034005; LVK GWTC-4.0 and GWTC-6.0; Kremer (2025), arXiv:2508.14308.
 
 ### 050 — Society of Stellar Evolution Modelling
 - **Historical legacy:** Arthur Eddington (United Kingdom; stellar structure); Henyey, Forbes, and other early computational stellar-evolution model developers (United States; numerical methods for stellar evolution).
