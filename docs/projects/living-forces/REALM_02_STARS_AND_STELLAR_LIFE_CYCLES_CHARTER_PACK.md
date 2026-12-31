@@ -645,16 +645,100 @@ These are selected starting points, not a systematic review. Verify bibliographi
 
 ### 040 — Society of Variable Stars
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Mergers and Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Mergers and Interactions. The former merger/interactions mandate is superseded for Society 040 and assigned primarily to Society 039 — Binary and Multiple-Star Systems, with explosive/transient outcomes coordinated with 041–044 and remnant outcomes with 049–050. Preserve the legacy material in the scope audit and transfer ledger. Society 040 is the dedicated home for intrinsic and extrinsic stellar variability and the observational science of changing stellar brightness and spectra.
 
-**Mandate:** Study close stellar encounters, mergers, mass-transfer outcomes, and other interactions that substantially alter stellar evolution.  
-**Boundary:** Stellar interactions; gravitational-wave observations coordinate with Realm 1 and relevant compact-object societies.  
-**Core questions:** How do interactions change stellar structure and lifetimes? What evidence identifies merger products? How do models account for uncertain initial conditions?  
-**Programs and outputs:** Stellar-interaction pathways; evidence review of merger signatures; simulation-literacy materials.  
-**Expertise:** Binary evolution, hydrodynamics, stellar dynamics, computational astrophysics, observational astronomy.  
-**Measures:** Model validation and sensitivity analysis; competing explanations reported; reproducible simulations.  
-**Collaborates with:** 029, 039, 041–043, Realm 1 gravitational-wave studies.
+**Mandate:** Explain, classify, monitor, and model time-dependent changes in stellar light and spectra, distinguishing intrinsic stellar processes from geometric, environmental, interaction-driven, and observational causes. Integrate long-baseline ground-based monitoring with high-cadence space photometry, spectroscopy, polarimetry, and multiwavelength observations to understand pulsation, eclipses, rotation-related modulation, eruptions, flares, outbursts, and irregular variability across stellar evolution.
 
+**Scope and boundaries:**
+- Leads classification and physical interpretation of variable-star phenomena where the changing signal is stellar or arises from a stellar system: pulsating variables; eclipsing and ellipsoidal variables as observed variability classes; eruptive and cataclysmic variables; long-period and semi-regular variables; flare stars; irregular variables; and other established or emerging stellar variability classes.
+- Covers Cepheids, RR Lyrae, delta Scuti, gamma Doradus, rapidly oscillating Ap stars, solar-like oscillators, beta Cephei, slowly pulsating B stars, Mira and semi-regular variables, and hybrid or newly characterized pulsators. Provisional labels must not be presented as established physical classes.
+- Studies eclipses, ellipsoidal distortion, reflection/heating, occultation, and orbital modulation. Society 040 leads light-curve morphology and variability classification; Society 039 leads orbital architecture, binary evolution, mass transfer, and dynamical interpretation. Planetary transits and exoplanet characterization remain with Realm 3.
+- Includes stellar rotation modulation, spots, faculae, flares, and activity cycles as observed time-variable phenomena. Physical angular-momentum evolution is led by 038; magnetic field generation and topology by 037; spectroscopic diagnostics by 036.
+- Includes flares, outbursts, and changing accretion states in stellar systems, while event-specific physical mechanisms are coordinated with 041 (supernovae), 042 (novae), 043–044 (other explosive/merger transients), and 049 (remnants). Do not collapse all transients into one variable-star category.
+- Pulsar timing and emission variability are led by 033; neutron-star interior and magnetar physics by 032. Society 040 may contribute generic time-series methods but does not own compact-object physics.
+- Long-term variability, mass-loss episodes, circumstellar dust obscuration, and changing winds coordinate with 048. Variable-star applications to stellar populations and Galactic structure coordinate with 045 and Realm 1.
+- Does not own the former stellar-merger/interactions mandate. That material transfers to 039, with merger transients and products coordinated with 041–044 and 049–050.
+- Instrumental systematics, blending, cadence gaps, detector artifacts, and pipeline defects are confounders, not astrophysical variability; they must be tested and documented.
+
+**Core research questions:**
+1. How can pulsation modes, driving mechanisms, nonlinear behavior, mode coupling, amplitude/phase modulation, and evolutionary changes be distinguished?
+2. How do eclipses, ellipsoidal distortion, reflection, spots, pulsation, and third bodies combine to shape complex light curves?
+3. What causes long-term period changes, cycle-to-cycle irregularity, Blazhko-like modulation, mode switching, and apparent secular evolution?
+4. How can flares, outbursts, accretion changes, dust obscuration, and mass-loss episodes be separated from instrumental artifacts and background sources?
+5. How do activity, rotation, magnetic cycles, and surface inhomogeneities affect precision photometry, radial velocities, and exoplanet/binary inference?
+6. How can ground-based long-baseline observations be combined with TESS, Kepler/K2, Gaia, ZTF, OGLE, and ASAS-SN without losing cadence, passband, calibration, and selection metadata?
+7. How reliable are automated classifiers across rare classes, low signal-to-noise regimes, crowded fields, irregular sampling, and survey-domain changes?
+8. How can citizen-science observations provide useful temporal coverage while maintaining standardized comparison sequences, calibration, metadata, and quality control?
+9. What independent evidence is needed before ambiguous or newly reported variability classes are accepted?
+10. How can variable stars serve as distance indicators and stellar-interior/population probes while accounting for metallicity, extinction, blending, and selection effects?
+
+**Research divisions:**
+- **040-A — Pulsating Variables and Stellar Oscillations:** Cepheids, RR Lyrae, delta Scuti, gamma Doradus, beta Cephei, slowly pulsating B stars, roAp stars, solar-like oscillators, long-period pulsators, mode identification, driving, nonlinear behavior, and asteroseismic interpretation.
+- **040-B — Eclipsing, Ellipsoidal and Geometric Variables:** eclipsing binaries as variability classes, ellipsoidal modulation, reflection/heating, eclipse timing, light-curve morphology, third-light contamination, and joint photometric/spectroscopic characterization with 039.
+- **040-C — Eruptive, Cataclysmic and Accretion-Driven Variables:** dwarf novae, classical/recurrent nova light curves, symbiotic variables, young-stellar-object outbursts, accretion-state changes, and flare/outburst phenomenology; event mechanisms remain cross-society responsibilities.
+- **040-D — Long-Period, Irregular and Evolved-Star Variability:** Mira and semi-regular variables, red-giant/supergiant variability, stochastic behavior, dust obscuration, circumstellar changes, and long-term monitoring with 048 and 045.
+- **040-E — Flares, Activity Cycles and Rotational Modulation:** stellar flares, spot/facula modulation, activity cycles, magnetic variability signatures, and separation of rotation from pulsation and instrumental periodicity; physical rotation and magnetism remain with 038 and 037.
+- **040-F — Time-Domain Surveys, Classification and Computational Methods:** light-curve features, period finding, period-change analysis, machine learning, anomaly detection, cross-survey association, catalogue validation, alert streams, and reproducible classification.
+- **040-G — Long-Baseline Monitoring, Citizen Science and Standards:** visual/CCD networks, AAVSO-style monitoring, comparison-star standards, follow-up prioritization, data validation, observer training, archival preservation, and professional/amateur data integration.
+
+**Proposed research and education programs:**
+- **Living Variable-Star Atlas:** versioned, evidence-graded catalogue of confirmed, probable, candidate, and rejected classifications, with provenance, light curves, spectra, uncertainty, and cross-identifications.
+- **Pulsation Mode and Period-Change Observatory:** combine long-baseline observations and space photometry to study mode identification, amplitude/phase modulation, period evolution, and evolutionary constraints.
+- **Eclipsing and Pulsating Binary Laboratory:** reproducible model comparisons for systems with eclipses and intrinsic pulsations; coordinate dynamical masses, radii, and orbital interpretation with 039.
+- **Transient and Eruptive Star Watch:** transparent follow-up criteria for flares, dwarf-nova outbursts, nova events, young-star eruptions, and unusual stellar light curves; refer event ownership to specialist societies.
+- **Long-Period Variable Monitoring Network:** integrate professional and amateur observations with infrared and spectroscopic follow-up to investigate pulsation, dust, mass loss, and late-stage evolution.
+- **Activity and Rotation Signal Separation Challenge:** benchmark methods distinguishing spots, flares, pulsation, granulation, instrumental trends, and rotation-related signals.
+- **Survey Classification Benchmark:** compare human-labeled and machine-learning classifications across TESS, Gaia, ZTF, OGLE, ASAS-SN, and other public datasets; measure rare-class performance and domain shift.
+- **Citizen-Science Data Quality Program:** observer training, comparison-star procedures, metadata templates, calibration checks, and routes for amateur observations to contribute.
+- **Variable-Star Distance and Population Program:** assess Cepheid/RR Lyrae distance applications, period-luminosity relations, metallicity, extinction, crowding, and selection functions with 045 and Realm 1.
+- **Open Light-Curve Reproducibility Suite:** publish code, data splits, software versions, period-search settings, injection/recovery tests, and uncertainty estimates.
+
+**Methods and evidence standards:** Preserve original time series and transformations from raw images or mission products to calibrated light curves. Record time standard/system (including barycentric corrections where relevant), cadence, exposure, passband, instrument, aperture, detrending, quality flags, gaps, saturation, crowding, blending, contamination, and uncertainty model. Distinguish periodic, quasi-periodic, transient, stochastic, and secular signals. Report period-search methods, window functions, aliases, significance criteria, harmonic content, phase-folding choices, and sensitivity to detrending. For pulsators, document mode-identification assumptions and competing explanations for amplitude/phase changes. For eclipsing systems, separate photometric classification from orbital and stellar-parameter inference; disclose third light, limb darkening, spots, eccentricity assumptions, and degeneracies. For flares/outbursts, report thresholds, completeness, cadence dependence, energy-estimation assumptions, and follow-up confirmation. For automated classification, publish training provenance, class balance, label uncertainty, independent test design, confusion matrices, rare-class recall, domain-shift tests, and human-review pathways. Do not equate a machine label with a physical explanation. Citizen-science data must include observer, instrument, comparison sequence, calibration method, and quality assessment. Preserve null results, rejected candidates, and revised classifications.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Henrietta Swan Leavitt (United States, deceased):** Cepheid period–luminosity relation and its foundational role in distance-scale astronomy.
+- **Ejnar Hertzsprung (Denmark, deceased):** stellar classification, variable-star studies, and early period–luminosity work.
+- **Harlow Shapley (United States, deceased):** RR Lyrae and globular-cluster distance work, with modern historical reassessment.
+- **Boris V. Kukarkin (Russia/USSR, deceased):** variable-star cataloguing and classification infrastructure.
+- **Cecilia Payne-Gaposchkin (United Kingdom/United States, deceased):** stellar astrophysics and interpretation relevant to variable-star research and populations.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Ai-Ying Zhou:** recent TESS-based discovery, validation, and classification of delta Scuti, gamma Doradus, RR Lyrae, and eclipsing variables.
+- **Zsófia Bognár and Ádám Sódor:** pulsating-star research and synthesis of TESS variable-star results.
+- **Albert Bruch:** cataclysmic variables and TESS light-curve analysis of eclipsing old novae and novalike systems.
+- **Patryk Iwanek:** OGLE time-domain survey and variable-star populations.
+- **Jae Woo Lee:** eclipsing systems with pulsating components and multi-component stellar systems.
+- **Brian F. Healy and Michael W. Coughlin:** large-scale ZTF variable-source classification and computational time-domain methods.
+- **AAVSO observing and data-science community:** identify individuals through documented observing records, publications, and current program leadership rather than assuming organizational affiliation constitutes availability.
+
+These are research-fit references and possible consultation candidates only. No consent, appointment, review, institutional affiliation, or endorsement is implied. Verify current roles, publication fit, availability, and conflicts before outreach. Seek independent review from variable-star observers, pulsation theorists, binary specialists, survey scientists, and statistical-methods reviewers.
+
+**Potential institutional and data connections (not partnerships):** American Association of Variable Star Observers (AAVSO) International Database and observing manuals; NASA TESS and Kepler/K2 public archives; ESA Gaia variability products; Zwicky Transient Facility public data releases; OGLE public catalogues and long-baseline photometry; ASAS-SN public light curves; and peer-reviewed variable-star catalogues. Each provider controls its access, attribution, release schedule, and collaboration policies. No institutional relationship, endorsement, privileged access, or collaboration is implied.
+
+**Selected scientific starting literature and authoritative resources:**
+- Bognár, Z. & Sódor, Á. (2025), *Selected Results on Variable Stars Observed by TESS*: https://arxiv.org/abs/2509.06478
+- Zhou, A.-Y. (2025), *Variability Census of Legacy Catalogs. IV. 3600+ New δ Scuti and γ Doradus Stars*, Research Notes of the AAS 9, 56: https://doi.org/10.3847/2515-5172/adbf14
+- Zhou, A.-Y. (2025), *Further Identification of δ Scuti, γ Doradus Stars, and Eclipsing Binaries with TESS*, Research Notes of the AAS 9, 296: https://doi.org/10.3847/2515-5172/ae1ae5
+- Healy, B. F. et al. (2024), *The ZTF Source Classification Project. III. A Catalog of Variable Sources*, ApJS 272, 14: https://doi.org/10.3847/1538-4365/ad33c6
+- Audenaert, J. (2025), *From stellar light to astrophysical insight: automating variable star research with machine learning*, Astrophysics and Space Science 370, 72: https://doi.org/10.1007/s10509-025-04460-5
+- Bruch, A. (2024), *TESS Light Curves of Cataclysmic Variables. IV*, ApJS 273, 6: https://doi.org/10.3847/1538-4365/ad43ec
+- Iwanek, P. (2025), *The Variable Sky Through the OGLE Eye*, Universe 11(9), 304: https://doi.org/10.3390/universe11090304
+- Lee, J. W. et al. (2026), *TIC 322208686: An Eclipsing System with γ Doradus Pulsations and a Third Component on a Wider Orbit*, AJ 171, 47: https://doi.org/10.3847/1538-3881/ae23ce
+- AAVSO: https://www.aavso.org/; NASA TESS: https://tess.mit.edu/; ESA Gaia Archive: https://gea.esac.esa.int/archive/; ZTF: https://www.ztf.caltech.edu/; OGLE: https://ogle.astrouw.edu.pl/.
+
+These are selected starting points, not a systematic review. Confirm bibliographic metadata, data-release versions, catalogue licences, and later corrections before operational adoption.
+
+**Performance measures:**
+- Classifications include confidence levels, traceable data provenance, and independent validation where feasible.
+- Light curves preserve time standards, cadence, passband, quality flags, and uncertainty.
+- Detection pipelines publish injection/recovery tests and completeness limits.
+- Automated classifiers report rare-class performance, label uncertainty, domain-shift tests, and human-review pathways.
+- Pulsating and eclipsing systems with overlapping signals have reproducible joint analyses and explicit model degeneracies.
+- Long-baseline monitoring integrates professional and citizen-science data under documented quality standards.
+- Distance-indicator applications quantify metallicity, extinction, blending, and selection effects.
+- Annual independent review includes observers, pulsation theorists, binary specialists, survey scientists, and statistical-methods reviewers.
+
+**Collaborates with:** 033–039, 041–049, 050, Realm 1 Galactic structure and distance-scale studies, Realm 3 exoplanet transit/host-star variability studies, and Realm 8 plasma, radiation, and statistical methods.
 ### 041 — Society of Supernovae
 **Mandate:** Study stellar explosions classified as supernovae, their progenitors, physical mechanisms, observations, and effects on surrounding environments.  
 **Boundary:** Supernova astrophysics; remnant structure is shared with 042 and element yields with 035.  
