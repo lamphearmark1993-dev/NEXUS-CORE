@@ -1,5 +1,7 @@
 # Realm 15 Charter Pack — Animals and Living Creatures (351–375)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -64,7 +66,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 ## 6. Individual society charters
 
-### 351. Society of Animal Diversity and Systematics
+### 351 — Society of Zoology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Diversity and Systematics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document animal diversity, classification, nomenclature, phylogeny, and the evidence used to recognize animal groups.
 
@@ -81,7 +85,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 352. Society of Invertebrate Diversity and Biology
+### 352 — Society of Mammalogy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Invertebrate Diversity and Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore the diversity, anatomy, life histories, and ecological roles of animals without backbones.
 
@@ -98,7 +104,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 353. Society of Insects and Terrestrial Arthropods
+### 353 — Society of Ornithology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Insects and Terrestrial Arthropods. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study insects and other terrestrial arthropods, their diversity, physiology, behavior, and ecological roles.
 
@@ -115,7 +123,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 354. Society of Marine Invertebrates and Reef Life
+### 354 — Society of Herpetology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Invertebrates and Reef Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate marine invertebrates, including corals, sponges, cnidarians, mollusks, echinoderms, and their habitats.
 
@@ -132,7 +142,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 355. Society of Mollusks and Shell-Bearing Animals
+### 355 — Society of Ichthyology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mollusks and Shell-Bearing Animals. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study molluscan diversity, anatomy, physiology, reproduction, evolution, and ecological roles.
 
@@ -149,7 +161,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 356. Society of Crustaceans and Aquatic Arthropods
+### 356 — Society of Entomology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Crustaceans and Aquatic Arthropods. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore crustacean diversity, life cycles, physiology, ecological roles, and relationships with aquatic systems.
 
@@ -166,7 +180,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 357. Society of Fish Diversity and Aquatic Vertebrates
+### 357 — Society of Arachnology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fish Diversity and Aquatic Vertebrates. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study jawless, cartilaginous, and bony fishes, their anatomy, diversity, life histories, and habitats.
 
@@ -183,7 +199,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 358. Society of Sharks, Rays and Chondrichthyan Biology
+### 358 — Society of Malacology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Sharks, Rays and Chondrichthyan Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate sharks, rays, skates, chimaeras, their evolution, biology, ecological roles, and conservation.
 
@@ -200,7 +218,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 359. Society of Amphibians and Amphibian Ecology
+### 359 — Society of Animal Behavior
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Amphibians and Amphibian Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study amphibian diversity, life cycles, physiology, habitat requirements, and environmental sensitivity.
 
@@ -217,7 +237,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 360. Society of Reptiles and Reptilian Diversity
+### 360 — Society of Animal Communication
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Reptiles and Reptilian Diversity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore reptile evolution, anatomy, physiology, behavior, habitat use, and ecological roles.
 
@@ -234,7 +256,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 361. Society of Birds and Avian Life
+### 361 — Society of Animal Migration
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Birds and Avian Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study bird diversity, anatomy, flight, ecology, behavior, migration, and conservation.
 
@@ -251,7 +275,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 362. Society of Mammals and Terrestrial Mammalian Life
+### 362 — Society of Wildlife Population Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mammals and Terrestrial Mammalian Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate mammalian diversity, anatomy, physiology, behavior, evolution, and terrestrial ecological roles.
 
@@ -268,7 +294,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 363. Society of Marine Mammals and Aquatic Mammalian Life
+### 363 — Society of Animal Physiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Mammals and Aquatic Mammalian Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study cetaceans, pinnipeds, sirenians, and other mammals adapted to aquatic environments.
 
@@ -285,7 +313,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 364. Society of Animal Anatomy, Physiology and Functional Biology
+### 364 — Society of Comparative Anatomy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Anatomy, Physiology and Functional Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Compare animal body plans, organ systems, physiological adaptations, and functional diversity.
 
@@ -302,7 +332,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 365. Society of Animal Behavior and Ethology
+### 365 — Society of Animal Reproduction
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Behavior and Ethology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study behavior in ecological and evolutionary context, including foraging, sociality, territoriality, play, and care.
 
@@ -319,7 +351,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 366. Society of Animal Cognition, Learning and Perception
+### 366 — Society of Animal Development
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Cognition, Learning and Perception. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate learning, memory, sensory systems, problem-solving, and cognition across animal taxa.
 
@@ -336,7 +370,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 367. Society of Animal Communication and Social Systems
+### 367 — Society of Animal Cognition
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Communication and Social Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore acoustic, visual, chemical, tactile, and other forms of animal signaling and social organization.
 
@@ -353,7 +389,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 368. Society of Animal Migration, Navigation and Movement
+### 368 — Society of Pollinator Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Migration, Navigation and Movement. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study seasonal migration, dispersal, navigation, movement ecology, and the environmental drivers of animal movement.
 
@@ -370,7 +408,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 369. Society of Animal Reproduction, Development and Life Histories
+### 369 — Society of Freshwater Fauna
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Reproduction, Development and Life Histories. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate reproductive strategies, development, parental investment, metamorphosis, and life-history variation.
 
@@ -387,7 +427,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 370. Society of Animal Evolution, Adaptation and Paleobiology
+### 370 — Society of Marine Fauna
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Evolution, Adaptation and Paleobiology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore animal evolutionary history, adaptation, diversification, extinction, and fossil evidence.
 
@@ -404,7 +446,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 371. Society of Animal Ecology, Food Webs and Interdependence
+### 371 — Society of Terrestrial Invertebrates
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Ecology, Food Webs and Interdependence. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study animal populations, communities, trophic interactions, ecosystem functions, and relationships with other organisms.
 
@@ -421,7 +465,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 372. Society of Animal Health, Disease Ecology and One Health Literacy
+### 372 — Society of Wildlife Disease Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Health, Disease Ecology and One Health Literacy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain animal disease ecology, host-pathogen relationships, zoonotic interfaces, and the interconnectedness of human, animal, and environmental health.
 
@@ -438,7 +484,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 373. Society of Animal Welfare, Ethics and Human-Animal Relationships
+### 373 — Society of Animal Conservation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Welfare, Ethics and Human-Animal Relationships. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine animal welfare principles, human-animal interactions, ethical research, domestication contexts, and responsible stewardship.
 
@@ -455,7 +503,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 374. Society of Animal Biodiversity Conservation and Wildlife Stewardship
+### 374 — Society of Human-Wildlife Coexistence
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Biodiversity Conservation and Wildlife Stewardship. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Assess animal extinction risk, habitat needs, conservation interventions, wildlife trade pressures, and recovery evidence.
 
@@ -472,7 +522,9 @@ Animal conservation status requires careful interpretation. Global assessments, 
 
 **Measures of progress:** Reliable identification; traceable evidence; representative taxonomic and geographic coverage; transparent methods; animal welfare safeguards; independent review; responsible data handling; and timely corrections.
 
-### 375. Society of Animal Observation, Collections, Education and Research Integrity
+### 375 — Society of Animal Welfare Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal Observation, Collections, Education and Research Integrity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote responsible wildlife observation, natural history collections, biodiversity data, accessible education, and transparent zoological research.
 
