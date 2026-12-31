@@ -750,16 +750,105 @@ These are selected starting points, not a systematic review. Confirm bibliograph
 
 ### 042 — Society of Novae and Recurrent Novae
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Supernova Remnants. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Supernova Remnants. The former remnant mandate is superseded for Society 042 and transferred to Society 049 — Stellar Remnants. Society 042 is dedicated to classical, recurrent, and related nova eruptions arising from thermonuclear runaway on accreting white dwarfs in interacting binary systems. Remnant structures created by nova ejecta may be studied as a consequence, but broad supernova-remnant science belongs to 049.
 
-**Mandate:** Examine the expanding structures left by stellar explosions and their evolution, composition, shocks, and interaction with surrounding matter.  
-**Boundary:** Remnant physics; broader interstellar-medium processes coordinate with relevant astrophysical communities.  
-**Core questions:** How do shock waves evolve? What do remnant spectra reveal? How do remnants distribute energy and enriched material?  
-**Programs and outputs:** Remnant observation atlas; shock-physics explainer; multiwavelength data exercises.  
-**Expertise:** X-ray and radio astronomy, plasma physics, spectroscopy, hydrodynamics, computational modeling.  
-**Measures:** Multiwavelength provenance; uncertainty-aware interpretation; reproducible educational analyses.  
-**Collaborates with:** 035, 041, 043–045.
+**Mandate:** Advance the observational, theoretical, computational, and educational understanding of nova systems: accreting white dwarfs, thermonuclear ignition, envelope expansion and ejection, residual nuclear burning, shocks, multiwavelength emission, recurrence, binary evolution, and the chemical and dynamical effects of nova ejecta. Integrate time-domain discovery with coordinated optical, ultraviolet, X-ray, gamma-ray, infrared, and radio follow-up. Distinguish established observations from model-dependent inferences about white-dwarf mass, composition, accretion rate, mass retention, and long-term binary fate.
 
+**Scope and boundaries:**
+- Leads classical novae, recurrent novae, symbiotic novae, and other well-supported thermonuclear nova events on accreting white dwarfs. A recurrent nova classification requires evidence of multiple eruptions from the same system; a single observed outburst does not establish that a system is physically non-recurrent.
+- Studies the accreting white dwarf, donor star, accretion disk or stream, ignition envelope, thermonuclear runaway, mixing, expansion, ejection, residual burning, and post-eruption recovery.
+- Includes nova classes with hydrogen-rich and helium-rich ignition where supported by evidence, while documenting distinct physics and avoiding the assumption that all nova-like transients share the same mechanism.
+- Studies ejecta composition, morphology, velocity structure, clumping, dust formation, shocks, nonthermal particles, and interaction with pre-existing circumstellar material. Broad remnant evolution and supernova-remnant physics are led by 049; nova-specific shells and super-remnants remain a defined interface.
+- Binary architecture, mass transfer, orbital evolution, and donor-star evolution are led by 039. Society 042 leads nova ignition and eruption physics and coordinates binary inputs with 039.
+- White-dwarf structure, cooling, and general compact-remnant evolution are led by 031; Society 042 owns the accretion/eruption application, not all white-dwarf astrophysics.
+- Type Ia supernova progenitor channels and terminal thermonuclear disruption are coordinated with 041. A nova eruption is not itself a Type Ia supernova, and recurrent eruptions do not prove that a white dwarf is growing toward the Chandrasekhar limit.
+- General variable-star classification, survey methods, and light-curve standards coordinate with 040. Nova-specific eruption physics and multiwavelength evolution remain here.
+- Pulsar and neutron-star thermonuclear bursts are not novae; neutron-star bursts are coordinated with 032–033 and relevant high-energy research.
+- Does not own the former Society 042 supernova-remnant mandate. That material transfers to 049, with nova-specific ejecta shells and super-remnants treated as cross-realm interfaces.
+- Does not assume that every optical transient, fast blue event, luminous red transient, or cataclysmic-variable outburst is a nova. Classification requires convergent spectroscopic, photometric, and contextual evidence.
+
+**Core research questions:**
+1. How do white-dwarf mass, core composition, accretion rate, envelope composition, and thermal history determine ignition conditions and recurrence intervals?
+2. What controls mixing between accreted material and white-dwarf material, and how can ejecta abundances constrain the mixing process?
+3. How do multidimensional hydrodynamics, convection, rotation, magnetic fields, and binary geometry affect thermonuclear runaway and mass ejection?
+4. Why do nova ejecta often show multiple velocity components, asymmetric structures, delayed outflows, and internal shocks?
+5. How do optical, ultraviolet, X-ray, gamma-ray, infrared, and radio observations trace distinct stages of the eruption and residual nuclear burning?
+6. Under what conditions do shocks and particle acceleration contribute substantially to nova luminosity and high-energy emission?
+7. What distinguishes classical and recurrent nova populations observationally, and how do discovery biases distort recurrence-time estimates?
+8. How much mass does the white dwarf retain or lose over repeated cycles, and what observations can constrain its long-term growth or erosion?
+9. How do donor-star type, orbital period, accretion-disk state, and episodic mass transfer influence eruption behavior?
+10. What do nova shells and super-remnants reveal about prior eruptions, mass-loss history, and the surrounding interstellar environment?
+11. How can automated transient surveys identify nova candidates early while minimizing contamination and preserving uncertainty?
+12. Which physical and observational conditions distinguish nova eruptions from dwarf-nova disk instabilities, supernovae, stellar mergers, and other transients?
+
+**Research divisions:**
+- **042-A — Accreting White Dwarfs and Binary Supply:** white-dwarf mass and composition, donor-star properties, accretion disks and streams, mass-transfer rates, orbital constraints, and pre-eruption states; coordinate binary evolution with 039 and general white-dwarf physics with 031.
+- **042-B — Thermonuclear Runaway and Ignition Physics:** envelope accumulation, compressional heating, degeneracy, nuclear reaction networks, convection, mixing, ignition mass, multidimensional simulations, and sensitivity to uncertain reaction rates and initial conditions.
+- **042-C — Ejecta, Outflows and Shock Physics:** mass ejection, multiple outflows, geometry, clumping, velocity components, internal and external shocks, particle acceleration, dust, and interaction with circumstellar material.
+- **042-D — Multiwavelength Eruption and Remnant Observations:** coordinated optical/UV/X-ray/gamma-ray/IR/radio observations, spectral evolution, supersoft-source phases, radio expansion, ejecta imaging, and nova shells/super-remnants.
+- **042-E — Recurrent Novae and Long-Term Binary Evolution:** recurrence histories, archival searches, donor feedback, accretion-state changes, orbital evolution, white-dwarf mass-retention constraints, and cautious evaluation of possible Type Ia progenitor pathways with 041.
+- **042-F — Nova Populations, Surveys and Discovery:** Galactic and extragalactic nova populations, alert-stream classification, early discovery, completeness, selection effects, recurrent-nova identification, and survey cross-matching.
+- **042-G — Nuclear Yields, Chemical Enrichment and Model Validation:** ejecta abundances, isotopic signatures, lithium and other nucleosynthetic products, reaction-rate uncertainties, hydrodynamic model comparisons, and coordination with 035 and Realm 8.
+
+**Proposed research and education programs:**
+- **Nova Event Observatory:** a versioned, evidence-graded register of nova candidates and confirmed systems, recording discovery, classification, eruption history, coordinates, spectra, light curves, follow-up observations, and source provenance.
+- **Nova Multiwavelength Rapid Response Network:** a proposed coordination protocol for public alerts and follow-up requests across optical, UV, X-ray, gamma-ray, infrared, and radio facilities, subject to each facility's access and scheduling rules.
+- **Thermonuclear Runaway Model Intercomparison:** compare one- and multidimensional simulations, nuclear networks, mixing prescriptions, ignition conditions, and uncertainty budgets using documented benchmark cases.
+- **Ejecta Geometry and Shock Atlas:** assemble imaging, spectroscopy, radio, and high-energy evidence for asymmetric outflows, internal shocks, delayed ejections, and interaction with older material.
+- **Recurrent Nova Historical Archive:** digitize and validate historical light curves, eruption reports, plate records, and survey detections to improve recurrence constraints without treating non-detection as proof of no eruption.
+- **White-Dwarf Mass and Retention Evidence Program:** compare independent mass estimates and ejecta/recurrence constraints; distinguish measured quantities from model-dependent net mass-retention estimates.
+- **Nova Nucleosynthesis and Abundance Laboratory:** connect ejecta spectroscopy and isotope-sensitive observations with reaction networks and stellar-yield models in coordination with 035 and Realm 8.
+- **Nova versus Transient Classification Challenge:** benchmark human and automated classification against spectroscopic follow-up, including contamination from dwarf novae, supernovae, stellar mergers, and other transients.
+- **Nova Shells and Super-Remnant Survey:** investigate large-scale structures around recurrent and classical novae while transferring general remnant methods and science to 049.
+- **Open Nova Data and Reproducibility Package:** publish curated event data, calibration/provenance, analysis notebooks, simulation configurations, uncertainty treatments, and documented corrections.
+
+**Methods and evidence standards:** Maintain event-level provenance from discovery alert through classification and follow-up. Record discovery time, time system, coordinates, survey/instrument, passband, cadence, limiting magnitude, calibration, quality flags, non-detections, and classification history. Preserve raw or minimally processed public data where licence and access conditions permit. For photometry, document detrending, saturation, blending, extinction, comparison sequences, and uncertainty. For spectroscopy, report wavelength coverage, resolution, calibration, line identifications, velocity measurements, and epoch relative to eruption. For X-ray and gamma-ray observations, document instrument response, exposure, background, detection significance, and upper-limit methodology. For radio and infrared data, report observing configuration, calibration, angular resolution, and assumptions used to infer ejecta mass, geometry, or dust.
+
+Model publications must state white-dwarf mass and composition assumptions, accretion rate, envelope composition, mixing prescription, nuclear reaction network, initial conditions, dimensionality, numerical resolution, and sensitivity to uncertain parameters. Distinguish directly measured ejecta abundances and velocities from inferred ignition masses, white-dwarf masses, and retention efficiencies. Recurrent classification must cite prior eruption evidence and assess historical detection completeness. Non-detections are not proof of physical absence. Any claim that a system may evolve toward a Type Ia supernova must state the uncertain mass-retention and binary-evolution assumptions and must not be presented as a prediction without adequate evidence. Preserve conflicting interpretations, null results, upper limits, and revised classifications. All public observing guidance must follow observatory instructions and safe equipment practices.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Robert P. Kraft (United States, deceased):** foundational work on cataclysmic variables and interacting binary evolution, relevant to the context in which nova systems are understood.
+- **Cecilia Payne-Gaposchkin (United Kingdom/United States, deceased):** stellar spectroscopy and astrophysical interpretation; include as a foundational spectroscopic legacy contributor rather than implying she led modern nova theory.
+- **Fred L. Whipple (United States, deceased):** historical contributions to nova and cometary astrophysics; scope the specific nova-related publications before formal attribution.
+- **Otto Struve (Russia/United States, deceased):** stellar spectroscopy and close-binary astrophysics, providing historical foundations for interpreting interacting systems.
+- **George Herbig (United States, deceased):** stellar spectroscopy and eruptive stellar phenomena; distinguish young-stellar-object outbursts from white-dwarf novae in historical comparisons.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Sumner Starrfield:** theoretical and computational nova nucleosynthesis and thermonuclear-runaway modeling.
+- **Laura Chomiuk:** multiwavelength nova observations, shocks, and transient astrophysics.
+- **Ken J. Shen:** theoretical white-dwarf and thermonuclear-explosion research relevant to nova and Type Ia progenitor boundaries.
+- **Jennifer L. Sokoloski:** nova eruptions, accretion-powered systems, and multiwavelength observations.
+- **G. C. Anupama:** optical and multiwavelength studies of novae and interacting binaries.
+- **Jan-Uwe Ness:** X-ray observations and supersoft-source evolution in novae.
+- **Michael M. Shara:** recurrent novae, historical eruption records, and nova shells/super-remnants.
+- **Robert E. Williams:** nova spectroscopy, ejecta abundances, and eruption physics.
+
+These are research-fit references and possible consultation candidates only. No consent, appointment, review, institutional affiliation, or endorsement is implied. Verify current roles, publication fit, availability, conflicts, and the precise historical basis for each attribution before outreach. Seek independent reviewers from nova theory, nuclear astrophysics, optical/IR spectroscopy, radio interferometry, high-energy astronomy, and time-domain survey science.
+
+**Potential institutional and data connections (not partnerships):** NASA/HEASARC and mission archives for high-energy observations; Swift public data resources; Fermi-LAT public data; Chandra and XMM-Newton archives; Hubble and JWST public archives where relevant; NRAO/VLA public data and documentation; AAVSO observations and historical light curves; the Transient Name Server and public survey alert streams; and peer-reviewed nova catalogues. Data access, proprietary periods, licences, and follow-up policies are controlled by the respective providers. No partnership, endorsement, privileged access, or collaboration is implied.
+
+**Selected scientific starting literature and authoritative resources:**
+- Chomiuk, L., Metzger, B. D., & Shen, K. J. (2021), *New Insights into Classical Novae*, Annual Review of Astronomy and Astrophysics 59, 391–444: https://doi.org/10.1146/annurev-astro-112420-114502
+- Starrfield, S. et al. (2024), *Hydrodynamic Simulations of Oxygen–Neon Classical Novae as Galactic 7Li Producers and Potential Accretion-induced Collapse Progenitors*, Astrophysical Journal 962, 191: https://doi.org/10.3847/1538-4357/ad1836
+- Shara, M. M. et al. (2024), *The Newly Discovered Nova Super-remnant Surrounding Recurrent Nova T Coronae Borealis*, Astrophysical Journal Letters 977, L48: https://doi.org/10.3847/2041-8213/ad991e
+- Godon, P. et al. (2024), *The Accelerating Decline of the Mass Transfer Rate in the Recurrent Nova T Pyxidis*, Astrophysical Journal 974, 202: https://doi.org/10.3847/1538-4357/ad7463
+- Starrfield, S. et al. (2025), *Survival of the Accretion Disk in LMC Recurrent Nova 1968-12a: UV–X-Ray Case Study of the 2024 Eruption*, Astrophysical Journal 994, 229: https://doi.org/10.3847/1538-4357/ae13e1
+- Shara, M. M. et al. (2025), *A 70 pc Diameter Nova Superremnant Surrounding the Recurrent Nova RS Ophiuchi*, Astronomical Journal 170, 56: https://doi.org/10.3847/1538-3881/addb44
+- *Multiple outflows and delayed ejections revealed by early imaging of novae* (2025), Nature Astronomy: https://doi.org/10.1038/s41550-025-02725-1
+- NASA, [What's a Nova? Inside the Chaos of Erupting and Exploding Stars](https://science.nasa.gov/universe/whats-a-nova-inside-the-chaos-of-erupting-and-exploding-stars/).
+
+These are selected starting points, not a systematic review. Verify full author lists, page/article numbers, DOI metadata, corrections, data-release versions, and licence conditions before operational adoption.
+
+**Performance measures:**
+- Nova event records preserve discovery provenance, classification confidence, eruption history, and multiwavelength follow-up.
+- Recurrent classifications cite independent prior eruption evidence and document historical completeness limitations.
+- Eruption models publish assumptions, nuclear networks, numerical methods, and sensitivity analyses.
+- Ejecta and shock interpretations distinguish measurements from geometry- and model-dependent estimates.
+- White-dwarf mass-retention and Type Ia progenitor claims state uncertainty and competing pathways.
+- Public datasets and educational outputs are reproducible, licensed, and independently reviewed.
+- Annual external review includes theoretical, observational, nuclear-physics, and survey-method expertise.
+
+**Collaborates with:** 031, 035, 039–041, 043–044, 049–050, Realm 1 transient astronomy, and Realm 8 nuclear astrophysics and chemical enrichment.
 ### 043 — Society of Planetary Nebulae
 
 > **Legacy blueprint focus (preserved for traceability):** Society of White Dwarfs. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
