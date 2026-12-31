@@ -1325,15 +1325,103 @@ These are selected starting points, not a systematic review. Verify complete aut
 
 ### 049 — Society of Stellar Remnants
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Explosive and Transient Events. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Explosive and Transient Events. The transient discovery/classification remit is transferred to Societies 040–042 and Realm 1 as appropriate. Society 049 instead coordinates the long-lived stellar end products and their observable aftermaths, with specialist ownership explicitly retained by Societies 031–034.
 
-**Mandate:** Study short-lived or rapidly changing stellar and compact-object events, their detection, classification, and physical interpretation.  
-**Boundary:** Time-domain stellar and compact-object transients; broader cosmic transient populations coordinate with Realm 1.  
-**Core questions:** How are transient events detected and classified? What are the limits of rapid follow-up? How can open alert systems improve reproducibility?  
-**Programs and outputs:** Transient-literacy curriculum; open alert interpretation guide; reproducible light-curve and classification exercises.  
-**Expertise:** Time-domain astronomy, survey science, high-energy astrophysics, statistics, data engineering.  
-**Measures:** Alert provenance; false-positive awareness; classification confidence; reproducible workflows.  
-**Collaborates with:** 038–042, 044–045, Realm 1 transient astronomy.
+**Mandate:** Advance comparative, cross-class understanding of stellar remnants and their observable environments across the full range of stellar end states. Integrate evidence on remnant formation, demographics, structure, cooling or spin evolution, accretion, binary interaction, natal kicks, retention, and population synthesis while preserving the distinct physics and specialist authority of white dwarfs, neutron stars, and stellar-origin black holes.
+
+**Scope:** Comparative remnant demographics and formation channels; initial-to-final mass mapping and remnant mass distributions; compact-object birth environments, natal kicks, fallback, retention and dynamical processing; remnant populations in the Milky Way, clusters, binaries, and external galaxies; remnant accretion and emission as population diagnostics; isolated and binary remnant evolution; gravitational-wave populations and electromagnetic compact-object populations; remnant contributions to chemical and dynamical evolution; supernova-remnant (SNR) ejecta, shocks, compact central objects, and remnant-nebula interfaces as the observable aftermath of stellar death. Society 049 is integrative and comparative: it does not replace the specialist science of 031–034.
+
+**Specialist ownership and boundaries:**
+- Society 031 — White Dwarfs owns white-dwarf structure, atmospheres, cooling, crystallization, accretion, magnetic fields, and individual-object physics. Society 049 integrates white-dwarf demographics and comparative end-state constraints.
+- Society 032 — Neutron Stars owns neutron-star structure, pulsars, magnetars, dense-matter physics, equations of state, and individual-object phenomenology. Society 049 integrates neutron-star populations, formation channels, and cross-messenger demographics.
+- Society 034 — Stellar-Origin Black Holes owns stellar-mass black-hole physics, formation, accretion, spin, and individual systems. Society 049 integrates population distributions, formation-channel comparisons, and links to gravitational-wave demographics.
+- Society 033 — Compact-object interactions and associated specialist remit (verify exact canonical title in the master directory before assigning any future work) is a coordination partner where its scope applies; no title or mandate is inferred from this cross-reference.
+- Society 041 owns supernova explosions and explosion mechanisms. Society 049 owns the post-explosion remnant phase: expanding ejecta, shock interaction, remnant evolution, and the observational connection to compact central objects.
+- Society 042 owns novae and recurrent novae. Society 049 does not own nova transients or their event classification.
+- Society 040 owns variable-star phenomena and time-domain methods relevant to stellar variability. Society 049 uses time-domain tools as methods, not as its scientific remit.
+- Society 044 owns star clusters. Society 049 studies compact-remnant populations and dynamical interactions within clusters in collaboration with 044.
+- Society 045 owns stellar populations and Galactic archaeology. Society 049 supplies remnant demographics and end-state constraints for population reconstruction.
+- Society 050 owns stellar evolution and remnant-formation modelling infrastructure. Society 049 supplies observational constraints and comparative validation targets.
+- Realm 1 owns broader galaxy-scale compact-object populations and cosmic transient demographics. Society 049 contributes stellar-origin remnant interpretation and local population constraints.
+
+**Core research questions:**
+1. How do initial stellar mass, metallicity, rotation, binarity, and mass transfer map into white-dwarf, neutron-star, and stellar-origin black-hole outcomes?
+2. Which observations constrain remnant mass distributions, and how do selection effects, incompleteness, and model priors alter inferred populations?
+3. How do natal kicks, fallback, asymmetric mass ejection, and binary disruption shape remnant velocities, retention, and spatial distributions?
+4. How do isolated evolution, binary evolution, common-envelope phases, mass transfer, and dynamical encounters contribute to compact-object populations?
+5. How do gravitational-wave, X-ray, radio, optical, infrared, and gamma-ray observations provide complementary but selection-biased views of compact remnants?
+6. What can white-dwarf cooling sequences and initial–final mass relations reveal about progenitor evolution, cluster ages, crystallization, and chemical sedimentation?
+7. What do neutron-star masses, radii, spins, cooling, and merger observations jointly constrain about dense matter, while respecting model dependence?
+8. What do black-hole mass, spin, and binary-merger distributions reveal about stellar collapse, hierarchical assembly, and pair-instability-related physics?
+9. How do supernova-remnant shocks, ejecta composition, morphology, and compact central objects constrain explosion outcomes and remnant evolution?
+10. How do remnant populations alter star-cluster dynamics, binary formation, feedback, and the evolution of their host galaxies?
+11. Which apparent mass gaps, excesses, or population substructures survive independent datasets, selection-function modelling, and alternative formation hypotheses?
+12. How can a common, reproducible framework compare fundamentally different remnant classes without forcing them into a single physical model?
+
+**Seven research divisions:**
+1. **049-A — Remnant Demographics and Initial–Final Mass Relations:** remnant mass functions, progenitor mapping, metallicity and rotation dependencies, population completeness, and comparison across remnant classes.
+2. **049-B — Birth Channels, Natal Kicks and Binary Survival:** core collapse, electron-capture and thermonuclear pathways as relevant to remnant outcomes; fallback, asymmetric ejecta, kicks, binary disruption, and retention.
+3. **049-C — Multi-Messenger Compact-Object Populations:** gravitational-wave, radio, X-ray, optical, infrared, and gamma-ray populations; selection functions, cross-matching, and joint inference.
+4. **049-D — Supernova Remnants and Post-Explosion Evolution:** ejecta, shocks, circumstellar interaction, particle acceleration, remnant morphology, compact central objects, and links to Society 041.
+5. **049-E — Remnants in Binaries, Clusters and Dense Environments:** accretion, mass transfer, common-envelope outcomes, dynamical exchanges, mergers, cluster retention, and environmental dependence.
+6. **049-F — Remnant Cooling, Spin and Long-Term Evolution:** comparative cooling, crystallization, spin-down, magnetic evolution, accretion history, and observable age diagnostics, with detailed physics delegated to 031–034.
+7. **049-G — Population Synthesis, Statistical Inference and Reproducibility:** hierarchical models, uncertainty propagation, simulation comparisons, catalogue standards, open workflows, and independent replication.
+
+**Proposed research and education programs:**
+- **Stellar Remnant Demographics Atlas:** harmonize published and public catalogues of white dwarfs, neutron stars, black holes, and supernova remnants with explicit class-specific completeness and selection functions.
+- **Initial-to-Final Mass and Remnant Outcome Benchmark:** compare empirical initial–final mass relations and remnant outcome predictions across metallicity, rotation, and binary assumptions.
+- **Natal Kick and Remnant Retention Observatory:** compare proper motions, binary survival, cluster retention, and population synthesis to constrain kick distributions and fallback.
+- **Multi-Messenger Compact Remnant Population Network:** connect gravitational-wave catalogues with radio pulsars, X-ray binaries, isolated compact objects, and electromagnetic follow-up while tracking distinct detection biases.
+- **Supernova Remnant Evolution and Central-Object Atlas:** curate ejecta, shock, morphology, age, environment, and central-object evidence for Galactic and extragalactic remnants.
+- **Compact Remnants in Star Clusters Program:** quantify white-dwarf, neutron-star, and black-hole retention, exchange interactions, binary formation, and dynamical feedback in collaboration with Society 044.
+- **Remnant Mass-Gap and Population-Structure Test:** test claimed gaps, peaks, and distribution features using independent catalogues, detector selection functions, and alternative population models.
+- **White-Dwarf Cooling and Progenitor Constraint Interface:** compare Gaia-based samples, cooling models, crystallization and sedimentation predictions, and cluster initial–final mass measurements with Society 031.
+- **Dense-Matter and Neutron-Star Population Interface:** combine NICER, radio timing, X-ray binaries, and gravitational-wave constraints while leaving equation-of-state ownership with Society 032.
+- **Compact-Object Population Synthesis Validation Suite:** compare codes and assumptions for binary evolution, supernova outcomes, kicks, remnant masses, merger rates, and host-environment distributions.
+
+**Methods and evidence standards:**
+- Keep object classes physically distinct. Every catalogue row and analysis must identify whether the object is a white dwarf, neutron star, stellar-origin black hole, supernova remnant, or candidate of uncertain class.
+- Distinguish direct observables from inferred quantities and model-dependent interpretations. Report posterior distributions, confidence/credible intervals, priors, and model assumptions.
+- Correct population inference for survey selection, detector sensitivity, flux limits, sky coverage, cadence, obscuration, distance uncertainty, and class-dependent detectability.
+- For gravitational-wave catalogues, disclose search pipeline, astrophysical probability threshold, false-alarm rate, waveform family, calibration uncertainty, population prior, and observing-run selection function.
+- For electromagnetic samples, disclose identification criteria, counterpart completeness, beaming, absorption, source confusion, variability selection, and follow-up success rates.
+- Do not treat a mass gap, mass peak, spin trend, or formation channel as established solely from a small or selection-biased sample. Compare alternative population models and quantify evidence.
+- For natal kicks and retention, distinguish measured proper motions and binary systemic velocities from inferred birth kicks; state assumptions about Galactic potential, progenitor motion, and mass loss.
+- For neutron-star properties, separate pulse-profile or timing observables from mass-radius and equation-of-state inference; document atmosphere, geometry, calibration, and nuclear-theory priors.
+- For white-dwarf cooling and crystallization, document atmosphere composition, core composition, envelope mass, diffusion, sedimentation, phase separation, and progenitor-age assumptions.
+- For black-hole masses and spins, report waveform-systematic sensitivity, detector calibration, spin-precession assumptions, and hierarchical population uncertainty.
+- For supernova remnants, report distance, age method, shock diagnostics, ejecta abundances, ambient-medium assumptions, cosmic-ray treatment, and uncertainty in explosion energy and progenitor properties.
+- In binary and cluster studies, disclose initial conditions, common-envelope and mass-transfer prescriptions, dynamical encounter treatment, and numerical convergence.
+- Preserve upper limits, ambiguous classifications, non-detections, and null results. Do not force uncertain candidates into a remnant class for catalogue completeness.
+- Publish versioned catalogues, machine-readable metadata, analysis code, simulation settings, and provenance where permissions allow. Independent pipelines and external review are required before strong cross-class claims.
+
+**Selected scientific starting literature and data resources:**
+- Tremblay, P.-E., Bédard, A., O’Brien, M. W., Munday, J., Elms, A. K., Gentillo Fusillo, N. P., & Sahu, S. (2024). The Gaia white dwarf revolution. *New Astronomy Reviews, 99*, 101705. https://doi.org/10.1016/j.newar.2024.101705
+- Kilic, M., Bergeron, P., Blouin, S., Moss, A., Brown, W. R., Bédard, A., Jewett, G., & Agüeros, M. A. (2025). The 100 pc White Dwarf Sample in the SDSS Footprint. II. A New Look at the Spectral Evolution of White Dwarfs. *The Astrophysical Journal, 979*, 157. https://doi.org/10.3847/1538-4357/ad9bb3
+- Bauer, E. B., Dotter, A., Conroy, C., Cunningham, T., Park, M., & Tremblay, P.-E. (2026). MESA Isochrones and Stellar Tracks (MIST). III. The White Dwarf Cooling Sequence. *The Astrophysical Journal Supplement Series, 283*, 41. https://doi.org/10.3847/1538-4365/ae401e
+- Rutherford, N., Mendes, M., Svensson, I., Schwenk, A., Watts, A. L., Hebeler, K., Keller, J., Prescod-Weinstein, C., Choudhury, D., Raaijmakers, G., et al. (2024). Constraining the Dense Matter Equation of State with New NICER Mass–Radius Measurements and New Chiral Effective Field Theory Inputs. *The Astrophysical Journal Letters, 971*, L19. https://doi.org/10.3847/2041-8213/ad5f02
+- Brandes, L., & Weise, W. (2025). Implications of latest NICER data for the neutron star equation of state. *Physical Review D, 111*, 034005. https://doi.org/10.1103/PhysRevD.111.034005
+- Malik, T., Cartaxo, J., & Providência, C. (2025). Observational constraints on neutron star matter equation of state. *Journal of Subatomic Particles and Cosmology, 4*, 100086. https://doi.org/10.1016/j.jspc.2025.100086
+- LIGO Scientific Collaboration, Virgo Collaboration, & KAGRA Collaboration. (2025). GWTC-4.0: Population Properties of Merging Compact Binaries. https://arxiv.org/abs/2508.18083. Treat catalogue candidates and inferred source properties according to the collaboration's probability and validation criteria.
+- LIGO Scientific Collaboration, Virgo Collaboration, & KAGRA Collaboration. (2026). GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run. https://arxiv.org/abs/2612.23563. This current catalogue update is a preprint/data release and should be versioned separately from peer-reviewed population analyses.
+- Kremer, K. (2025). Compact Objects in Globular Clusters. arXiv:2508.14308. https://arxiv.org/abs/2508.14308. Review/preprint for cluster populations and dynamical interactions.
+- European Space Agency. (2024). Webb finds evidence for a neutron star at heart of young supernova remnant (SN 1987A). https://esawebb.org/news/weic2404/
+- Public data resources: Gaia archive; SDSS; ZTF and other time-domain survey archives; NASA HEASARC; NICER public data; ATNF Pulsar Catalogue; Chandra, XMM-Newton, and JWST archives; LIGO/Virgo/KAGRA open strain data and event catalogues; SIMBAD and VizieR. Verify release versions, access terms, and selection metadata for each analysis.
+
+**Potential historical contributors for educational context:** Subrahmanyan Chandrasekhar (white-dwarf structure and limiting mass); Walter Baade and Fritz Zwicky (supernovae and compact-star concepts); Jocelyn Bell Burnell and Antony Hewish (pulsar discovery); Franco Pacini (rotating neutron-star energy source); Yakov B. Zel'dovich (relativistic astrophysics and compact objects); Stephen Hawking (black-hole theory, not stellar-remnant population observation); Russell Hulse and Joseph Taylor (binary pulsar and relativistic tests). Attribute each contribution precisely and avoid implying sole authorship of collective discoveries.
+
+**Contemporary research candidates for independent profile verification:** Pier-Emmanuel Tremblay (white dwarfs and Gaia samples); Simon Blouin (white-dwarf interiors and crystallization); Mukremin Kilic (white-dwarf populations); Anna L. Watts (neutron-star structure and dense matter); NICER team researchers including Deepto Chakrabarty and Cole Miller (neutron-star observations and inference); Vicky Kalogera (compact-binary populations); Ilya Mandel (compact-object populations and gravitational waves); Maya Fishbach (gravitational-wave population inference); Kyle Kremer (dynamical compact objects in clusters); Shami Chatterjee (radio pulsars and compact-object populations); Jacco Vink (supernova remnants); Tea Temim (supernova remnants and compact-object environments); Samar Safi-Harb (supernova remnants and compact objects). These are research leads only, not appointments, invitations, endorsements, or evidence of consent.
+
+**Performance and quality measures:**
+- Class-specific population catalogues with transparent completeness and selection-function documentation.
+- Cross-messenger comparisons that preserve the different selection functions and measurement uncertainties of each channel.
+- Reproducible remnant mass, spin, kick, and formation-channel inference with documented sensitivity to priors and population assumptions.
+- Versioned supernova-remnant records linking ejecta, shocks, progenitor evidence, and compact central-object classification.
+- Independent benchmark comparisons for population-synthesis predictions and observational constraints.
+- Clear, auditable handoffs to specialist societies 031–034 and collaborating societies 040–045 and 050.
+- Public educational material that distinguishes observed remnants, candidate classifications, inferred progenitors, and uncertain physical interpretations.
+
+**Society 049 legacy transfer note:** The former Society of Stellar Explosive and Transient Events material is retained as legacy history. Transient discovery, alert handling, and event classification transfer to Society 040 (variable-star and time-domain methods), Society 041 (supernovae), Society 042 (novae and recurrent novae), and Realm 1 where galaxy-scale transient populations are involved. Supernova-remnant evolution remains within Society 049 as the post-explosion aftermath. The specialist physics of white dwarfs, neutron stars, and stellar-origin black holes remains with Societies 031, 032, and 034 respectively; Society 049 coordinates comparative populations and cross-class evidence rather than absorbing those mandates.
 
 ### 050 — Society of Stellar Evolution Modelling
 
