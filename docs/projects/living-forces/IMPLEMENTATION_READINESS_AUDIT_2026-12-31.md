@@ -126,3 +126,12 @@ G0 identity remains PASS. Realm 2 scope triage is complete, but full charter-con
 The canonical Society 031 — White Dwarfs body has been rewritten in the Realm 2 charter pack. The rewrite defines the society's mandate, scope boundaries, seven research divisions, proposed research and education programs, evidence standards, contributor recommendations, and selected scientific starting literature (including 2024–2026 publications). The previous Wolf–Rayet focus remains documented for transfer to Society 030.
 
 This closes the first drafting action in the Realm 2 rewrite sequence, but not the review gate. Independent specialist review, source verification, consistency of cross-society transfers, and editorial approval remain open. Society 031 is not activated, staffed, funded, or endorsed by any named contributor.
+
+
+## 12. Superseding Society 032 charter progress
+
+The canonical Society 032 — Neutron Stars body has been rewritten in the Realm 2 charter pack. The draft defines dense-matter and equation-of-state research, crust/core physics, cooling and neutrino processes, magnetic neutron stars and magnetars, accretion and binaries, multi-messenger merger constraints, and formation/population studies. General stellar-atmosphere methods remain assigned to Society 036, with neutron-star atmosphere research treated as a specialist application within 032.
+
+The contributor register has been expanded with historical foundations, international living research candidates, institutional profile links, and a selected 2024–2025 bibliography. Jocelyn Bell Burnell is cross-referenced as a pulsar-history bridge to Society 033 rather than placed as a neutron-star structure specialist.
+
+**Status:** Society 032 draft rewrite committed; independent scientific review, citation audit, contributor verification, transfer-ledger work, and final editorial approval remain open. No society activation, appointment, funding, or partnership is implied. G1–G6 remain unpassed.
