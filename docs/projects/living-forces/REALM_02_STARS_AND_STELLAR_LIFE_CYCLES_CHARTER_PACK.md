@@ -187,16 +187,80 @@ These references are starting points, not a complete systematic review. The char
 **Collaborates with:** 030, 035–036, 039, 042–045, 049–050, with boundaries and responsibilities recorded for each joint activity.
 ### 032 — Society of Neutron Stars
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Atmospheres. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Atmospheres. The former general stellar-atmosphere mandate is superseded for Society 032. Its broad methods content is assigned to Society 036 — Stellar Spectroscopy; neutron-star atmosphere research remains an application within this society.
 
-**Mandate:** Understand the outer layers of stars, including temperature structures, pressure, opacity, and atmospheric processes that shape observed radiation.  
-**Boundary:** Stellar atmospheres; planetary atmospheres remain Realm 4 and Realm 3 according to context.  
-**Core questions:** How are atmospheric structures inferred? How do opacity and composition affect spectra? What are the limits of atmosphere models?  
-**Programs and outputs:** Spectral interpretation primer; model-atmosphere comparison resources; public guide to what stellar spectra reveal.  
-**Expertise:** Spectroscopy, radiative transfer, atomic physics, numerical modeling.  
-**Measures:** Reproducible spectral analyses; model assumptions disclosed; reference spectra properly licensed and attributed.  
-**Collaborates with:** 033–035, 038, 046–047.
+**Mandate:** Advance rigorous understanding of neutron stars as ultra-compact stellar remnants and natural laboratories of matter at nuclear and supranuclear densities, including their internal structure, equation of state, crust and core physics, thermal evolution, magnetic fields, formation, and binary evolution.
 
+**Scope and boundaries:**
+- Includes neutron-star formation channels; mass and radius constraints; dense-matter equation of state; crust and core composition; nuclear interactions and possible exotic phases; superfluidity and superconductivity; neutrino emission and cooling; thermal transport; magnetic-field structure and evolution; magnetar activity; neutron-star atmospheres and surface emission; accretion onto neutron stars; binary evolution; merger precursors and remnants; gravitational-wave and electromagnetic constraints on neutron-star matter.
+- Neutron-star-specific physics is in scope even where it uses spectroscopy, timing, or magnetic-field methods. General stellar spectroscopy belongs to 036; general stellar magnetism to 037; pulsar emission, rotational timing, glitches as a timing phenomenon, and pulsar population methods are led by 033.
+- Excludes white-dwarf interiors (031), pulsar timing and emission as a primary subject (033), black-hole physics (034), general binary dynamics (039), supernova explosion physics (041), nova phenomena (042), and broad comparison of all remnant classes (049). Coordinate with 031 on white-dwarf contrast, 033 on pulsars and magnetars, 034 on black-hole comparisons and compact-object accretion, 035 on nuclear reaction and composition context, 039 on binary evolution, 041 on formation, and 049 on comparative remnants.
+
+**Core research questions:**
+1. What is the relationship between pressure, density, temperature, and composition in matter at densities beyond those accessible to ordinary laboratory experiments?
+2. How do independent mass, radius, tidal-deformability, and rotation measurements constrain the neutron-star equation of state and maximum stable mass?
+3. What are the physical properties of the crust-core transition, neutron superfluidity, proton superconductivity, and possible phase transitions in the core?
+4. How do neutrino emission, heat capacity, superfluid gaps, magnetic fields, and internal transport determine thermal evolution and observed cooling?
+5. How are neutron stars born in core-collapse and other channels, and how do kicks, fallback, and binary interactions shape their populations?
+6. How do accretion, magnetic channeling, thermonuclear surface burning, and binary evolution produce observed X-ray behavior?
+7. What can gravitational waves and electromagnetic counterparts reveal about mergers, remnant formation, and dense-matter physics, and what degeneracies remain?
+
+**Research divisions:**
+- **032-A — Dense Matter and Equation of State:** nuclear interactions, pressure-density relations, mass-radius inference, maximum mass, and model comparison.
+- **032-B — Crust, Core and Quantum Phases:** crust structure, pasta phases, superfluidity, superconductivity, transport, and candidate exotic phases, with clear separation between evidence and conjecture.
+- **032-C — Thermal Evolution and Neutrino Physics:** cooling curves, neutrino processes, heat capacity, thermal conductivity, magnetic and superfluid effects.
+- **032-D — Magnetic Neutron Stars and Magnetars:** field structure, magneto-thermal evolution, bursts, outbursts, and surface emission; pulsar timing methods coordinate with 033.
+- **032-E — Accretion and Neutron-Star Binaries:** accretion flows, X-ray binaries, thermonuclear bursts, spin evolution, and binary population synthesis.
+- **032-F — Multi-Messenger Constraints and Mergers:** gravitational-wave tidal effects, electromagnetic counterparts, kilonova connections, remnant outcomes, and joint inference.
+- **032-G — Formation, Kinematics and Populations:** supernova birth channels, natal kicks, isolated and binary populations, selection effects, and Galactic demographics.
+
+**Proposed research and education programs:**
+- **Neutron Star Equation-of-State Evidence Map:** compare constraints from nuclear experiments, radio pulsar masses, X-ray pulse-profile modeling, and gravitational-wave tidal measurements, documenting each data product's assumptions and dependence on theoretical priors.
+- **Mass–Radius Inference Laboratory:** reproducible educational exercises explaining how measurements are inferred, why instrument response and atmosphere assumptions matter, and why posterior distributions are not direct measurements.
+- **Crust-to-Core Atlas:** an evidence-graded guide to the crust, outer core, inner core, and candidate phases, clearly marking established physics, active debate, and speculative models.
+- **Neutron-Star Cooling Observatory:** compare published cooling observations with model families, including neutrino emission and superfluidity assumptions.
+- **Magnetar and High-Energy Casebook:** explain bursts, outbursts, magnetic energy, and observational limits using peer-reviewed case studies.
+- **Binary Accretion and Thermonuclear Burst Program:** interpret public X-ray observations and published burst models, with reproducible data provenance.
+- **Multi-Messenger Merger Learning Project:** connect gravitational-wave signals, electromagnetic follow-up, ejecta, and remnant scenarios without presenting any single model as uniquely established.
+
+**Methods and evidence standards:** Integrate radio timing, X-ray pulse-profile and spectroscopy analyses, gamma-ray observations, gravitational-wave inference, nuclear experiment results, numerical relativity, nuclear many-body calculations, and population synthesis. Report instrument calibration and response, selection functions, timing and distance uncertainties, atmosphere assumptions, waveform systematics, equation-of-state parameterization, priors, and model dependence. Separate direct observables from inferred mass, radius, tidal deformability, internal composition, and phase-transition claims. Compare independent methods and publish reproducible code, data provenance, versioned models, and uncertainty budgets where licensing permits. Treat exotic core compositions as hypotheses unless evidence justifies stronger language.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Walter Baade (Germany/United States, deceased):** co-proposed neutron stars with Fritz Zwicky in the context of supernovae, helping establish the conceptual link between stellar explosions and compact remnants.
+- **Fritz Zwicky (Switzerland/United States, deceased):** co-proposed neutron stars and the supernova connection; a foundational historical figure in compact-object astrophysics.
+- **J. Robert Oppenheimer (United States, deceased) and George M. Volkoff (Canada/United States, deceased):** co-authors of foundational relativistic calculations of neutron-star structure in 1939.
+- **Lev Landau (Russian/Soviet scientific tradition, deceased):** developed early theoretical ideas about dense stellar matter; his historical role should be presented with appropriate chronology and without overstating direct observational confirmation.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Anna L. Watts (Netherlands):** neutron-star X-ray timing, thermonuclear bursts, dense matter, and constraints on neutron-star structure. Institutional profile: [University of Amsterdam](https://www.uva.nl/en/profile/w/a/a.l.watts/a.l.watts.html).
+- **Deepto Chakrabarty (United States):** observational high-energy astrophysics, neutron stars, accreting systems, and compact binaries. Institutional profile: [MIT Physics](https://physics.mit.edu/faculty/deepto-chakrabarty/).
+- **Victoria M. Kaspi (Canada):** observational neutron-star research, magnetars, pulsars, and radio/X-ray studies. Institutional profile: [McGill University](https://www.physics.mcgill.ca/~vkaspi/).
+- **Duncan Galloway (Australia):** neutron-star binaries, accretion, X-ray bursts, and satellite-based observations. Institutional profile: [Monash University](https://research.monash.edu/en/persons/duncan-galloway/).
+- **Manoneeta Chakraborty (India):** neutron stars, magnetars, X-ray binaries, burst physics, and pulsar science; her profile documents roles in Indian neutron-star and pulsar science working groups. Institutional profile: [IIT Indore](https://people.iiti.ac.in/~manoneeta/).
+- **Feryal Özel (United States):** neutron-star structure, compact objects, and high-energy astrophysics; include in the candidate literature map after current affiliation and relevant project scope are verified.
+
+These are recommendations for literature mapping and possible future independent consultation only. No person is represented as having agreed to participate, reviewed this charter, or endorsed the Living Forces Project. Verify current roles, availability, and exact expertise before outreach. Candidate selection should include independent critics with differing theoretical approaches.
+
+**Potential institutional and data connections (not partnerships):** NASA NICER public data and mission documentation; LIGO–Virgo–KAGRA public gravitational-wave data and collaboration releases; major radio observatory archives; published nuclear experiment datasets; European and national high-energy astronomy archives; and research groups identified through current neutron-star publications. No institutional relationship is implied.
+
+**Selected scientific starting literature:**
+- Tsang et al. (2024), *Determination of the equation of state from nuclear experiments and neutron star observations*, Nature Astronomy: https://www.nature.com/articles/s41550-023-02161-z
+- Brandes and Weise (2025), *Implications of latest NICER data for the neutron star equation of state*, Physical Review D: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.034005
+- *Properties of Neutron Stars Related to Gravitational Waves* (2025), Astronomy & Astrophysics: https://onlinelibrary.wiley.com/doi/10.1002/asna.70028
+- *Observational constraints on neutron star matter equation of state* (2025), Journal of Subatomic Particles and Cosmology: https://www.sciencedirect.com/science/article/pii/S3050480525000664
+- *Interplay of astrophysics and nuclear physics in determining the properties of neutron stars* (2025), Physical Review D: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.023029
+
+These references are a starting set rather than a systematic review. Before external publication, verify bibliographic metadata, open-access status, data rights, and subsequent corrections or updates.
+
+**Performance measures:**
+- Each educational statement is linked to primary research, authoritative review literature, or mission documentation.
+- Mass, radius, and equation-of-state claims distinguish data from inference and disclose priors and model dependence.
+- Cooling, magnetic, and binary models are versioned and their assumptions recorded.
+- Multi-messenger case studies identify data releases, calibration, selection effects, and uncertainties.
+- Competing physical interpretations are represented fairly, with independent external review.
+- Annual review includes neutron-star specialists independent of project governance.
+
+**Collaborates with:** 031, 033–035, 037, 039, 041–042, 049–050, and relevant Realm 1 gravitational-wave and Realm 8 nuclear-matter initiatives.
 ### 033 — Society of Pulsars
 
 > **Legacy blueprint focus (preserved for traceability):** Society of Stellar Spectroscopy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
