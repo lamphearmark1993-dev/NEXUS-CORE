@@ -68,6 +68,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Realm 7 Charter Pack — Geological and Mineral Existence (151–175)](REALM_07_GEOLOGICAL_AND_MINERAL_EXISTENCE_CHARTER_PACK.md)
 - [Realm 8 Charter Pack — Elements and Natural Chemistry (176–200)](REALM_08_ELEMENTS_AND_NATURAL_CHEMISTRY_CHARTER_PACK.md)
 - [Realm 9 Charter Pack — Cells and Biological Foundations (201–225)](REALM_09_CELLS_AND_BIOLOGICAL_FOUNDATIONS_CHARTER_PACK.md)
+- [Realm 10 Charter Pack — Genetics and Inheritance (226–250)](REALM_10_GENETICS_AND_INHERITANCE_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
