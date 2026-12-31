@@ -240,3 +240,13 @@ The charter contains seven research divisions, ten proposed research and educati
 The former stellar-wind and mass-loss focus is preserved as legacy material and transferred to Society 048. Society 047 retains only the helioseismic study of internal processes potentially related to solar activity; it does not own wind acceleration or mass-loss physics.
 
 **Status:** Society 047 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+## 23. Superseding Society 048 charter progress
+
+The canonical Society 048 — Stellar Winds body has been rewritten to cover radiatively driven hot-star winds, cool-star coronal and Alfvénic winds, evolved-star and dust-driven outflows, magnetic confinement, wind torques, mass-loss diagnostics, clumping, binary/colliding-wind interactions, episodic mass loss, and uncertainty-calibrated evolutionary prescriptions.
+
+The charter contains seven research divisions, ten proposed research and education programs, detailed diagnostic and model-validation standards, historical foundations, contemporary research candidates, and selected foundational literature spanning line-driven winds, magnetic winds, cool-star winds, and evolved-star outflows.
+
+The former broad stellar-environment and space-weather focus is narrowed and redistributed. Stellar outflow physics remains in 048; solar-specific wind and heliospheric context coordinates with 046; seismic interior constraints with 047; planetary atmospheric escape and terrestrial effects with Realms 3 and 4. The former stellar-wind and mass-loss content from 047 is consolidated here.
+
+**Status:** Society 048 draft rewrite committed; independent scientific review, candidate verification, bibliography audit, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
