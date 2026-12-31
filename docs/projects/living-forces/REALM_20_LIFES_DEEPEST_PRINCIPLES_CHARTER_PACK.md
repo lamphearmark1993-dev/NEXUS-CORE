@@ -1,5 +1,7 @@
 # Realm 20 Charter Pack — Life's Deepest Principles (476–500)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -79,7 +81,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 ## 6. Individual society charters
 
-### 476. Society of The Nature and Definition of Life
+### 476 — Society of Origins of Life
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Nature and Definition of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine scientific, philosophical, and operational definitions of life, including metabolism, homeostasis, organization, reproduction, evolution, and boundary cases.
 
@@ -97,7 +101,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 477. Society of The Origins of Life and Abiogenesis
+### 477 — Society of Prebiotic Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Origins of Life and Abiogenesis. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study hypotheses and evidence concerning prebiotic chemistry, self-organization, early Earth environments, and transitions toward living systems.
 
@@ -115,7 +121,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 478. Society of Prebiotic Chemistry and Molecular Building Blocks
+### 478 — Society of Astrobiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Prebiotic Chemistry and Molecular Building Blocks. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore chemical pathways that may produce or concentrate molecular precursors relevant to living systems.
 
@@ -133,7 +141,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 479. Society of Information, Heredity and Biological Encoding
+### 479 — Society of Biosignature Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Information, Heredity and Biological Encoding. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate how biological systems store, transmit, interpret, and alter heritable information.
 
@@ -151,7 +161,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 480. Society of Self-Organization and Emergent Complexity
+### 480 — Society of Habitability Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Self-Organization and Emergent Complexity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study how large-scale patterns and organized behavior arise from interactions among components without centralized control.
 
@@ -169,7 +181,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 481. Society of Metabolism, Energy and the Conditions for Life
+### 481 — Society of Extremophile Life
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Metabolism, Energy and the Conditions for Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine how organisms acquire, transform, store, and use energy and matter to sustain organized processes.
 
@@ -187,7 +201,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 482. Society of Homeostasis, Regulation and Dynamic Stability
+### 482 — Society of Emergence in Living Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Homeostasis, Regulation and Dynamic Stability. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study feedback, regulation, adaptation, and the maintenance of viable internal conditions in living systems.
 
@@ -205,7 +221,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 483. Society of Evolution, Natural Selection and the Continuity of Life
+### 483 — Society of Complexity of Life
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolution, Natural Selection and the Continuity of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine evolution as a population-level process shaping biological diversity, adaptation, and common ancestry.
 
@@ -223,7 +241,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 484. Society of Symbiosis, Cooperation and Biological Interdependence
+### 484 — Society of Information in Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Symbiosis, Cooperation and Biological Interdependence. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore mutualism, commensalism, parasitism, cooperation, conflict, and interdependence across levels of life.
 
@@ -241,7 +261,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 485. Society of The Boundaries Between Living and Nonliving Systems
+### 485 — Society of Biological Self-Organization
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Boundaries Between Living and Nonliving Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate viruses, prions, viroids, dormant states, protocells, and other boundary cases used to test definitions of life.
 
@@ -259,7 +281,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 486. Society of Extremophiles and the Limits of Habitability
+### 486 — Society of Systems Theory of Life
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Extremophiles and the Limits of Habitability. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study organisms and ecosystems in extreme temperature, pressure, salinity, acidity, radiation, and energy-limited environments.
 
@@ -277,7 +301,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 487. Society of Biodiversity, Common Ancestry and the Tree of Life
+### 487 — Society of Evolution of Metabolism
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Biodiversity, Common Ancestry and the Tree of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore the diversity of organisms, phylogenetic relationships, evolutionary history, and the evidence used to reconstruct life's ancestry.
 
@@ -295,7 +321,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 488. Society of Ecosystems, Networks and the Web of Life
+### 488 — Society of Synthetic Biology Foundations
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecosystems, Networks and the Web of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine how organisms interact through food webs, material cycles, habitats, and ecological networks.
 
@@ -313,7 +341,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 489. Society of The Relationship Between Life and the Universe
+### 489 — Society of Artificial Life Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Relationship Between Life and the Universe. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study how stellar, planetary, chemical, and cosmic processes establish conditions relevant to life.
 
@@ -331,7 +361,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 490. Society of Planetary Habitability and the Search for Life
+### 490 — Society of Life Detection Methods
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Habitability and the Search for Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate planetary environments, habitability indicators, biosignature concepts, and methods used in life-detection research.
 
@@ -349,7 +381,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 491. Society of Life Beyond Earth and Comparative Astrobiology
+### 491 — Society of Theoretical Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Life Beyond Earth and Comparative Astrobiology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine scientific strategies for searching for extraterrestrial life and evaluating possible evidence across Solar System and exoplanet environments.
 
@@ -367,7 +401,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 492. Society of Intelligence, Communication and the Possibility of Other Minds
+### 492 — Society of Biological Thermodynamics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Intelligence, Communication and the Possibility of Other Minds. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore intelligence, signaling, communication, cognition, and the limits of interpreting unfamiliar living systems.
 
@@ -385,7 +421,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 493. Society of Life, Consciousness and the Limits of Explanation
+### 493 — Society of Life and Information
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Life, Consciousness and the Limits of Explanation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine relationships and distinctions among biological life, cognition, sentience, consciousness, and subjective experience.
 
@@ -403,7 +441,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 494. Society of Extinction, Persistence and the Long-Term Future of Life
+### 494 — Society of Origins of Biological Complexity
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Extinction, Persistence and the Long-Term Future of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study extinction, survival, evolutionary persistence, ecological transformation, and long-term threats to life's continuity.
 
@@ -421,7 +461,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 495. Society of Regeneration, Adaptation and Biological Resilience
+### 495 — Society of Planetary Life Support Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Regeneration, Adaptation and Biological Resilience. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate repair, regeneration, dormancy, adaptation, ecological recovery, and the limits of biological resilience.
 
@@ -439,7 +481,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 496. Society of Ethics, Stewardship and the Value of Life
+### 496 — Society of Ethics of Life Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ethics, Stewardship and the Value of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine ethical frameworks for protecting organisms, ecosystems, human communities, and possible future forms of life.
 
@@ -457,7 +501,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 497. Society of Knowledge, Uncertainty and the Scientific Limits of Knowing Life
+### 497 — Society of Science of Interdependence
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Knowledge, Uncertainty and the Scientific Limits of Knowing Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study scientific methods, uncertainty, model limits, incomplete evidence, and how knowledge about life changes over time.
 
@@ -475,7 +521,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 498. Society of Humanity's Responsibility to the Living World
+### 498 — Society of Frontiers of Biological Discovery
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Humanity's Responsibility to the Living World. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore human responsibilities arising from ecological interdependence, technological power, conservation, and impacts across generations.
 
@@ -493,7 +541,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 499. Society of The Future of Life, Discovery and Responsible Possibility
+### 499 — Society of Philosophy of Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Future of Life, Discovery and Responsible Possibility. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine plausible futures for life on Earth and beyond, including scientific discovery, conservation, biotechnology governance, and planetary protection.
 
@@ -511,7 +561,9 @@ Biological life, intelligence, sentience, and consciousness are related but dist
 
 **Measures of progress:** Conceptual precision; quality and diversity of evidence; clear separation of fact and hypothesis; interdisciplinary integration; ethical safeguards; and useful public education.
 
-### 500. Society of The Unity, Diversity and Continuity of Life
+### 500 — Society of Future of Life Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Unity, Diversity and Continuity of Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Synthesize the project's 20 realms into an evidence-based account of life's unity, diversity, interdependence, and open questions.
 
