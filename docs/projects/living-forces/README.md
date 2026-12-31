@@ -77,6 +77,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Realm 16 Charter Pack — Ecosystems and Interdependence (376–400)](REALM_16_ECOSYSTEMS_AND_INTERDEPENDENCE_CHARTER_PACK.md)
 - [Realm 17 Charter Pack — Human Biological Existence (401–425)](REALM_17_HUMAN_BIOLOGICAL_EXISTENCE_CHARTER_PACK.md)
 - [Realm 18 Charter Pack — Mind, Perception and Consciousness (426–450)](REALM_18_MIND_PERCEPTION_AND_CONSCIOUSNESS_CHARTER_PACK.md)
+- [Realm 19 Charter Pack — Natural Cycles and Planetary Renewal (451–475)](REALM_19_NATURAL_CYCLES_AND_PLANETARY_RENEWAL_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
