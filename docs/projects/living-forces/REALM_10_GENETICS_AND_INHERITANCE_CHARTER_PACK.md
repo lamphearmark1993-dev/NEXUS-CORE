@@ -1,5 +1,7 @@
 # Realm 10 Charter Pack — Genetics and Inheritance (226–250)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -48,7 +50,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 ## 5. Individual society charters
 
-### 226. Society of DNA Structure and Molecular Genetics
+### 226 — Society of Classical Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of DNA Structure and Molecular Genetics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study DNA's molecular structure, replication, stability, and the evidence connecting molecular mechanisms to heredity.
 
@@ -65,7 +69,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 227. Society of Genes and Gene Function
+### 227 — Society of Molecular Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genes and Gene Function. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate genes, functional elements, gene products, and the diverse mechanisms through which genetic information contributes to biological function.
 
@@ -82,7 +88,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 228. Society of Chromosomes and Genome Organization
+### 228 — Society of Population Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chromosomes and Genome Organization. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study chromosome structure, genome packaging, chromosome behavior, and variation in genome organization across life.
 
@@ -99,7 +107,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 229. Society of DNA Replication and Genome Maintenance
+### 229 — Society of Quantitative Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of DNA Replication and Genome Maintenance. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore DNA replication, repair pathways, replication fidelity, and mechanisms that maintain genome integrity.
 
@@ -116,7 +126,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 230. Society of Mutation and Genetic Variation
+### 230 — Society of Evolutionary Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mutation and Genetic Variation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study the origins, classes, rates, consequences, and interpretation of genetic variation.
 
@@ -133,7 +145,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 231. Society of Mendelian Inheritance and Pedigree Principles
+### 231 — Society of Human Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mendelian Inheritance and Pedigree Principles. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine inheritance patterns, segregation, independent assortment, linkage qualifications, and pedigree reasoning.
 
@@ -150,7 +164,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 232. Society of Complex Traits and Quantitative Genetics
+### 232 — Society of Plant Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Complex Traits and Quantitative Genetics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study polygenic traits, heritability, gene-environment interplay, and quantitative approaches to variation.
 
@@ -167,7 +183,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 233. Society of Population Genetics and Genetic Diversity
+### 233 — Society of Animal Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Population Genetics and Genetic Diversity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate allele-frequency change, genetic drift, gene flow, selection, population structure, and genetic diversity.
 
@@ -184,7 +202,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 234. Society of Evolutionary Genomics and Comparative Genetics
+### 234 — Society of Microbial Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolutionary Genomics and Comparative Genetics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Use genomic comparisons to study evolutionary relationships, adaptation, genome history, and shared biological ancestry.
 
@@ -201,7 +221,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 235. Society of Gene Expression and Transcriptional Regulation
+### 235 — Society of Genomics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Gene Expression and Transcriptional Regulation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study transcription, regulatory sequences, transcription factors, and the control of gene activity.
 
@@ -218,7 +240,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 236. Society of Epigenetics and Chromatin Regulation
+### 236 — Society of Comparative Genomics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Epigenetics and Chromatin Regulation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate chromatin organization, epigenetic marks, regulatory mechanisms, and evidence for their persistence across cell divisions or generations.
 
@@ -235,7 +259,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 237. Society of Noncoding RNA and Genome Regulation
+### 237 — Society of Epigenetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Noncoding RNA and Genome Regulation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study noncoding RNAs and their established and proposed roles in gene regulation and genome function.
 
@@ -252,7 +278,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 238. Society of Genomics and Genome-Wide Analysis
+### 238 — Society of Gene Regulation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genomics and Genome-Wide Analysis. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore whole-genome approaches, genome annotation, comparative analysis, and interpretation of genome-scale datasets.
 
@@ -269,7 +297,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 239. Society of Transcriptomics and Gene Expression Profiling
+### 239 — Society of Gene Expression
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Transcriptomics and Gene Expression Profiling. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study transcriptome measurement, RNA sequencing concepts, expression analysis, and interpretation of transcriptomic data.
 
@@ -286,7 +316,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 240. Society of Genetic Linkage and Recombination
+### 240 — Society of Genome Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetic Linkage and Recombination. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate linkage, recombination, genetic maps, and how inherited segments are transmitted.
 
@@ -303,7 +335,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 241. Society of Mitochondrial and Organelle Inheritance
+### 241 — Society of Chromosome Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mitochondrial and Organelle Inheritance. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study inheritance and genome biology in mitochondria and other organelles, including variation among lineages.
 
@@ -320,7 +354,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 242. Society of Developmental Genetics and Gene Networks
+### 242 — Society of Mendelian Inheritance
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Developmental Genetics and Gene Networks. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine genetic regulation in development, cell fate, body patterning, and gene regulatory networks.
 
@@ -337,7 +373,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 243. Society of Genetics of Adaptation and Natural Selection
+### 243 — Society of Complex Traits
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetics of Adaptation and Natural Selection. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study genetic evidence for adaptation, selection, constraint, and evolutionary response across populations and species.
 
@@ -354,7 +392,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 244. Society of Genetic Diversity, Conservation and Biodiversity
+### 244 — Society of Genetic Variation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetic Diversity, Conservation and Biodiversity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore genetic diversity within and among populations and its relevance to conservation planning and species resilience.
 
@@ -371,7 +411,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 245. Society of Ancient DNA and Molecular History
+### 245 — Society of Bioinformatics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ancient DNA and Molecular History. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study ancient DNA methods, preservation limits, contamination control, and responsible interpretation of biological history.
 
@@ -388,7 +430,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 246. Society of Genetic Engineering and Genome Editing Literacy
+### 246 — Society of Functional Genomics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetic Engineering and Genome Editing Literacy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Provide high-level, evidence-based understanding of genetic engineering, genome editing concepts, applications, and governance.
 
@@ -405,7 +449,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 247. Society of Genetic Testing, Interpretation and Limits
+### 247 — Society of Ancient DNA
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetic Testing, Interpretation and Limits. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain categories of genetic testing, analytical validity, clinical validity, interpretation, and limitations at a general educational level.
 
@@ -422,7 +468,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 248. Society of Genomic Data Science and Computational Genetics
+### 248 — Society of Conservation Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genomic Data Science and Computational Genetics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study computational methods for genomic data, variant analysis, reproducibility, and responsible AI-assisted interpretation.
 
@@ -439,7 +487,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 249. Society of Genetic Privacy, Ethics and Data Stewardship
+### 249 — Society of Genetic Ethics and Governance
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetic Privacy, Ethics and Data Stewardship. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Establish principles for consent, privacy, controlled access, data sharing, benefit sharing, and fair governance of genetic information.
 
@@ -456,7 +506,9 @@ This realm is not a clinical genetics service, diagnostic laboratory, genetic co
 
 **Measures of progress:** Traceable sources; transparent methods; reproducible analysis; appropriate consent and governance; independent review; clear uncertainty; and timely corrections.
 
-### 250. Society of Genetics Education, Evidence and Public Understanding
+### 250 — Society of Hereditary Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Genetics Education, Evidence and Public Understanding. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote accurate genetics education, responsible communication, open scientific reasoning, and correction of misconceptions.
 
