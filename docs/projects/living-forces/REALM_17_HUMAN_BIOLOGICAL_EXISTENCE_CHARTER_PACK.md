@@ -1,5 +1,7 @@
 # Realm 17 Charter Pack — Human Biological Existence (401–425)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -62,7 +64,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 ## 6. Individual society charters
 
-### 401. Society of Human Anatomy and Structural Organization
+### 401 — Society of Human Anatomy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Anatomy and Structural Organization. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study the organization of the human body from cells and tissues through organs, organ systems, and integrated structure.
 
@@ -79,7 +83,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 402. Society of Human Physiology and Integrated Organ Systems
+### 402 — Society of Human Physiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Physiology and Integrated Organ Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine how human organ systems function individually and coordinate to sustain life.
 
@@ -96,7 +102,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 403. Society of Human Development Across the Life Course
+### 403 — Society of Human Evolutionary Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Development Across the Life Course. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study biological development from prenatal stages through infancy, childhood, adolescence, adulthood, and later life.
 
@@ -113,7 +121,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 404. Society of Human Aging, Longevity and Biological Change
+### 404 — Society of Human Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Aging, Longevity and Biological Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate biological aging, lifespan variation, cellular and physiological changes, and healthy-aging research.
 
@@ -130,7 +140,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 405. Society of Human Genetics, Genomics and Inheritance
+### 405 — Society of Human Population Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Genetics, Genomics and Inheritance. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore human genetic variation, inheritance, gene regulation, genomics, and gene-environment interactions.
 
@@ -147,7 +159,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 406. Society of Human Evolution and Palaeoanthropology
+### 406 — Society of Human Microbiome
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Evolution and Palaeoanthropology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study human evolutionary history, fossil evidence, comparative anatomy, ancient environments, and population history.
 
@@ -164,7 +178,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 407. Society of Human Biological Variation and Population Diversity
+### 407 — Society of Human Nutrition Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Biological Variation and Population Diversity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine patterns of human biological variation, adaptation, population history, and the limits of biological classification.
 
@@ -181,7 +197,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 408. Society of Human Cellular Biology and Tissue Systems
+### 408 — Society of Human Development
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Cellular Biology and Tissue Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study human cell types, tissue organization, cellular communication, repair, and interactions among tissues.
 
@@ -198,7 +216,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 409. Society of Human Nervous System and Neurobiology
+### 409 — Society of Human Aging Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Nervous System and Neurobiology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate the structure and function of the central, peripheral, and autonomic nervous systems as biological systems.
 
@@ -215,7 +235,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 410. Society of Human Endocrine Biology and Hormonal Regulation
+### 410 — Society of Human Biomechanics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Endocrine Biology and Hormonal Regulation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study endocrine organs, hormones, signaling pathways, feedback systems, and physiological regulation.
 
@@ -232,7 +254,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 411. Society of Human Cardiovascular Biology and Circulation
+### 411 — Society of Human Immunobiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Cardiovascular Biology and Circulation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine the heart, blood vessels, blood, circulation, and physiological regulation of cardiovascular function.
 
@@ -249,7 +273,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 412. Society of Human Respiratory Biology and Gas Exchange
+### 412 — Society of Human Circadian Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Respiratory Biology and Gas Exchange. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study respiratory anatomy, ventilation, gas exchange, oxygen transport, and physiological responses to environments.
 
@@ -266,7 +292,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 413. Society of Human Digestive Biology and Gastrointestinal Systems
+### 413 — Society of Human Adaptation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Digestive Biology and Gastrointestinal Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate digestion, absorption, gut physiology, gastrointestinal organs, and interactions with diet and microorganisms.
 
@@ -283,7 +311,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 414. Society of Human Microbiome and Host-Microbe Relationships
+### 414 — Society of Human Origins
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Microbiome and Host-Microbe Relationships. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study microbial communities associated with humans and their interactions with physiology, immunity, environment, and lifestyle.
 
@@ -300,7 +330,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 415. Society of Human Immunology and Host Defense
+### 415 — Society of Human Ecological Relationships
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Immunology and Host Defense. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore innate and adaptive immunity, immune development, immune memory, inflammation, and host defense.
 
@@ -317,7 +349,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 416. Society of Human Reproductive Biology and Development
+### 416 — Society of Biological Anthropology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Reproductive Biology and Development. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study reproductive anatomy and physiology, gametogenesis, fertilization, pregnancy biology, and human development.
 
@@ -334,7 +368,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 417. Society of Human Nutrition, Metabolism and Energy Balance
+### 417 — Society of Human Variation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Nutrition, Metabolism and Energy Balance. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine nutrient functions, digestion, metabolic pathways, energy balance, and interactions among diet, biology, and context.
 
@@ -351,7 +387,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 418. Society of Human Musculoskeletal Biology and Movement
+### 418 — Society of Reproductive Biology Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Musculoskeletal Biology and Movement. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study bones, muscles, joints, connective tissues, movement, posture, and the biology of physical activity.
 
@@ -368,7 +406,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 419. Society of Human Sleep, Circadian Rhythms and Biological Timing
+### 419 — Society of Human Sensory Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Sleep, Circadian Rhythms and Biological Timing. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate sleep physiology, circadian systems, biological clocks, and timing effects across the life course.
 
@@ -385,7 +425,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 420. Society of Human Stress Physiology and Adaptation
+### 420 — Society of Comparative Primate Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Stress Physiology and Adaptation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study acute and chronic stress responses, neuroendocrine regulation, adaptation, and interactions with social and physical environments.
 
@@ -402,7 +444,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 421. Society of Human Infectious Disease Biology and Host Interactions
+### 421 — Society of Human Health Environments
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Infectious Disease Biology and Host Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain how infectious agents interact with human hosts, transmission concepts, immune responses, and prevention at a general educational level.
 
@@ -419,7 +463,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 422. Society of Human Environmental and Occupational Biology
+### 422 — Society of Human Biology and Climate
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Environmental and Occupational Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine how air, water, climate, chemicals, built environments, and work conditions interact with human biology.
 
@@ -436,7 +482,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 423. Society of Human Health, Disease Mechanisms and Prevention Literacy
+### 423 — Society of Human Biological Data Ethics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Health, Disease Mechanisms and Prevention Literacy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study broad biological mechanisms associated with disease and the evidence base for prevention at population level.
 
@@ -453,7 +501,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 424. Society of Human Biological Research, Ethics and Data Stewardship
+### 424 — Society of Human Biology Education
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Biological Research, Ethics and Data Stewardship. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote rigorous, ethical, transparent research involving human participants, biospecimens, physiological measures, and biological data.
 
@@ -470,7 +520,9 @@ Health is influenced by more than biology or healthcare access alone. Social and
 
 **Measures of progress:** Accurate and accessible explanations; evidence traceability; representation of variation; transparent uncertainty; strong consent and privacy protections; independent review; and timely corrections.
 
-### 425. Society of Human Biology Education, Health Literacy and Evidence Communication
+### 425 — Society of Integrative Human Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Biology Education, Health Literacy and Evidence Communication. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Make human biology understandable through accessible education, critical appraisal, scientific communication, and clear distinctions between research and care.
 
