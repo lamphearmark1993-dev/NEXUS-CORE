@@ -599,7 +599,6 @@ These resources are initial starting points, not a complete systematic review. C
 - **Stéphane Mathis (France):** theoretical angular-momentum transport, stellar fluid dynamics, and rotational evolution.
 - **Tamara M. Rogers (United States):** internal gravity waves and transport processes in stellar interiors.
 - **Jennifer L. van Saders (United States):** stellar rotation, magnetic braking, gyrochronology, and weakened braking.
-- **Sabrina L. H. te?** Omit uncertain or unverified names; do not include a candidate without a traceable research connection.
 - **Dennis Stello (Australia):** asteroseismology, internal stellar properties, and large-scale analysis of Kepler/TESS data.
 - **Andrew Tkachenko (Belgium):** asteroseismic modeling of rotating stars, gravito-inertial modes, and stellar interior constraints.
 - **Richard H. D. Townsend (United States):** theoretical and computational stellar astrophysics, rapid rotation, oscillations, and stellar evolution modeling.
