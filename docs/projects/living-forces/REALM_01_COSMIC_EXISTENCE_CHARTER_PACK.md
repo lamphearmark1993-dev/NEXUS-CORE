@@ -1,5 +1,7 @@
 # Realm 1 Charter Pack — Cosmic Existence (Societies 001–025)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **Project:** The Living Forces Project — 500 Societies of Life  
 **Realm:** 1 of 20 — Cosmic Existence  
 **Society range:** 001–025  
