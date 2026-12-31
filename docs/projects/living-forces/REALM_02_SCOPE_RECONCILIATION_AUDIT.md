@@ -47,7 +47,7 @@ A society can receive more than one disposition where its legacy material is use
 | 040 | Variable Stars | Stellar mergers and interactions | C — rewrite drafted | The former merger/interactions mandate is preserved as legacy scope and transferred primarily to 039, with explosive/merger-transient outcomes coordinated with 041–044 and remnants with 049–050. A canonical variable-star charter draft now covers pulsation, eclipsing/ellipsoidal variability, eruptive and cataclysmic variables, long-period/irregular variability, flares, activity modulation, time-domain surveys, and reproducible classification. Independent review remains open. |
 | 041 | Supernovae | Supernovae | A | Retain; distinguish supernova classes, progenitor evidence, explosion models, and uncertainty. |
 | 042 | Novae and Recurrent Novae | Supernova remnants | C — rewrite drafted | The former supernova-remnant mandate is preserved as legacy scope and transferred to 049. A canonical nova charter draft now covers accreting white dwarfs, thermonuclear runaway, classical/recurrent/symbiotic novae, ejecta, shocks, multiwavelength evolution, recurrence, nuclear yields, and survey discovery. Nova shells remain a defined interface with 049. Independent review remains open. |
-| 043 | Planetary Nebulae | White dwarfs | C/D | Transfer white-dwarf material to 031; rewrite 043 around nebular formation, morphology, ionization, central stars, and shaping mechanisms. |
+| 043 | Planetary Nebulae | White dwarfs | C — rewrite drafted | The former white-dwarf mandate is preserved as legacy scope and transferred primarily to 031. A canonical planetary-nebula charter draft now covers the AGB-to-PN transition, envelope ejection, morphology/shaping, ionization, central stars, binary interactions, jets, nebular chemistry/dust, classification, and population context. Central-star structure remains coordinated with 031. Independent review remains open. |
 | 044 | Star Clusters | Neutron stars | C/D | Transfer neutron-star material to 032; rewrite 044 around open/globular/young clusters, dynamics, stellar populations, and formation environments. |
 | 045 | Stellar Populations | Stellar-origin black holes | C/D | Transfer black-hole material to 034; rewrite 045 around population synthesis, ages, abundances, kinematics, selection functions, and Galactic archaeology. |
 | 046 | Solar Physics | Solar interior, atmosphere, magnetic activity, variability | A | Retain; preserve safe-observation requirements and coordinate terrestrial space-weather impacts with Realm 4. |
@@ -206,5 +206,14 @@ The former Society 040 stellar-merger/interactions material is preserved as lega
 The canonical Society 042 body has been replaced with a nova-specific charter. It contains seven research divisions, core research questions, proposed programs, detailed observational/model evidence standards, historical contributors, contemporary research candidates, and selected 2021–2025 research literature.
 
 The former Society 042 supernova-remnant focus is preserved as legacy scope and transferred to Society 049. Nova shells and super-remnants remain a specific interface; broad supernova-remnant science is not duplicated. The charter distinguishes nova eruptions from dwarf-nova disk instabilities, Type Ia supernovae, neutron-star bursts, stellar mergers, and other transients.
+
+**Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
+
+
+## 043 — Planetary Nebulae charter rewrite progress
+
+The canonical Society 043 body has been replaced with a planetary-nebula-specific charter. It contains seven research divisions, core research questions, proposed programs, detailed classification/observation/modeling standards, historical contributors, contemporary research candidates, and selected 2024–2026 literature and public data resources.
+
+The former Society 043 white-dwarf focus is preserved as legacy scope and transferred primarily to Society 031. The new charter retains the nebular envelope and its evolutionary connection to the central star, while coordinating central-star structure with 031, binary shaping with 039, winds with 048, and population/chemical interpretation with 045, 035, and Realm 8.
 
 **Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
