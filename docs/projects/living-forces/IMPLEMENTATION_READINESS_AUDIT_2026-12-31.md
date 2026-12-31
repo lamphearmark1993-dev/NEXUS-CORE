@@ -260,3 +260,13 @@ The charter contains seven research divisions, ten proposed research and educati
 The former Society of Stellar Explosive and Transient Events mandate is preserved as legacy material. Transient discovery and classification transfer to Societies 040–042 and Realm 1 where appropriate; Society 049 retains the post-explosion supernova-remnant phase. Specialist remnant physics is not absorbed from 031–034.
 
 **Status:** Society 049 draft rewrite committed; independent scientific review, candidate verification, bibliography audit, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+## 25. Superseding Society 050 charter progress
+
+The canonical Society 050 — Stellar Evolution Modelling body has been rewritten. Its mandate now covers stellar structure and evolution codes, microphysics, convection and mixing, rotation and internal transport, mass-loss and binary coupling, numerical methods, code verification, calibration, uncertainty quantification, model grids, emulators, synthetic observables, and reproducibility.
+
+The charter includes seven divisions, ten proposed research and education programs, detailed verification/validation/calibration standards, numerical convergence requirements, emulator safeguards, historical foundations, contemporary research candidates, and selected 2011–2026 literature and software resources. Current evidence includes MIST 2026 updates, the DSEE generative emulator, the YREC public release, machine-learning emulator benchmarks, updated massive-star mass-loss prescriptions, and rapid binary stellar-evolution frameworks.
+
+The former Society of Stellar Populations and Galactic Archaeology mandate is retained as legacy text and transferred to Society 045 — Stellar Populations. Society 050 supplies evolutionary models and uncertainty-bearing model products; galaxy-scale interpretation coordinates with Realm 1.
+
+**Status:** Society 050 draft rewrite committed; independent scientific review, candidate verification, bibliography audit, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
