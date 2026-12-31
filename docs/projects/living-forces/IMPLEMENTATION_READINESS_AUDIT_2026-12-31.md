@@ -230,3 +230,13 @@ The charter contains seven research divisions, ten proposed research and educati
 The former stellar-origin black-hole focus is preserved as legacy material and transferred to Society 034. Society 045 may use black-hole demographics as a population constraint in collaboration with 034, but it does not own black-hole physics. Abundance measurement methods remain with 036, nucleosynthetic yield theory with 035/Realm 8, and integrated stellar-evolution model infrastructure with 050.
 
 **Status:** Society 045 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+## 22. Superseding Society 047 charter progress
+
+The canonical Society 047 — Helioseismology body has been rewritten to cover global and local solar oscillations, p/f and candidate g modes, inertial modes, structural inversions, internal rotation, meridional circulation, zonal flows, near-surface shear, tachocline dynamics, convection, magnetic perturbations, and solar-cycle constraints.
+
+The charter contains seven research divisions, ten proposed research and education programs, detailed inversion and mode-detection evidence standards, historical foundations, contemporary research candidates, and selected 2024–2026 literature including the HMI review, solar differential-rotation studies, near-surface shear investigations, inertial-mode work, and thermal Rossby-wave research.
+
+The former stellar-wind and mass-loss focus is preserved as legacy material and transferred to Society 048. Society 047 retains only the helioseismic study of internal processes potentially related to solar activity; it does not own wind acceleration or mass-loss physics.
+
+**Status:** Society 047 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
