@@ -851,16 +851,113 @@ These are selected starting points, not a systematic review. Verify full author 
 **Collaborates with:** 031, 035, 039–041, 043–044, 049–050, Realm 1 transient astronomy, and Realm 8 nuclear astrophysics and chemical enrichment.
 ### 043 — Society of Planetary Nebulae
 
-> **Legacy blueprint focus (preserved for traceability):** Society of White Dwarfs. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of White Dwarfs. The former white-dwarf mandate is superseded for Society 043 and transferred primarily to Society 031 — White Dwarfs. Society 043 is dedicated to planetary nebulae and their immediate evolutionary context: the ejection, ionization, shaping, chemistry, and dispersal of circumstellar material from evolved low- and intermediate-mass stars as their exposed central stars evolve toward white dwarfs. Central-star structure is coordinated with 031; the nebula and its connection to the progenitor's mass loss remain here.
 
-**Mandate:** Study compact stellar remnants supported primarily by electron degeneracy pressure, including their formation, cooling, composition, and binary interactions.  
-**Boundary:** White dwarf structure and evolution; explosive binary outcomes coordinate with 041 and compact-object research.  
-**Core questions:** How do white dwarfs cool? What do their atmospheres reveal? How do binary interactions change their evolution?  
-**Programs and outputs:** White dwarf lifecycle guide; cooling-sequence explainer; public catalogue literacy materials.  
-**Expertise:** Compact-object astrophysics, stellar evolution, spectroscopy, asteroseismology, binary dynamics.  
-**Measures:** Model assumptions visible; ages and masses reported with uncertainties; data traceability.  
-**Collaborates with:** 029, 035, 039–041, 050.
+**Mandate:** Investigate planetary nebulae (PNe) as evolving, multi-phase circumstellar systems linking the asymptotic giant branch (AGB), post-AGB, and white-dwarf stages. Explain how stellar envelopes are lost, shaped, ionized, enriched, and dispersed; how central stars heat and evolve; how binary companions, magnetic fields, jets, and interacting winds influence nebular morphology; and how nebular gas and dust return processed material to the interstellar medium. Combine imaging, spectroscopy, time-domain observations, kinematics, photoionization modeling, hydrodynamics, and population studies. Distinguish confirmed planetary nebulae from mimics and candidates.
 
+**Scope and boundaries:**
+- Leads the physical study of planetary nebulae, proto-planetary nebulae where they directly connect to PN formation, ionized and molecular shells, nebular morphology, ionization structure, expansion, dust, molecules, abundance patterns, and the relation between nebular properties and progenitor evolution.
+- Covers the transition from AGB envelope loss through post-AGB heating and ionization to the PN phase and dispersal. AGB stellar interiors, nucleosynthesis, and wind-launching physics are shared with 048 and Realm 8; Society 043 focuses on the expelled circumstellar environment and its observable evolution.
+- Studies central stars as ionizing sources, including effective temperature, luminosity, wind, variability, and binary status insofar as these govern nebular evolution. General white-dwarf structure, cooling, composition, and remnant populations belong to 031. A PN central star may be a pre-white-dwarf object still evolving toward the white-dwarf cooling track; do not classify every central star as an already settled white dwarf.
+- Studies morphology and shaping: round, elliptical, bipolar, multipolar, point-symmetric, jet-bearing, ring/torus, and irregular structures; expansion and velocity fields; interacting winds; equatorial density enhancements; common-envelope evolution; accretion-powered jets; and possible magnetic influences. Binary orbital evolution and common-envelope theory coordinate with 039.
+- Includes photoionization, recombination, shocks, radiative transfer, plasma diagnostics, dust and molecular chemistry, and the spatially resolved structure of ionized, neutral, and molecular components.
+- Studies elemental abundances and dust-to-gas ratios as records of progenitor processing, dredge-up, dust formation, and Galactic chemical evolution. Stellar nucleosynthetic production and yield theory coordinate with 035 and Realm 8; Galactic population interpretation with 045 and Realm 1.
+- Includes hydrogen-deficient and [WR]-type central stars, born-again scenarios, late thermal pulses, and related central-star/nebula connections. Detailed central-star evolutionary channels coordinate with 031, 039, and relevant transient societies; avoid treating any single channel as universal.
+- Distinguishes true PNe from H II regions, symbiotic outflows, supernova remnants, nova shells, Wolf–Rayet bubbles, emission-line galaxies, and other compact emission-line mimics. Classification must use convergent morphological, spectroscopic, kinematic, central-source, and evolutionary evidence.
+- Does not own the former Society 043 white-dwarf mandate. White-dwarf interiors, cooling sequences, crystallization, atmospheres, and population studies transfer to 031. Society 043 retains the nebular envelope and its evolutionary relation to the central star.
+- Does not own supernova remnants (049), nova ejecta shells (042, with interface to 049), stellar winds/mass loss as a general mechanism (048), variable-star classification (040), or binary evolution in general (039).
+- Planetary nebulae are not planetary systems. Exoplanets and planetary-system evolution belong to Realm 3; interactions between planets and evolved stars are coordinated where observationally relevant.
+
+**Core research questions:**
+1. How do AGB mass-loss history, envelope composition, dust formation, and circumstellar density structure determine the subsequent PN morphology and evolution?
+2. What physical processes create the broad range of round, elliptical, bipolar, multipolar, and point-symmetric nebulae?
+3. What is the relative contribution of binary interactions, common-envelope evolution, accretion-powered jets, magnetic fields, and single-star processes to nebular shaping?
+4. How do central-star temperature, luminosity, wind, and evolutionary speed determine the ionization structure and observable lifetime of a PN?
+5. How do photoionization, shocks, radiative transfer, and density inhomogeneity affect abundance determinations and the long-standing abundance-discrepancy problem?
+6. How do gas, dust, molecules, and polycyclic aromatic hydrocarbons coexist and evolve in high-excitation, molecule-rich nebulae?
+7. What do spatially resolved velocity fields and proper motions reveal about expansion ages, multiple ejection episodes, jets, and interacting shells?
+8. How do metallicity and progenitor mass affect PN formation efficiency, chemistry, dust yields, and visibility across different host-galaxy populations?
+9. How should central-star binarity and variability be measured without confusing irradiation, eclipses, pulsations, wind variability, and observational selection?
+10. How can confirmed PNe be distinguished robustly from compact H II regions, symbiotic nebulae, nova shells, supernova remnants, and other emission-line sources?
+11. What fraction of AGB/post-AGB stars form observable PNe, and how do selection effects, short lifetimes, and environment shape inferred population counts?
+12. How do PN shells mix into the interstellar medium and contribute to the recycling of gas, dust, and nucleosynthetic products?
+
+**Research divisions:**
+- **043-A — AGB-to-PN Transition and Envelope Ejection:** AGB/post-AGB evolution, superwind history, envelope ejection, proto-planetary nebulae, circumstellar density profiles, and the temporal connection between progenitor mass loss and PN formation; coordinate stellar wind mechanisms with 048.
+- **043-B — Nebular Morphology, Dynamics and Shaping:** round through multipolar structures, jets, lobes, tori, knots, interacting winds, expansion kinematics, point symmetry, common-envelope signatures, and three-dimensional reconstruction.
+- **043-C — Central Stars, Ionization and Photoionization Modeling:** central-star spectral energy distributions, temperature/luminosity evolution, ionization fronts, recombination, photoionization codes, plasma diagnostics, and the coupling between central-star evolution and nebular state; coordinate compact-remnant physics with 031.
+- **043-D — Nebular Chemistry, Dust, Molecules and Abundance Analysis:** elemental and isotopic abundances, depletion, dust-to-gas ratios, molecular gas, PAHs, infrared spectroscopy, chemical stratification, abundance discrepancies, and nucleosynthetic interpretation with 035/Realm 8.
+- **043-E — Binary Central Stars, Jets and Common-Envelope Interfaces:** central-star binarity, post-common-envelope systems, accretion disks, jets, companion-driven shaping, circumbinary dust, and observational tests of binary shaping; coordinate binary theory with 039.
+- **043-F — Multiwavelength Imaging, Spectroscopy and Time-Domain Surveys:** optical/UV/IR/radio/X-ray observations, HST/JWST imaging, integral-field spectroscopy, ALMA molecular maps, central-star variability, survey cross-identification, and time-domain follow-up.
+- **043-G — PN Classification, Populations and Galactic Context:** confirmed/candidate catalogues, mimic rejection, distance and extinction, Galactic/extragalactic populations, luminosity functions, selection functions, chemical enrichment, and reproducible population inference with 045 and Realm 1.
+
+**Proposed research and education programs:**
+- **Living Planetary Nebulae Atlas:** versioned, evidence-graded catalogue of confirmed, probable, candidate, and rejected PNe, with central-star identification, morphology, spectra, kinematics, distance estimates, data provenance, and explicit mimic assessment.
+- **AGB-to-White-Dwarf Transition Observatory:** connect AGB progenitor properties, proto-PN structure, central-star evolution, and nebular dispersal using matched photometric, spectroscopic, infrared, and kinematic datasets.
+- **Three-Dimensional Nebular Morphology Laboratory:** combine integral-field spectroscopy, imaging, proper motions, and velocity-resolved line profiles to build reproducible 3D models with explicit geometric assumptions.
+- **Binary Shaping and Jet Evidence Program:** compare close-binary central-star samples, jet/outflow morphology, equatorial structures, and common-envelope predictions; quantify sample selection and competing single-star explanations.
+- **Nebular Abundance and Dust Intercomparison:** benchmark collisionally excited and recombination-line abundances, temperature/density diagnostics, infrared constraints, dust depletion, and abundance-discrepancy interpretations.
+- **Molecular and Dusty PN Survey:** integrate ALMA and infrared observations of CO, H2, PAHs, dust continuum, and ionized gas to trace mass-loss history and molecule survival in high-excitation nebulae.
+- **Central-Star Census and Variability Program:** improve central-star identifications, spectral classifications, binary/variability searches, and contamination control using Gaia, TESS, OGLE, and ground-based spectroscopy.
+- **PN Mimic and Classification Challenge:** independently test diagnostic decision trees against H II regions, symbiotic systems, nova shells, Wolf–Rayet bubbles, supernova remnants, and compact galaxies; preserve rejected candidates and reasons.
+- **Galactic PN Population and Chemical Return Program:** model completeness, distances, extinction, progenitor ages, metallicity, dust yields, and contributions to interstellar recycling with 035, 045, and Realm 1.
+- **Open Photoionization and Hydrodynamic Benchmark Suite:** publish model inputs, atomic data versions, geometry, boundary conditions, numerical resolution, sensitivity tests, and comparisons to spatially resolved observations.
+
+**Methods and evidence standards:** Every object record must distinguish confirmed, probable, candidate, and rejected status and cite the evidence supporting classification. Record coordinates, angular size, central-star identification confidence, morphology, host environment, distance method, extinction, photometric/spectroscopic provenance, instrument, resolution, calibration, and data-release version. Do not infer a physical PN solely from a compact emission-line appearance. Use line ratios, spatial structure, kinematics, central-source properties, and evolutionary context to test competing identifications.
+
+For spectroscopy, report wavelength coverage, spectral resolution, flux calibration, extinction correction, aperture/slit or integral-field extraction, line-fitting procedure, atomic data, electron temperature/density diagnostics, and uncertainty propagation. Abundance analyses must identify ionization-correction factors, recombination-line/collisionally excited-line choices, temperature fluctuations or multi-component assumptions, depletion onto dust, and unresolved structure. Do not present model-dependent abundance solutions as direct measurements.
+
+For imaging, document filter bandpasses, point-spread function, angular resolution, continuum subtraction, saturation, deconvolution, mosaicking, and astrometric registration. For kinematics, report velocity reference frame, spectral resolution, line-of-sight assumptions, proper-motion baselines, expansion parallax assumptions, and whether the inferred age assumes ballistic expansion. Three-dimensional models must disclose inclination, symmetry, distance, density distribution, and degeneracies.
+
+For central-star/binary claims, distinguish photometric variability from confirmed orbital motion; report cadence, time baseline, selection function, radial-velocity precision, and follow-up status. Do not interpret every periodic signal as binarity. For photoionization/hydrodynamic models, publish central-star input spectrum, abundances, geometry, density law, dust prescription, atomic data, boundary conditions, code version, numerical resolution, and sensitivity analysis. For population studies, quantify catalogue completeness, distance uncertainties, extinction, surface-brightness limits, crowding, and classification contamination. Preserve null results, alternate classifications, upper limits, and corrections.
+
+**Recommended intellectual contributors — historical legacy:**
+- **William Herschel (Germany/United Kingdom, deceased):** introduced the planetary-nebula designation and early systematic observations; preserve the historical context that the objects were later understood to be gaseous nebulae.
+- **William Huggins (United Kingdom, deceased):** pioneering spectroscopy demonstrating the gaseous nature of planetary nebulae.
+- **Heber D. Curtis (United States, deceased):** early morphological and observational classification of nebulae, including planetary nebulae.
+- **Viktor Ambartsumian (Armenia/USSR, deceased):** foundational work on planetary nebulae and stellar evolution; verify the specific historical publication basis in final bibliography.
+- **Iosef Shklovsky (Ukraine/USSR, deceased):** influential evolutionary interpretation connecting planetary nebulae with late stellar evolution and white-dwarf descendants.
+- **Rudolph Minkowski (Germany/United States, deceased):** nebular spectroscopy, classification, and observational studies.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Orsola De Marco:** binary interactions, common-envelope evolution, and planetary-nebula shaping.
+- **Martín A. Guerrero:** planetary-nebula morphology, high-energy observations, and multiwavelength nebular studies.
+- **Joel H. Kastner:** JWST, X-ray, infrared, and multiwavelength studies of evolved-star nebulae and central systems.
+- **Bruce Balick:** nebular morphology, dynamics, and shaping mechanisms.
+- **Romano L. M. Corradi:** planetary-nebula populations, morphology, and extragalactic systems.
+- **Noam Soker:** theoretical work on binary interactions, jets, and common-envelope shaping; include as a research perspective, with independent review of model assumptions.
+- **David Jones:** close-binary central stars and observational tests of binary evolution in planetary nebulae.
+- **Paula Moraga Baez:** high-resolution multiwavelength observations and morphology of planetary nebulae.
+- **Paolo Ventura and Flavia Dell’Agli:** AGB progenitors, dust formation, and the connection between progenitor evolution and PN chemistry.
+- **Sun Kwok:** planetary-nebula research synthesis, dust/molecular chemistry, and evolutionary interpretation.
+
+These are research-fit references and possible consultation candidates only. No consent, appointment, review, institutional affiliation, or endorsement is implied. Verify current roles, recent publication fit, availability, conflicts, and the specific basis for each proposed contribution before outreach. Seek independent reviewers spanning observational spectroscopy, photoionization, hydrodynamics, binary evolution, dust/molecular chemistry, and population statistics.
+
+**Potential institutional and data connections (not partnerships):** HASH (Hong Kong/AAO/Strasbourg H-alpha planetary nebula database); NASA/ESA Hubble and James Webb public archives; ESA Gaia Archive; ESO archive and MUSE/VLT public data; ALMA Science Archive; Chandra and XMM-Newton archives; NRAO public data; and published planetary-nebula catalogues and spectroscopic surveys. Data access, proprietary periods, licences, attribution, and collaboration policies remain controlled by the respective providers. No institutional relationship, endorsement, privileged access, or collaboration is implied.
+
+**Selected scientific starting literature and authoritative resources:**
+- Kwok, S. (2024), *Planetary Nebulae Research: Past, Present, and Future*, Galaxies 12(4), 39: https://doi.org/10.3390/galaxies12040039
+- Ventura, P., Tosi, S., Dell’Agli, F., & Bianchi, S. (2025), *Planetary nebulae: a key tool to reconstruct the evolutionary history of stars*, Frontiers in Astronomy and Space Sciences 12: https://doi.org/10.3389/fspas.2025.1709148
+- Schmidt, D. R. et al. (2025), *ALMA Observations of CO in Five Planetary Nebulae: Insights into Nebular Shaping*, Astrophysical Journal 992, 98: https://doi.org/10.3847/1538-4357/ae0037
+- Kastner, J. H. et al. (2025), *JWST/NIRCam Imaging of the Bipolar Planetary Nebula NGC 6537: The (Infra)red Spider, Revealed*, Astrophysical Journal 993, 79: https://doi.org/10.3847/1538-4357/ae0706
+- NegmEldin, M. A. et al. (2026), *Exploring central star variability of planetary nebulae using Gaia photometry*, Scientific Reports 16, 9830: https://doi.org/10.1038/s41598-026-42163-1
+- Soker, N. (2025), *Jets are the Most Robust Observable Ingredient of Common Envelope Evolution*, Research in Astronomy and Astrophysics 25, 025023: https://doi.org/10.1088/1674-4527/adb15b
+- *Current Unsolved Problems in Planetary Nebulae Research* (2026), Galaxies 14(2), 30: https://www.mdpi.com/2075-4434/14/2/30
+- NASA Webb (2025), [Webb traces details of complex planetary nebula NGC 6072](https://science.nasa.gov/missions/webb/nasas-webb-traces-details-of-complex-planetary-nebula/).
+
+These are selected starting points, not a systematic review. Verify complete author lists, journal metadata, DOI resolution, corrections, data-release versions, and licence conditions before operational adoption.
+
+**Performance measures:**
+- Object classifications carry evidence grades, reproducible provenance, and explicit mimic assessment.
+- Central-star identifications and binary claims report confidence, cadence, time baseline, and independent confirmation.
+- Morphology and kinematics products disclose geometric assumptions and distance/expansion uncertainties.
+- Abundance and dust analyses publish atomic data, ionization corrections, depletion assumptions, and uncertainty budgets.
+- Photoionization/hydrodynamic models are reproducible and benchmarked against resolved observations.
+- Population studies quantify completeness, distance uncertainty, extinction, and contamination.
+- Public education products distinguish planetary nebulae from planetary systems and explain the AGB-to-white-dwarf transition accurately.
+- Annual independent review includes observational, theoretical, chemical, binary, and statistical expertise.
+
+**Collaborates with:** 031, 035–040, 042, 045, 048–050, Realm 1 Galactic populations and chemical evolution, Realm 3 where evolved-star/planet interactions are relevant, and Realm 8 atomic, molecular, plasma, and nucleosynthetic methods.
 ### 044 — Society of Star Clusters
 
 > **Legacy blueprint focus (preserved for traceability):** Society of Neutron Stars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
