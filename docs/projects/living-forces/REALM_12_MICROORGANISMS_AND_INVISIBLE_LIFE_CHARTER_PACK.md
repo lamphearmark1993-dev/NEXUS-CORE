@@ -1,5 +1,7 @@
 # Realm 12 Charter Pack — Microorganisms and Invisible Life (276–300)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -56,7 +58,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 ## 5. Individual society charters
 
-### 276. Society of Bacterial Diversity and Systematics
+### 276 — Society of Bacteriology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Bacterial Diversity and Systematics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document bacterial diversity, classification, phylogeny, and the changing evidence used to describe bacterial lineages.
 
@@ -73,7 +77,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 277. Society of Archaeal Diversity and Biology
+### 277 — Society of Virology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Archaeal Diversity and Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study archaeal lineages, cell biology, metabolism, ecology, and their distinction from bacteria and eukaryotes.
 
@@ -90,7 +96,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 278. Society of Microbial Structure and Physiology
+### 278 — Society of Archaeal Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Structure and Physiology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore microbial cell structures, growth, physiology, resource use, and environmental responses.
 
@@ -107,7 +115,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 279. Society of Microbial Metabolism and Biogeochemistry
+### 279 — Society of Microbial Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Metabolism and Biogeochemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate microbial metabolic diversity and its role in elemental transformations and biogeochemical processes.
 
@@ -124,7 +134,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 280. Society of Microbial Genetics and Horizontal Gene Transfer
+### 280 — Society of Microbial Diversity
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Genetics and Horizontal Gene Transfer. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study microbial genomes, genetic variation, gene exchange, and the evolutionary consequences of horizontal transfer.
 
@@ -141,7 +153,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 281. Society of Microbial Evolution and Adaptation
+### 281 — Society of Microbial Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Evolution and Adaptation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine microbial evolutionary histories, adaptation, ecological selection, and rapid population change.
 
@@ -158,7 +172,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 282. Society of Microbial Ecology and Environmental Communities
+### 282 — Society of Microbial Symbiosis
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Ecology and Environmental Communities. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study microbial interactions with one another and with soils, waters, sediments, air, and built environments.
 
@@ -175,7 +191,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 283. Society of Microbiomes and Community Function
+### 283 — Society of Pathogen Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbiomes and Community Function. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate microbial communities associated with hosts and environments, their composition, interactions, and measured functions.
 
@@ -192,7 +210,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 284. Society of Host–Microbe Relationships and Symbiosis
+### 284 — Society of Environmental Microbiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Host–Microbe Relationships and Symbiosis. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study mutualism, commensalism, parasitism, colonization, and context-dependent host-microbe interactions.
 
@@ -209,7 +229,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 285. Society of Soil Microbiology and Terrestrial Processes
+### 285 — Society of Soil Microbiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Soil Microbiology and Terrestrial Processes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore soil microbial communities, nutrient cycling, soil formation, and interactions with roots and soil fauna.
 
@@ -226,7 +248,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 286. Society of Aquatic and Freshwater Microbiology
+### 286 — Society of Aquatic Microbiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Aquatic and Freshwater Microbiology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study microbial communities in lakes, rivers, wetlands, groundwater, and freshwater sediments.
 
@@ -243,7 +267,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 287. Society of Marine Microbiology and Ocean Microbial Systems
+### 287 — Society of Marine Microbiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Microbiology and Ocean Microbial Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate marine microbes, planktonic microbial networks, microbial food webs, and ocean biogeochemistry.
 
@@ -260,7 +286,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 288. Society of Extremophiles and Life in Extreme Environments
+### 288 — Society of Extreme Environment Microbiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Extremophiles and Life in Extreme Environments. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study organisms that thrive under extreme temperature, pressure, salinity, acidity, radiation, or resource limitation.
 
@@ -277,7 +305,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 289. Society of Microbial Symbiosis and Multispecies Partnerships
+### 289 — Society of Microbial Metabolism
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Symbiosis and Multispecies Partnerships. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine stable and transient partnerships among microbes and between microbes and larger organisms.
 
@@ -294,7 +324,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 290. Society of Microbial Food Webs and Global Cycles
+### 290 — Society of Microbial Genomics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Food Webs and Global Cycles. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study microbial roles in food webs and carbon, nitrogen, sulfur, phosphorus, and other elemental cycles.
 
@@ -311,7 +343,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 291. Society of Viruses and Viral Diversity
+### 291 — Society of Microbiomes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Viruses and Viral Diversity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study viral diversity, genome types, structures, classification, host range, and evolutionary relationships.
 
@@ -328,7 +362,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 292. Society of Bacteriophages and Virus–Microbe Interactions
+### 292 — Society of Microbial Communication
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Bacteriophages and Virus–Microbe Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate viruses that infect bacteria and archaea, and their roles in microbial population dynamics and gene movement.
 
@@ -345,7 +381,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 293. Society of Viral Ecology and Environmental Viromes
+### 293 — Society of Microbial Biogeochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Viral Ecology and Environmental Viromes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore viruses in oceans, soils, freshwater, host-associated communities, and other environments.
 
@@ -362,7 +400,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 294. Society of Prions, Viroids and Other Acellular Biological Agents
+### 294 — Society of Microbial Biotechnology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Prions, Viroids and Other Acellular Biological Agents. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain prions, viroids, satellites, and other acellular agents, their biological properties, and classification questions.
 
@@ -379,7 +419,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 295. Society of Microbial Interactions with Plants
+### 295 — Society of Phage Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Interactions with Plants. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study plant-associated bacteria and archaea, rhizosphere communities, endophytes, and microbial contributions to plant ecology.
 
@@ -396,7 +438,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 296. Society of Microbes in Animals and Human-Associated Environments
+### 296 — Society of Fungal-Microbial Interactions
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbes in Animals and Human-Associated Environments. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study microbial communities associated with animals and humans as ecological systems, including variation across habitats and life stages.
 
@@ -413,7 +457,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 297. Society of Antimicrobial Resistance and Microbial Population Change
+### 297 — Society of Microbial Monitoring
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Antimicrobial Resistance and Microbial Population Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain antimicrobial resistance as an evolutionary and ecological process, including surveillance concepts and stewardship principles.
 
@@ -430,7 +476,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 298. Society of Microbial Applications in Food, Agriculture and Industry
+### 298 — Society of Microbial Conservation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Applications in Food, Agriculture and Industry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Survey responsible uses of microbes in food systems, agriculture, biomanufacturing, waste treatment, and environmental technologies.
 
@@ -447,7 +495,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 299. Society of Microbial Methods, Observation and Data Science
+### 299 — Society of Microbial Origins
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Methods, Observation and Data Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote sound interpretation of microscopy, cultivation-independent methods, sequencing, metagenomics, and microbial data.
 
@@ -464,7 +514,9 @@ A microbiome is broader than a list of microbes detected in a sample: its use ca
 
 **Measures of progress:** Traceable taxonomy and data provenance; transparent methods; reproducible analysis; responsible biosafety; clear uncertainty; independent review; and timely correction of errors.
 
-### 300. Society of Microbial Literacy, Biosafety and Research Integrity
+### 300 — Society of Microbial Systems Modelling
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Microbial Literacy, Biosafety and Research Integrity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote accurate public understanding of microbial life, responsible biosafety culture, research integrity, and transparent communication.
 
