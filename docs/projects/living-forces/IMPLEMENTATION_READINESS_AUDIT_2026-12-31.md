@@ -199,3 +199,14 @@ The charter contains seven research divisions, proposed research and education p
 The former supernova-remnant focus is preserved and transferred to Society 049. Nova shells and super-remnants remain an explicit interface, while general remnant science belongs to 049. This prevents confusing nonterminal nova eruptions with terminal supernova explosions or unrelated transient mechanisms.
 
 **Status:** Society 042 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+
+## 19. Superseding Society 043 charter progress
+
+The canonical Society 043 — Planetary Nebulae body has been rewritten to cover the AGB-to-PN transition, envelope ejection, nebular morphology and shaping, central stars, ionization, photoionization, jets, binary interactions, gas/dust/molecular chemistry, abundance analysis, classification, and Galactic/extragalactic populations.
+
+The charter contains seven research divisions, proposed research and education programs, rigorous object-classification and observational/modeling standards, historical contributors, contemporary research candidates, and selected 2024–2026 literature including JWST, ALMA, Gaia, and planetary-nebula review research.
+
+The former white-dwarf focus is preserved and transferred primarily to Society 031. Society 043 retains the nebular envelope and its connection to central-star evolution, with clear interfaces to binary evolution, stellar winds, chemical yields, and stellar populations.
+
+**Status:** Society 043 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
