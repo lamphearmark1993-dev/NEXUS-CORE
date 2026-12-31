@@ -122,12 +122,12 @@
 - **Starting evidence:** UCSB profile of Bildsten; AAS and university profiles/publications for Filippenko.
 
 ### 042 — Society of Novae and Recurrent Novae
-- **Historical legacy:** Cecilia Payne-Gaposchkin (United Kingdom/United States; stellar astrophysics and spectroscopy); Robert Kraft (United States; cataclysmic variables and stellar evolution).
-- **Contemporary candidates:** Sumner Starrfield (United States; theoretical and observational nova research); Jennifer Sokoloski (United States; nova explosions and accretion-powered systems).
-- **Potential contribution:** Thermonuclear runaway, accretion onto white dwarfs, recurrence, ejecta composition, and multiwavelength follow-up.
-- **Scope warning:** The existing detailed charter body is about supernova remnants, not novae.
-- **Starting evidence:** Peer-reviewed nova reviews and current university research profiles to be checked before outreach.
-
+- **Historical and foundational contributors:** Robert P. Kraft (United States; cataclysmic variables and interacting-binary evolution); Cecilia Payne-Gaposchkin (United Kingdom/United States; stellar spectroscopy and astrophysical interpretation); Otto Struve (Russia/United States; stellar spectroscopy and close-binary astrophysics); Fred L. Whipple (United States; historical nova and transient astrophysics); George Herbig (United States; stellar spectroscopy and eruptive phenomena, distinguished from white-dwarf novae).
+- **Contemporary research candidates:** Sumner Starrfield (nova thermonuclear-runaway modeling and nucleosynthesis); Laura Chomiuk (multiwavelength novae, shocks, and transient astrophysics); Ken J. Shen (white-dwarf and thermonuclear-explosion theory); Jennifer L. Sokoloski (novae and accretion-powered systems); G. C. Anupama (nova observations and interacting binaries); Jan-Uwe Ness (X-ray/supersoft-source observations); Michael M. Shara (recurrent novae and nova super-remnants); Robert E. Williams (nova spectroscopy and ejecta abundances).
+- **Potential contribution:** Accreting white dwarfs, thermonuclear runaway, ignition and recurrence, ejecta and shocks, multiwavelength follow-up, nuclear yields, nova populations, historical eruption records, and white-dwarf mass-retention constraints.
+- **Scope boundary:** Society 042 leads nova eruption physics. Society 039 leads binary architecture and mass transfer; 031 general white-dwarf structure; 040 variable-star classification; 041 supernovae and Type Ia terminal outcomes; 049 general remnant physics; 035 and Realm 8 chemical yields/nuclear astrophysics.
+- **Starting evidence:** Chomiuk, Metzger & Shen (2021), [New Insights into Classical Novae](https://doi.org/10.1146/annurev-astro-112420-114502); Starrfield et al. (2024), [O–Ne nova simulations and lithium](https://doi.org/10.3847/1538-4357/ad1836); Shara et al. (2024), [T CrB nova super-remnant](https://doi.org/10.3847/2041-8213/ad991e); Godon et al. (2024), [T Pyx mass-transfer evolution](https://doi.org/10.3847/1538-4357/ad7463); Basu et al. (2025), [LMC recurrent nova 1968-12a UV/X-ray study](https://doi.org/10.3847/1538-4357/ae13e1); Shara et al. (2025), [RS Oph super-remnant](https://doi.org/10.3847/1538-3881/addb44); [NASA nova overview](https://science.nasa.gov/universe/whats-a-nova-inside-the-chaos-of-erupting-and-exploding-stars/).
+- **Selection caution:** Names are research-fit references and possible consultation candidates only. No consent, appointment, review, affiliation, or endorsement is implied. Verify current roles, specific publication relevance, availability, conflicts, and historical attributions before outreach.
 ### 043 — Society of Planetary Nebulae
 - **Historical legacy:** William Herschel (Germany/United Kingdom; named and studied planetary nebulae); Rudolph Minkowski (Germany/United States; nebular classification and spectroscopy).
 - **Contemporary candidates:** Orsola De Marco (Australia; planetary nebulae and binary evolution); Martín A. Guerrero (Spain; planetary nebulae and high-energy observations).
@@ -257,3 +257,8 @@ The selected evidence set includes the 2019 Annual Review synthesis of angular-m
 ## Society 040 — Variable Stars contributor and evidence update
 
 The contributor map now covers the historical distance-scale foundations of variable-star astronomy and contemporary work in TESS-based pulsator discovery, eclipsing/pulsating systems, cataclysmic variables, OGLE long-baseline populations, and ZTF automated classification. The selected evidence set includes 2024–2026 research and survey resources. Names are research-fit candidates only, not confirmed participants or endorsers.
+
+
+## Society 042 — Novae and Recurrent Novae contributor and evidence update
+
+The contributor map now covers historical interacting-binary and spectroscopy foundations and contemporary research in thermonuclear-runaway modeling, multiwavelength nova observations, accretion-powered systems, X-ray evolution, recurrent eruptions, ejecta, and nova super-remnants. Selected evidence includes the 2021 classical-nova review and 2024–2025 primary studies. All listed names remain research-fit candidates or historical references, not confirmed participants or endorsers.
