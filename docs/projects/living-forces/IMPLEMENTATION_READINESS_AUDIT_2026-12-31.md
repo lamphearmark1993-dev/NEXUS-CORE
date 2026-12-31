@@ -1,0 +1,106 @@
+# Implementation Readiness Audit — 2026-12-31
+
+**Project:** The Living Forces Project — 500 Societies of Life  
+**Repository:** NEXUS-CORE / `docs/projects/living-forces/`  
+**Status:** Audit record; no legal, governance, pilot, or operational gate is passed by this document.  
+**Purpose:** Establish the verified repository baseline before further implementation and identify conflicts that must be resolved without silently changing the project taxonomy.
+
+## 1. Executive finding
+
+The repository already contains the major planning artifacts. The next step is not to recreate the master directory or draft another constitution. It is to reconcile the canonical society identities and then progress through the Global Establishment Program's gates in order.
+
+A material naming conflict exists across Societies 451–500:
+
+- The master directory was committed at 2026-12-31 07:50:42 UTC (`cbf61119bcd53eeb5a631a670caa461858a1ac61`).
+- Realm 19's charter pack was committed later at 2026-12-31 08:16:27 UTC (`0497fedc2e5df2c956b88fa23408d1427904c4b8`).
+- Realm 20's charter pack was committed later at 2026-12-31 08:17:09 UTC (`a14608127c71099b42d339307e4423d1dc8966d1`).
+
+A comparison of the numbered society headings found **0 exact title matches out of 25** between the master directory and Realm 19 charter pack, and **0 exact title matches out of 25** between the master directory and Realm 20 charter pack. The numbering ranges match, but the names and subject allocations differ. Recent conversational drafts for 451–500 introduce a further, third set of titles and must not be treated as canonical repository records.
+
+This is a blocking content-integrity issue for the 451–500 segment. Do not silently rename, renumber, delete, or merge any of these records.
+
+## 2. Repository artifacts verified
+
+The following files or artifact groups are present in the current default branch:
+
+| Artifact | Repository path | Audit finding |
+|---|---|---|
+| Complete master directory | `docs/projects/living-forces/500_SOCIETIES_MASTER_DIRECTORY.md` | Present; 500 entries; title conflicts with later Realm 19 and 20 packs |
+| Realm charter packs | `docs/projects/living-forces/REALM_01_...` through `REALM_20_...` | 20 packs present |
+| Draft constitution | `docs/projects/living-forces/CONSTITUTION.md` | Present; expressly not adopted |
+| Governance model | `docs/projects/living-forces/GOVERNANCE.md` | Present; proposed only |
+| Membership standards | `docs/projects/living-forces/MEMBERSHIP.md` | Present; proposed only |
+| Rank and office framework | `docs/projects/living-forces/RANKS.md` | Present; all offices vacant until verified appointments |
+| Founding governance package | `docs/projects/living-forces/FOUNDING_GOVERNANCE_PACKAGE.md` | Present; consultation/legal-review draft |
+| Global Establishment Program v1.0 | `docs/projects/living-forces/GLOBAL_ESTABLISHMENT_PROGRAM.md` | Present; proposed stage-gated program |
+| Five pilot launch charters | `docs/projects/living-forces/FIVE_PILOT_SOCIETY_LAUNCH_CHARTERS.md` | Present; concepts only, not activated |
+| Scientific advisory charter | `docs/projects/living-forces/SCIENTIFIC_ADVISORY_BOARD_CHARTER.md` | Present; no advisors appointed |
+| Founding candidate register and batches 02–04 | `docs/projects/living-forces/FOUNDING_CANDIDATE_REGISTER.md` and `CANDIDATE_REGISTER_BATCH_02.md` through `BATCH_04.md` | Present; research shortlist only; candidates not scored, contacted, appointed, or affiliated |
+| Global contribution registry framework | `docs/projects/living-forces/GLOBAL_CONTRIBUTION_REGISTRY.md` | Present; framework only |
+| Project roadmap | `docs/projects/living-forces/ROADMAP.md` | Present; planning baseline |
+
+## 3. Governance and operational status
+
+The repository's own documents establish these current limitations:
+
+- The project is a proposed educational, scientific, research, discovery, and conservation initiative.
+- No legal entity or jurisdictional filing is verified.
+- The constitution and governance documents are drafts, not adopted instruments.
+- No governing board, council, officer, society lead, advisor, or member appointment is verified.
+- The five pilot societies are proposed; no pilot is selected or activated.
+- No approved budget, funding, bank account, or financial authority is established.
+- No institutional partnership or endorsement is presumed.
+- The production website and operational membership/research systems are not verified.
+- Candidate names in the research registers are unassessed leads, not endorsements, invitations, appointments, or membership records.
+
+The NEXUS-CORE repository also states that it is an architecture and implementation foundation, not a deployed production application. Its project-boundary policy keeps NEXUS and The Living Forces Project distinct. Any shared technical service requires a separate documented purpose, explicit authorization, project-scoped permissions, data minimization, independent audit, and revocation capability.
+
+## 4. Gate assessment
+
+| Gate | Current assessment | Evidence needed to advance |
+|---|---|---|
+| G0 — Baseline | **Partially complete / blocked by roster conflict** | Resolve canonical names and numbering for 451–500; record approved source-of-truth decision; preserve prior versions |
+| G1 — Legal route | **Not passed** | Jurisdiction and entity decision supported by qualified legal/tax advice; name and IP clearance |
+| G2 — Governance | **Not passed** | Reconciled governing documents, legal review, formal adoption by the valid authority, dated resolutions |
+| G3 — Core people | **Not passed** | Transparent selection, qualification checks, consent, conflict disclosures, valid appointments |
+| G4 — Operational readiness | **Not passed** | Approved policies, privacy/security controls, budgets, risk plans, permissions, and responsible leads |
+| G5 — Pilot evaluation | **Not started** | Approved pilot operations and documented outputs, finances, incidents, feedback, and independent review |
+| G6 — Expansion | **Not started** | Evidence from pilots, capacity review, governance approval, and staged expansion decision |
+
+## 5. Required corrective sequence
+
+1. **Canonical taxonomy decision:** Compare the 451–500 entries in the master directory with the later Realm 19 and Realm 20 charter packs. The project owner must designate the intended canonical naming set. Commit timestamps alone are evidence of chronology, not proof of approval.
+2. **Controlled reconciliation:** After the decision, update the superseded file(s), preserve a change map from old number/title to approved number/title, and validate that all 500 numbers appear exactly once.
+3. **Automated integrity checks:** Add a repeatable test that checks 20 realms, 25 societies per realm, sequential identifiers 001–500, unique IDs, exact title agreement between directory and realm packs, and required charter sections.
+4. **Decision log:** Record the canonical taxonomy decision, reviewer, date, rationale, affected files, and commit references.
+5. **G1 legal route:** Only after the baseline is stable, obtain jurisdiction-specific professional advice and document the proposed entity structure, naming/IP checks, and filing decision.
+6. **G2 governance adoption:** Reconcile the constitution, governance, membership, ranks, conflict, finance, privacy, records, and appeals rules; obtain legal review and valid formal adoption before describing them as adopted.
+7. **G3–G6:** Continue the stage gates in the Global Establishment Program. Do not treat a written plan as evidence that a gate has passed.
+
+## 6. Recommended validation rules
+
+The future registry validator should fail if any of the following occur:
+
+- A society number is missing, duplicated, or outside 001–500.
+- A realm has other than 25 assigned societies.
+- A society's title differs between the master directory and its realm charter pack.
+- A society is marked active without a dated approval/activation record.
+- A person is marked as a member, officer, advisor, reviewer, or partner without verified consent and a valid record.
+- A proposed, draft, or unverified item is displayed publicly as established.
+- A cross-project NEXUS integration is enabled without a separate documented authorization and access boundary.
+
+## 7. Decision required before taxonomy edits
+
+**Open owner decision:** Which title set should govern Societies 451–500?
+
+- Option A: retain the master directory titles and revise the Realm 19 and Realm 20 charter packs to match.
+- Option B: adopt the later Realm 19 and Realm 20 charter-pack titles and update the master directory to match.
+- Option C: approve a third reconciled title set, with a complete numbered change map.
+
+No title changes are made by this audit. The default recommendation is to select one canonical set explicitly, then make all repository artifacts agree before further society-level implementation.
+
+## 8. Audit conclusion
+
+The project has a substantial documentary foundation, including all 20 realm packs, a 500-entry directory, proposed governance documents, pilot charters, candidate research registers, and a stage-gated establishment program. The immediate blocker is not a lack of planning documents; it is consistency and formal decision control.
+
+**Current overall status:** Planning baseline substantially documented; G0 requires taxonomy reconciliation; G1–G6 remain unpassed. No legal organization, appointed leadership, membership body, funded program, active pilot, or institutional partnership is established by these repository files.
