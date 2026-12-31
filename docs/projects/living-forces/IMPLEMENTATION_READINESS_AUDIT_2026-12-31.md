@@ -155,3 +155,14 @@ The contributor register now includes foundational mathematical and theoretical 
 The legacy stellar-composition/metallicity focus remains assigned for transfer to Society 045 (population interpretation) and Society 035/Realm 8 (nucleosynthetic yields), rather than being deleted.
 
 **Status:** Society 034 draft rewrite committed; independent scientific review, candidate verification, bibliography and data-release audit, transfer-ledger implementation, and final editorial approval remain open. No operational activation, appointment, partnership, funding, or endorsement is implied. G1–G6 remain unpassed.
+
+
+## 15. Superseding Society 036 charter progress
+
+The canonical Society 036 — Stellar Spectroscopy body has been rewritten as a shared-methods society covering stellar spectral acquisition and reduction, instrument calibration, line formation, radiative transfer, stellar atmospheres, classification, parameter and abundance measurement, radial velocities, time-series line profiles, survey pipelines, machine learning, and reproducibility.
+
+The charter contains seven research divisions, proposed research and education programs, detailed evidence and provenance standards, historical contributors, contemporary candidate researchers, and current SDSS/APOGEE, GALAH, and ESO pipeline starting resources.
+
+The former rotation/angular-momentum focus remains preserved and is assigned to Society 038. Scientific ownership boundaries keep population-level abundance interpretation with Society 045 and nucleosynthetic yield context with Society 035/Realm 8, while specialist societies retain their own applications of spectroscopy.
+
+**Status:** Society 036 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
