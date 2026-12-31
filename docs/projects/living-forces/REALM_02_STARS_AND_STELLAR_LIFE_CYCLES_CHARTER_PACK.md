@@ -263,16 +263,82 @@ These references are a starting set rather than a systematic review. Before exte
 **Collaborates with:** 031, 033–035, 037, 039, 041–042, 049–050, and relevant Realm 1 gravitational-wave and Realm 8 nuclear-matter initiatives.
 ### 033 — Society of Pulsars
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Spectroscopy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Spectroscopy. The former general spectroscopy mandate is superseded for Society 033 and transferred to Society 036 — Stellar Spectroscopy. Pulsar-specific radio, optical, X-ray, and gamma-ray profile analysis remains in 033 as applied methods.
 
-**Mandate:** Study stellar spectra as evidence of temperature, composition, motion, magnetic effects, and physical conditions.  
-**Boundary:** Spectral methods and interpretation; atomic-data research is coordinated with relevant physics and chemistry societies.  
-**Core questions:** How are spectral lines measured and interpreted? How do instrument resolution and calibration affect conclusions? How are abundance estimates validated?  
-**Programs and outputs:** Spectrum literacy curriculum; open-data analysis exercises; calibration and uncertainty checklist.  
-**Expertise:** Observational spectroscopy, atomic physics, instrumentation, statistics, data reduction.  
-**Measures:** Documented calibration; uncertainty propagation; reproducible workflows; proper instrument metadata.  
-**Collaborates with:** 032, 034–035, 038, 046–047.
+**Mandate:** Advance rigorous understanding of pulsars as rotating, magnetized neutron stars whose periodic and transient emissions provide probes of compact-object magnetospheres, dense-matter behavior, binary evolution, relativistic gravity, Galactic populations, and low-frequency gravitational waves.
 
+**Scope and boundaries:**
+- Includes radio, optical, X-ray, and gamma-ray pulsar emission; pulse profiles and polarization; magnetospheric plasma and coherent emission theories; rotational evolution and spin-down; glitches, timing noise, precession, mode changes, and nulling; millisecond pulsars and recycling; binary and double-neutron-star pulsars; pulsar wind and environmental interactions; pulsar search and timing pipelines; precision timing arrays and nanohertz gravitational-wave searches using pulsars.
+- Pulsar-specific timing, emission, and population science are led here. Neutron-star internal structure and the equation of state remain led by 032; magnetar structure and magnetic energy release coordinate with 032; general stellar spectroscopy methods remain with 036; general stellar magnetic-field theory with 037; general binary-star dynamics with 039; transient-event classification with 040 and 049; galaxy-scale gravitational-wave source interpretation coordinates with Realm 1.
+- Fast radio bursts are included only where a clear pulsar/magnetar connection, shared instrument, or pulsar-transient method is being studied. The broader FRB population remains a coordinated time-domain topic rather than being assumed to be identical to pulsars.
+
+**Core research questions:**
+1. What physical processes generate coherent radio emission and high-energy radiation in pulsar magnetospheres, and which observations discriminate among competing models?
+2. How do pulse shape, polarization, frequency evolution, and emission variability relate to magnetic geometry, plasma supply, and viewing angle?
+3. What mechanisms produce glitches, timing noise, nulling, mode changes, and long-term rotational evolution?
+4. How do accretion and binary evolution recycle some neutron stars into millisecond pulsars, and what selection effects shape observed populations?
+5. How can binary and millisecond pulsar timing test general relativity, constrain neutron-star masses, and probe strong-field gravity?
+6. How can long-baseline timing of millisecond-pulsar arrays identify nanohertz gravitational-wave signals while controlling intrinsic pulsar noise, interstellar propagation, clock errors, and Solar System ephemeris uncertainties?
+7. What do pulsar populations in the Galactic field and globular clusters reveal about neutron-star birth, kicks, stellar encounters, and Galactic evolution?
+
+**Research divisions:**
+- **033-A — Magnetospheric Emission and Plasma Physics:** radio and high-energy emission mechanisms, pair production, magnetospheric structure, coherent emission models.
+- **033-B — Pulse Profiles, Polarization and Multiwavelength Observations:** profile morphology, polarization, spectral behavior, phase-resolved observations, instrument cross-calibration.
+- **033-C — Precision Timing and Rotational Dynamics:** timing models, spin-down, glitches, timing noise, precession, mode changes, and long-term stability.
+- **033-D — Millisecond Pulsars and Binary Evolution:** accretion-driven recycling, spider pulsars, binary interactions, globular-cluster populations, and evolutionary pathways.
+- **033-E — Relativistic Tests and Compact Binary Systems:** post-Keplerian parameters, Shapiro delay, orbital decay, strong-field tests, and neutron-star mass measurements.
+- **033-F — Pulsar Timing Arrays and Nanohertz Gravitational Waves:** timing-array methods, common red processes, spatial correlations, noise modeling, Bayesian and frequentist cross-checks, and international data combination.
+- **033-G — Population Surveys, Transients and Public Data:** search algorithms, survey completeness, intermittent pulsars, rotating radio transients, pulsar-associated FRB/magnetar questions, and reproducible public catalogues.
+
+**Proposed research and education programs:**
+- **Pulsar Discovery and History Archive:** a documented account of the 1967 discovery, the work of Jocelyn Bell Burnell and the wider Cambridge team, and subsequent physical interpretation; historical credit must be accurate and contextual.
+- **Pulsar Timing Laboratory:** public, reproducible exercises showing pulse times of arrival, timing residuals, dispersion-measure corrections, binary timing, and uncertainty propagation.
+- **Emission and Magnetosphere Model Exchange:** compare competing emission theories against published radio and high-energy observations without presenting unresolved models as settled.
+- **Glitch and Rotational Dynamics Observatory:** curate published glitch, timing-noise, nulling, and mode-changing data with consistent definitions and provenance.
+- **Binary Pulsar Relativity Program:** educational analysis of orbital decay, Shapiro delay, relativistic precession, and mass inference, with explicit limits and model assumptions.
+- **Millisecond Pulsar Recycling Atlas:** explain accretion-driven spin-up and the range of binary pathways, including globular-cluster formation channels.
+- **Pulsar Timing Array Reproducibility Project:** compare published PTA data releases and analysis methods; document noise models, cross-correlation assumptions, software versions, and alternative signal interpretations.
+- **Pulsar Search and Citizen-Science Education:** develop carefully supervised learning resources using public survey data, with clear distinctions between candidate detections and confirmed pulsars.
+
+**Methods and evidence standards:** Use calibrated radio, optical, X-ray, and gamma-ray observations; pulse time-of-arrival analysis; polarization and profile modeling; dispersion and scattering corrections; binary timing; population synthesis; and PTA statistical inference. Record observatory, backend, frequency coverage, time standards, clock corrections, Solar System ephemeris, dispersion-measure treatment, pulse-template construction, timing-model version, noise assumptions, and data selection. For PTA claims, distinguish a common-spectrum process from evidence for the expected spatial correlation pattern; test robustness to individual pulsars, noise models, priors, and analysis choices. Do not infer a unique gravitational-wave source population from a background signal without additional evidence. Preserve candidate-versus-confirmed distinctions in pulsar searches.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Jocelyn Bell Burnell (Northern Ireland/United Kingdom, living):** discovered the first recognized radio pulsar as a doctoral researcher at Cambridge; her contribution must be prominently and accurately credited.
+- **Antony Hewish (United Kingdom, deceased):** led the Cambridge radio astronomy group and shared the 1974 Nobel Prize in Physics for pioneering work in radio astrophysics, including the role of pulsar discovery; do not erase Bell Burnell's discovery contribution.
+- **Thomas Gold (Austria/United States, deceased):** proposed the rotating neutron-star interpretation of pulsar periodicity.
+- **Franco Pacini (Italy, deceased):** developed influential theoretical ideas connecting rotating magnetized neutron stars with high-energy emission and energy loss.
+- **Donald C. Backer (United States, deceased):** important contributions to millisecond pulsar discovery and precision timing, including early pulsar timing-array concepts.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Ingrid H. Stairs (Canada):** radio pulsar searches and timing, binary evolution, relativistic gravity tests, and pulsar instrumentation. Institutional profile: [University of British Columbia](https://www.astro.ubc.ca/people/stairs/).
+- **Maura A. McLaughlin (United States):** neutron-star observations, pulsar searches, radio transients, and pulsar timing arrays; her institutional profile documents leadership in NANOGrav and the International Pulsar Timing Array. Institutional profile: [West Virginia University](https://physics.wvu.edu/directory/faculty/maura-mclaughlin).
+- **Victoria M. Kaspi (Canada):** observational studies of pulsars, magnetars, radio transients, and high-energy neutron-star behavior. Research profile: [McGill University](https://www.physics.mcgill.ca/~vkaspi/).
+- **Jocelyn Bell Burnell (United Kingdom):** living historical pioneer and potential source for historical consultation on discovery context and scientific credit; do not assume current research availability or willingness to participate.
+- **Matthew Bailes (Australia):** pulsar searches, precision timing, and radio-transient research; verify current institutional role and specific availability before outreach.
+
+These are literature and possible consultation recommendations only. No person is represented as having agreed to participate, reviewed this charter, or endorsed the Living Forces Project. Verify current roles, publications, availability, and conflicts before outreach. Candidate selection should include independent critics and researchers using differing emission and timing models.
+
+**Potential institutional and data connections (not partnerships):** University and national radio observatory archives; CHIME/Pulsar public releases; NANOGrav, European Pulsar Timing Array, Indian Pulsar Timing Array, Parkes Pulsar Timing Array, and International Pulsar Timing Array publications and data releases; NASA high-energy mission archives where applicable; and open pulsar catalogues with documented licences. No institutional or collaboration relationship is implied.
+
+**Selected scientific starting literature:**
+- University of Cambridge, *Journeys of discovery: Jocelyn Bell Burnell and pulsars*: https://www.cam.ac.uk/stories/journeysofdiscovery-pulsars
+- NASA Science, *Pulsars*: https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-pulsars/
+- Agazie et al. (2023), *The NANOGrav 15 yr Data Set: Evidence for a Gravitational-wave Background*, The Astrophysical Journal Letters: https://iopscience.iop.org/article/10.3847/2041-8213/acdac6
+- Agazie et al. (2024), *Comparing Recent Pulsar Timing Array Results on the Nanohertz Stochastic Gravitational-wave Background*, The Astrophysical Journal: https://iopscience.iop.org/article/10.3847/1538-4357/ad36be
+- Agazie et al. (2025), *The NANOGrav 15 yr Data Set: Removing Pulsars One by One from the Pulsar Timing Array*, The Astrophysical Journal: https://iopscience.iop.org/article/10.3847/1538-4357/ad93aa
+- *The NANOGrav 15 yr Data Set: Posterior predictive checks for gravitational-wave detection with pulsar timing arrays* (2025), Physical Review D: https://journals.aps.org/prd/abstract/10.1103/PhysRevD.111.042011
+
+These sources provide an initial evidence map, not a complete review. Before publication, verify bibliographic metadata, current data-release versions, collaboration policies, data licences, and any subsequent corrections.
+
+**Performance measures:**
+- Historical accounts accurately credit discovery, interpretation, and team contributions.
+- Pulsar timing examples are reproducible and document time standards, dispersion corrections, and noise assumptions.
+- Pulsar candidates and confirmed objects are never conflated.
+- PTA educational claims distinguish evidence for a common signal from evidence for a gravitational-wave background and its source.
+- Cross-collaboration comparisons identify differing datasets, cadence, observing frequencies, and analysis assumptions.
+- Annual external review includes pulsar observers, timing specialists, and independent statistical reviewers.
+
+**Collaborates with:** 032, 036–037, 039–041, 049–050, and Realm 1 gravitational-wave research, with 033 retaining leadership over pulsar timing and emission questions.
 ### 034 — Society of Black Hole Astrophysics
 
 > **Legacy blueprint focus (preserved for traceability):** Society of Stellar Composition and Metallicity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
