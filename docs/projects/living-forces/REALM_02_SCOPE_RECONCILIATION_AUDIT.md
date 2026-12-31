@@ -35,7 +35,7 @@ A society can receive more than one disposition where its legacy material is use
 | 028 | Main-Sequence Stars | Main-sequence stellar structure and fusion | A | Retain; define mass, composition, and lifetime scope. |
 | 029 | Red Giant Evolution | Red giant evolution | A | Retain; coordinate nucleosynthesis and planetary-nebula transitions. |
 | 030 | Supergiant Stars | Supergiants; Wolf–Rayet focus appears as legacy at 031 | A/B | Retain canonical body; accept Wolf–Rayet stars as a specialist division where scientifically appropriate, with clear evolutionary caveats. |
-| 031 | White Dwarfs | Wolf–Rayet stars | C/D | Transfer Wolf–Rayet material to 030 as a massive-star specialist topic; rewrite 031 around white-dwarf structure, cooling, atmospheres, composition, debris, and binary evolution. |
+| 031 | White Dwarfs | Wolf–Rayet stars | C — rewrite drafted | Wolf–Rayet material remains assigned for transfer to 030; a canonical white-dwarf charter body has now been drafted with scope boundaries, seven research divisions, programs, evidence standards, contributor recommendations, and initial literature. Independent specialist review remains open. |
 | 032 | Neutron Stars | Stellar atmospheres | C/D | Move general stellar-atmosphere methods to 036 as a shared spectroscopy/modeling division; rewrite 032 around neutron-star structure, dense matter, cooling, magnetic fields, and binaries. |
 | 033 | Pulsars | Stellar spectroscopy | C/D | Transfer spectroscopy methods to 036; rewrite 033 around pulsar emission, timing, populations, glitches, magnetars where appropriate, and relativistic tests. |
 | 034 | Black Hole Astrophysics | Stellar composition and metallicity | C/D | Transfer abundance/metallicity material to 045 and 035 as appropriate; rewrite 034 around black-hole astrophysics, accretion, jets, strong gravity, and stellar-mass versus supermassive distinctions. |
@@ -123,3 +123,21 @@ NASA's public educational overview describes stellar birth from gas and dust, pr
 **Legal formation, staffing, funding, partnerships, and operations:** NOT ESTABLISHED.
 
 No society in Realm 2 should be represented as operational or scientifically validated solely because this audit is complete.
+
+
+## 031 — White Dwarf charter rewrite progress
+
+The canonical Society 031 body in the Realm 2 charter pack has been replaced with a white-dwarf-specific draft. The former Wolf–Rayet mandate was not silently erased: its legacy identity remains visible and the Realm 2 transfer ledger continues to assign that subject to Society 030 — Supergiant Stars.
+
+The replacement defines:
+- white-dwarf structure and degenerate matter;
+- cooling, crystallization, phase separation, and chronology;
+- atmospheres and spectral evolution;
+- magnetic and rotating white dwarfs;
+- binaries, accretion, and mergers;
+- planetary debris and post-main-sequence planetary-system evidence;
+- Gaia-era surveys and population inference.
+
+It also includes seven proposed research divisions, research/education programs, evidence and uncertainty requirements, historic contributors, living researcher candidates, and a selected starting bibliography including a 2026 white-dwarf cooling-sequence model publication.
+
+**Status:** Draft rewrite committed; canonical scope now represented in the charter text. Scientific peer review, citation completeness, transfer-ledger implementation, and final editorial approval remain OPEN. This is not an operational activation or an endorsement by any named researcher.
