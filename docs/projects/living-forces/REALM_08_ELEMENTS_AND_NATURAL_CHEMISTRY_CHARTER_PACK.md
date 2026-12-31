@@ -1,5 +1,7 @@
 # Realm 8 Charter Pack — Elements and Natural Chemistry (176–200)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -45,7 +47,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 ## 5. Individual society charters
 
-### 176. Society of Atomic Structure and Quantum Foundations
+### 176 — Society of Chemical Elements
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Atomic Structure and Quantum Foundations. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study atomic structure, electron configurations, isotopes, and the quantum principles underlying chemical behavior.
 
@@ -62,7 +66,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 177. Society of The Periodic Table and Element Classification
+### 177 — Society of Atomic Structure
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Periodic Table and Element Classification. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore periodic organization, elemental properties, classification, and periodic trends.
 
@@ -79,7 +85,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 178. Society of Element Formation and Nucleosynthesis
+### 178 — Society of Chemical Bonding
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Element Formation and Nucleosynthesis. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study how chemical elements form through primordial, stellar, and explosive astrophysical processes.
 
@@ -96,7 +104,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 179. Society of Isotopes and Nuclear Chemistry
+### 179 — Society of Inorganic Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Isotopes and Nuclear Chemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate isotopes, radioactive decay, nuclear transformations, and their scientific applications.
 
@@ -113,7 +123,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 180. Society of Chemical Bonding and Molecular Structure
+### 180 — Society of Organic Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chemical Bonding and Molecular Structure. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study ionic, covalent, metallic, and other bonding models and molecular geometry.
 
@@ -130,7 +142,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 181. Society of Chemical Thermodynamics and Equilibrium
+### 181 — Society of Physical Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chemical Thermodynamics and Equilibrium. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate energy, entropy, free energy, phase equilibria, and chemical equilibrium.
 
@@ -147,7 +161,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 182. Society of Chemical Kinetics and Reaction Mechanisms
+### 182 — Society of Analytical Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chemical Kinetics and Reaction Mechanisms. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study reaction rates, mechanisms, catalysis, and factors controlling chemical change.
 
@@ -164,7 +180,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 183. Society of Acids, Bases, and Aqueous Chemistry
+### 183 — Society of Electrochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Acids, Bases, and Aqueous Chemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore acid-base theories, pH, buffers, solubility, and aqueous chemical systems.
 
@@ -181,7 +199,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 184. Society of Oxidation, Reduction, and Electrochemistry
+### 184 — Society of Photochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Oxidation, Reduction, and Electrochemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study electron-transfer reactions, redox potentials, batteries, corrosion, and electrochemical systems.
 
@@ -198,7 +218,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 185. Society of Inorganic Compounds and Coordination Chemistry
+### 185 — Society of Atmospheric Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Inorganic Compounds and Coordination Chemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate inorganic compounds, coordination complexes, structure, and reactivity.
 
@@ -215,7 +237,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 186. Society of Organic Molecules and Carbon Chemistry
+### 186 — Society of Geochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Organic Molecules and Carbon Chemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study carbon-based molecular structures, functional groups, reactions, and natural organic compounds.
 
@@ -232,7 +256,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 187. Society of Polymer Chemistry and Natural Macromolecules
+### 187 — Society of Biogeochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Polymer Chemistry and Natural Macromolecules. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore polymer structure, synthesis principles, degradation, biopolymers, and material properties.
 
@@ -249,7 +275,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 188. Society of Chemical Materials and Solid-State Chemistry
+### 188 — Society of Environmental Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chemical Materials and Solid-State Chemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study solids, crystal chemistry, defects, surfaces, and structure-property relationships.
 
@@ -266,7 +294,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 189. Society of Analytical Chemistry and Measurement Science
+### 189 — Society of Natural Polymers
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Analytical Chemistry and Measurement Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Advance chemical measurement, validation, calibration, uncertainty, and quality assurance.
 
@@ -283,7 +313,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 190. Society of Spectroscopy and Molecular Identification
+### 190 — Society of Mineral Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Spectroscopy and Molecular Identification. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study how electromagnetic radiation interacts with matter for chemical identification and analysis.
 
@@ -300,7 +332,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 191. Society of Chromatography and Separation Science
+### 191 — Society of Aqueous Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chromatography and Separation Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate separation methods, retention behavior, purification principles, and analytical applications.
 
@@ -317,7 +351,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 192. Society of Environmental Chemistry and Biogeochemical Interfaces
+### 192 — Society of Chemical Kinetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Environmental Chemistry and Biogeochemical Interfaces. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study chemical processes in air, water, soil, and interconnected environmental compartments.
 
@@ -334,7 +370,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 193. Society of Atmospheric Chemistry and Reactive Trace Species
+### 193 — Society of Thermodynamics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Atmospheric Chemistry and Reactive Trace Species. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate atmospheric composition, chemical transformations, aerosols, and trace species.
 
@@ -351,7 +389,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 194. Society of Water Chemistry and Natural Solutes
+### 194 — Society of Catalysis
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Water Chemistry and Natural Solutes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study dissolved ions, gases, organic matter, mineral-water interactions, and natural water chemistry.
 
@@ -368,7 +408,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 195. Society of Chemical Ecology and Natural Products
+### 195 — Society of Surface Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chemical Ecology and Natural Products. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore chemical signaling, natural products, ecological interactions, and bioactive compounds in nature.
 
@@ -385,7 +427,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 196. Society of Biochemistry and Molecular Life Processes
+### 196 — Society of Isotope Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Biochemistry and Molecular Life Processes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study the chemical foundations of metabolism, enzymes, biomolecules, and cellular processes.
 
@@ -402,7 +446,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 197. Society of Green Chemistry and Safer Chemical Design
+### 197 — Society of Radiochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Green Chemistry and Safer Chemical Design. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote principles that reduce hazards, waste, energy use, and environmental burdens in chemical design.
 
@@ -419,7 +465,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 198. Society of Chemical Toxicology and Exposure Science
+### 198 — Society of Natural Pigments
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chemical Toxicology and Exposure Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study how chemical hazards, exposure pathways, dose, and biological effects are evaluated.
 
@@ -436,7 +484,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 199. Society of Chemical Data, Standards, and Reproducibility
+### 199 — Society of Chemical Origins of Life
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Chemical Data, Standards, and Reproducibility. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Strengthen chemical identifiers, data quality, nomenclature, provenance, and reproducible reporting.
 
@@ -453,7 +503,9 @@ This realm is not a chemical manufacturer, testing laboratory, clinical diagnost
 
 **Measures of progress:** Traceable data; validated methods; reproducible analyses; transparent uncertainty; independent review; safer practices; and visible correction of errors.
 
-### 200. Society of Natural Chemistry Education and Public Understanding
+### 200 — Society of Green and Sustainable Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Natural Chemistry Education and Public Understanding. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Make chemical science understandable, accurate, safe, and accessible across education levels.
 
