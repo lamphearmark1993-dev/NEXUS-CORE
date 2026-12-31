@@ -36,7 +36,7 @@ A society can receive more than one disposition where its legacy material is use
 | 029 | Red Giant Evolution | Red giant evolution | A | Retain; coordinate nucleosynthesis and planetary-nebula transitions. |
 | 030 | Supergiant Stars | Supergiants; Wolf–Rayet focus appears as legacy at 031 | A/B | Retain canonical body; accept Wolf–Rayet stars as a specialist division where scientifically appropriate, with clear evolutionary caveats. |
 | 031 | White Dwarfs | Wolf–Rayet stars | C — rewrite drafted | Wolf–Rayet material remains assigned for transfer to 030; a canonical white-dwarf charter body has now been drafted with scope boundaries, seven research divisions, programs, evidence standards, contributor recommendations, and initial literature. Independent specialist review remains open. |
-| 032 | Neutron Stars | Stellar atmospheres | C/D | Move general stellar-atmosphere methods to 036 as a shared spectroscopy/modeling division; rewrite 032 around neutron-star structure, dense matter, cooling, magnetic fields, and binaries. |
+| 032 | Neutron Stars | Stellar atmospheres | C — rewrite drafted | General stellar-atmosphere methods remain assigned to 036; neutron-star atmosphere physics is retained as an application within 032. A canonical neutron-star charter has been drafted with dense-matter/EOS, crust-core, cooling, magnetar, accretion/binary, multi-messenger, and formation/population divisions. Independent specialist review remains open. |
 | 033 | Pulsars | Stellar spectroscopy | C/D | Transfer spectroscopy methods to 036; rewrite 033 around pulsar emission, timing, populations, glitches, magnetars where appropriate, and relativistic tests. |
 | 034 | Black Hole Astrophysics | Stellar composition and metallicity | C/D | Transfer abundance/metallicity material to 045 and 035 as appropriate; rewrite 034 around black-hole astrophysics, accretion, jets, strong gravity, and stellar-mass versus supermassive distinctions. |
 | 035 | Stellar Nucleosynthesis | Stellar nuclear processes and element production | A | Retain; explicitly distinguish reaction physics, stellar yields, and observed abundance constraints. |
@@ -141,3 +141,12 @@ The replacement defines:
 It also includes seven proposed research divisions, research/education programs, evidence and uncertainty requirements, historic contributors, living researcher candidates, and a selected starting bibliography including a 2026 white-dwarf cooling-sequence model publication.
 
 **Status:** Draft rewrite committed; canonical scope now represented in the charter text. Scientific peer review, citation completeness, transfer-ledger implementation, and final editorial approval remain OPEN. This is not an operational activation or an endorsement by any named researcher.
+
+
+## 032 — Neutron Star charter rewrite progress
+
+The canonical Society 032 body in the Realm 2 charter pack has been replaced with a neutron-star-specific draft. It now covers dense matter and the equation of state; crust and core physics; superfluidity and superconductivity; thermal evolution and neutrino cooling; magnetic neutron stars and magnetars; accretion and binaries; multi-messenger merger constraints; and formation and populations.
+
+The rewrite includes seven proposed research divisions, education and research programs, methods and evidence standards, historical contributors, living researcher candidates, institutional/data-source leads, and a selected 2024–2025 research bibliography. General stellar-atmosphere methods remain assigned to Society 036, while neutron-star atmosphere applications remain within 032.
+
+**Status:** Draft rewrite committed. Scientific peer review, full citation verification, independent review of candidate balance, transfer-ledger implementation, and final editorial approval remain OPEN. Society 032 is not activated or staffed; named candidates have not endorsed the project.
