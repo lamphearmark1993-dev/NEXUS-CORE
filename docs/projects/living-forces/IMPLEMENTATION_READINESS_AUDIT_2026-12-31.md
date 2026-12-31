@@ -177,3 +177,14 @@ The charter contains seven research divisions, proposed research and education p
 The former variable-star focus is preserved and assigned to Society 040. Shared spectroscopic methods remain with 036, stellar magnetism with 037, and general binary dynamics with 039.
 
 **Status:** Society 038 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+
+## 17. Superseding Society 040 charter progress
+
+The canonical Society 040 — Variable Stars body has been rewritten to cover pulsating variables, eclipsing and ellipsoidal variability, eruptive/cataclysmic systems, long-period and irregular variables, flares, activity cycles, time-domain surveys, long-baseline monitoring, citizen-science data, and computational classification.
+
+The charter contains seven research divisions, proposed research and education programs, rigorous time-series provenance and classification standards, historical contributors, contemporary research candidates, and selected 2024–2026 literature and survey resources covering TESS, Gaia, ZTF, OGLE, and AAVSO.
+
+The former merger/interactions focus is preserved and transferred primarily to Society 039, with transient outcomes coordinated across 041–044 and remnant outcomes with 049–050. This preserves the legacy content without allowing it to override the canonical directory title.
+
+**Status:** Society 040 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
