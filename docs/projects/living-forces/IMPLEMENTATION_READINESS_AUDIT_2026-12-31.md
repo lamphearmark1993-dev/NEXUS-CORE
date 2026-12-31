@@ -210,3 +210,13 @@ The charter contains seven research divisions, proposed research and education p
 The former white-dwarf focus is preserved and transferred primarily to Society 031. Society 043 retains the nebular envelope and its connection to central-star evolution, with clear interfaces to binary evolution, stellar winds, chemical yields, and stellar populations.
 
 **Status:** Society 043 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+## 20. Superseding Society 044 charter progress
+
+The canonical Society 044 — Star Clusters body has been rewritten to cover embedded clusters and associations, open clusters, young massive clusters, globular clusters and multiple populations, internal dynamics, cluster dissolution, cluster populations across galaxies, and reproducible catalogues and simulations.
+
+The charter contains seven research divisions, proposed research and education programs, membership and selection-function standards, model-comparison requirements, historical foundations, contemporary research candidates, and selected 2024–2026 research starting points including Gaia-based cluster censuses, cluster-formation simulations, young massive clusters, and globular-cluster phase-space dynamics.
+
+The former neutron-star focus is preserved as legacy material and transferred to Society 032. Society 044 retains a limited interface concerning cluster environments that form, retain, or eject compact objects; it does not own neutron-star structure or pulsar astrophysics.
+
+**Status:** Society 044 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness (including final verification of the 2026 review citation), transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
