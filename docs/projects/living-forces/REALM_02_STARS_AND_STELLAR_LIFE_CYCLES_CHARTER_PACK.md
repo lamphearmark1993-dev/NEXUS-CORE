@@ -166,6 +166,15 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 
 These are recommendations for literature mapping and possible future independent consultation only. No person is represented as having agreed to participate, reviewed this charter, or endorsed the Living Forces Project. Verify current affiliations and availability before outreach.
 
+**Selected scientific starting literature:**
+- Antoine Bédard (2024), *The spectral evolution of white dwarfs: where do we stand?*, an open-access review of atmospheric composition, element transport, and spectral evolution: https://link.springer.com/article/10.1007/s10509-024-04307-5
+- Pier-Emmanuel Tremblay et al. (2024), *The Gaia white dwarf revolution*, a review of Gaia-enabled population studies, parameter inference, and evolved planetary systems: https://www.sciencedirect.com/science/article/pii/S1387647324000125
+- Antoine Bédard, Simon Blouin, and Sihao Cheng (2024), *Buoyant crystals halt the cooling of white dwarf stars*, Nature; a primary study of crystallization-related distillation and cooling delays: https://www.nature.com/articles/s41586-024-07102-y
+- Mukremin Kilic et al. (2025), *The 100 pc White Dwarf Sample in the SDSS Footprint. II*, a spectroscopic sample and analysis of white-dwarf spectral evolution: https://iopscience.iop.org/article/10.3847/1538-4357/ad9bb3/meta
+- Evan B. Bauer et al. (2026), *MIST III: The White Dwarf Cooling Sequence*, updated public model grids and cooling timescales: https://iopscience.iop.org/article/10.3847/1538-4365/ae401e/meta
+
+These references are starting points, not a complete systematic review. The charter's technical claims require continuing specialist review and version-aware citations.
+
 **Potential institutional and data connections (not partnerships):** European Space Agency Gaia archive; NASA/MAST archives where relevant; Sloan Digital Sky Survey; public white-dwarf catalogues and model repositories; research groups at the University of Warwick, University of Montreal, University of British Columbia, and other institutions identified through publication-level review. No institutional relationship is implied.
 
 **Performance measures:**
