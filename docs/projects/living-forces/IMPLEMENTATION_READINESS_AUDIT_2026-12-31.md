@@ -250,3 +250,13 @@ The charter contains seven research divisions, ten proposed research and educati
 The former broad stellar-environment and space-weather focus is narrowed and redistributed. Stellar outflow physics remains in 048; solar-specific wind and heliospheric context coordinates with 046; seismic interior constraints with 047; planetary atmospheric escape and terrestrial effects with Realms 3 and 4. The former stellar-wind and mass-loss content from 047 is consolidated here.
 
 **Status:** Society 048 draft rewrite committed; independent scientific review, candidate verification, bibliography audit, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+## 24. Superseding Society 049 charter progress
+
+The canonical Society 049 — Stellar Remnants body has been rewritten as a comparative and integrative remit across white dwarfs, neutron stars, stellar-origin black holes, and supernova-remnant aftermaths. Detailed class-specific physics remains with specialist Societies 031, 032, and 034; Society 049 coordinates population demographics, formation channels, natal kicks, binary/cluster retention, multi-messenger inference, and post-explosion remnant evolution.
+
+The charter contains seven research divisions, ten proposed research and education programs, detailed selection-function and uncertainty standards, historical foundations, contemporary research candidates, and selected 2024–2026 literature spanning Gaia white-dwarf samples and cooling models, NICER and dense-matter constraints, LVK compact-binary catalogues, cluster compact objects, and SN 1987A observations.
+
+The former Society of Stellar Explosive and Transient Events mandate is preserved as legacy material. Transient discovery and classification transfer to Societies 040–042 and Realm 1 where appropriate; Society 049 retains the post-explosion supernova-remnant phase. Specialist remnant physics is not absorbed from 031–034.
+
+**Status:** Society 049 draft rewrite committed; independent scientific review, candidate verification, bibliography audit, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
