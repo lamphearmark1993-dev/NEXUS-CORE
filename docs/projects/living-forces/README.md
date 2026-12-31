@@ -55,6 +55,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Founding candidate research register](FOUNDING_CANDIDATE_REGISTER.md)
 - [Candidate research register — Batch 02](CANDIDATE_REGISTER_BATCH_02.md)
 - [Candidate research register — Batch 03](CANDIDATE_REGISTER_BATCH_03.md)
+- [Candidate research register — Batch 04: Global representation](CANDIDATE_REGISTER_BATCH_04.md)
 
 ## Non-negotiable principles
 
