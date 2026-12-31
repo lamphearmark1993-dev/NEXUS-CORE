@@ -71,6 +71,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Realm 10 Charter Pack — Genetics and Inheritance (226–250)](REALM_10_GENETICS_AND_INHERITANCE_CHARTER_PACK.md)
 - [Realm 11 Charter Pack — Evolution and Adaptation (251–275)](REALM_11_EVOLUTION_AND_ADAPTATION_CHARTER_PACK.md)
 - [Realm 12 Charter Pack — Microorganisms and Invisible Life (276–300)](REALM_12_MICROORGANISMS_AND_INVISIBLE_LIFE_CHARTER_PACK.md)
+- [Realm 13 Charter Pack — Fungi and Decomposition (301–325)](REALM_13_FUNGI_AND_DECOMPOSITION_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
