@@ -1,0 +1,216 @@
+# Realm 2 — Global Contributors and Intellectual Legacy Register
+## Stars and Stellar Life Cycles — Societies 026–050
+
+**Project:** The Living Forces Project — 500 Societies of Life  
+**Status:** Proposed intellectual-reference register; not appointments, endorsements, memberships, or confirmed collaborations.  
+**Selection standard:** Match documented scientific contributions to the canonical society mandate; include historical pioneers and contemporary researchers; seek geographic and methodological breadth; preserve scientific disagreement and uncertainty.
+
+> **Important scope control:** This register follows the canonical identities in `500_SOCIETIES_MASTER_DIRECTORY.md`. The current Realm 2 charter pack contains multiple legacy-body/title mismatches. For example, canonical Society 031 is White Dwarfs while its detailed body still describes Wolf–Rayet stars; Society 032 is Neutron Stars while its body describes stellar atmospheres; Society 033 is Pulsars while its body describes spectroscopy; Society 034 is Black Hole Astrophysics while its body describes composition/metallicity. Similar displacement continues through much of the pack. This register does not silently validate those bodies. The separate substantive scope audit must reconcile each body before activation.
+
+## How to use this register
+
+- **Historical legacy** identifies deceased pioneers whose published work, discoveries, or methods remain relevant. It does not attribute present-day opinions to them.
+- **Contemporary candidates** are living researchers or practitioners whose publicly documented work appears relevant. Their inclusion is not evidence of consent, availability, current affiliation beyond cited profiles, or endorsement.
+- Names are recommendations for literature review and possible future independent consultation—not an approved governing board.
+- Before outreach, verify current role, contact route, consent, conflicts, and the exact research question. Do not use honorifics or titles as credentials for project governance.
+- Add at least one primary publication or authoritative institutional biography per person during the detailed bibliography pass.
+
+## Society-by-society recommendations
+
+### 026 — Society of Stellar Formation
+- **Historical legacy:** James Jeans (United Kingdom; foundational theoretical work on gravitational instability); Viktor Ambartsumian (Armenia/Soviet scientific tradition; stellar associations and early stellar evolution).
+- **Contemporary candidates:** Lee Hartmann (United States; molecular clouds, star clusters, protostellar accretion); Jennifer Wiseman (United States; NASA astrophysicist studying star-forming regions, molecular-cloud cores, protostars, and outflows).
+- **Potential contribution:** Compare gravitational collapse, turbulence, magnetic fields, feedback, and observational selection across star-forming environments.
+- **Starting evidence:** National Academies astronomy decadal survey profile of Hartmann; NASA Goddard profile of Wiseman.
+
+### 027 — Society of Protostellar Systems
+- **Historical legacy:** Shu Shu (Taiwan/United States; influential theoretical work on star formation and protostellar collapse); Richard Larson (United States; observational and theoretical studies of star formation and protostellar evolution).
+- **Contemporary candidates:** Carsten Dominik (Netherlands; protoplanetary disks and star/planet formation); Jennifer Wiseman (United States; protostars and outflows).
+- **Potential contribution:** Accretion, jets, outflows, circumstellar disks, and the transition from protostellar systems to young stars.
+- **Starting evidence:** University of Amsterdam astronomy expert directory; NASA Goddard profile of Wiseman.
+
+### 028 — Society of Main-Sequence Stars
+- **Historical legacy:** Arthur Eddington (United Kingdom; stellar structure and energy generation); Hans Bethe (Germany/United States; nuclear processes powering stars).
+- **Contemporary candidates:** Earl Patrick Bellinger (United States; stellar structure, evolution, asteroseismology, and MESA development); Constantine Deliyannis (United States; stellar light-element abundances as probes of stellar interiors).
+- **Potential contribution:** Test stellar structure and lifetime models against measured mass, composition, luminosity, and oscillations.
+- **Starting evidence:** Yale profile of Bellinger; Indiana University stellar astrophysics research page.
+
+### 029 — Society of Red Giant Evolution
+- **Historical legacy:** Arthur Eddington (United Kingdom; foundational stellar structure); Martin Schwarzschild (Germany/United States; stellar evolution theory and modeling).
+- **Contemporary candidates:** Earl Patrick Bellinger (United States; stellar evolution and asteroseismology); Conny Aerts (Belgium; asteroseismology and internal stellar structure).
+- **Potential contribution:** Use oscillations, spectroscopy, and population studies to test red-giant interiors, mixing, mass loss, and age estimates.
+- **Starting evidence:** Yale profile of Bellinger; KU Leuven/European asteroseismology research profiles should be checked in the bibliography pass.
+
+### 030 — Society of Supergiant Stars
+- **Historical legacy:** Bengt Strömgren (Denmark; stellar atmospheres and classification foundations); J. P. de Jager (Netherlands; luminous stars and stellar-wind research).
+- **Contemporary candidates:** Philip Massey (United States; massive stars, red supergiants, and Wolf–Rayet populations); Emily Levesque (United States; red supergiants and massive-star evolution).
+- **Potential contribution:** Characterize mass loss, instability, metallicity dependence, and late evolutionary pathways of luminous massive stars.
+- **Starting evidence:** American Astronomical Society Fellows profiles and citations for massive-star researchers.
+
+### 031 — Society of White Dwarfs
+- **Historical legacy:** Subrahmanyan Chandrasekhar (India/United States; white-dwarf mass limit and stellar evolution); Willem Luyten (Netherlands/United States; discovery and cataloguing of large numbers of white dwarfs).
+- **Contemporary candidates:** Pier-Emmanuel Tremblay (France/United Kingdom; white-dwarf atmospheres and evolution); Boris Gänsicke (Germany/United Kingdom; white dwarfs and interacting binary systems).
+- **Potential contribution:** White-dwarf structure, cooling, atmospheric composition, population statistics, and binary evolution.
+- **Scope warning:** The existing detailed charter body is about Wolf–Rayet stars, not white dwarfs. It requires a substantive rewrite or an explicit scope transfer before activation.
+- **Starting evidence:** Chandra Observatory biography of Chandrasekhar; institutional profiles and publications of Tremblay and Gänsicke to be verified in the bibliography pass.
+
+### 032 — Society of Neutron Stars
+- **Historical legacy:** Walter Baade (Germany/United States) and Fritz Zwicky (Switzerland/United States; proposed neutron stars in connection with supernovae); Jocelyn Bell Burnell (Northern Ireland/United Kingdom; discovery of pulsars).
+- **Contemporary candidates:** Anna Watts (Netherlands; neutron-star bursts, starquakes, and dense matter); Deepto Chakrabarty (India/United States; observational high-energy astrophysics and neutron-star physics).
+- **Potential contribution:** Constrain dense matter, magnetic fields, thermal behavior, and neutron-star structure using multiwavelength and timing evidence.
+- **Scope warning:** The existing detailed charter body is about stellar atmospheres, not neutron stars.
+- **Starting evidence:** University of Amsterdam profile of Watts; MIT profile of Chakrabarty; historical discovery literature.
+
+### 033 — Society of Pulsars
+- **Historical legacy:** Jocelyn Bell Burnell (Northern Ireland/United Kingdom; first discovery of radio pulsars); Antony Hewish (United Kingdom; radio astronomy and pulsar discovery).
+- **Contemporary candidates:** Victoria Kaspi (Canada; pulsars, magnetars, and compact objects); Ingrid Stairs (Canada; pulsar timing and tests of gravity).
+- **Potential contribution:** Pulsar timing, population evolution, magnetar connections, precision clocks, and tests of relativistic gravity.
+- **Scope warning:** The existing detailed charter body is about stellar spectroscopy, not pulsars.
+- **Starting evidence:** University and observatory profiles and the published pulsar-timing literature to be assembled in the bibliography pass.
+
+### 034 — Society of Black Hole Astrophysics
+- **Historical legacy:** Karl Schwarzschild (Germany; mathematical solution underlying the non-rotating black-hole spacetime); Stephen Hawking (United Kingdom; black-hole thermodynamics and theoretical physics).
+- **Contemporary candidates:** Ramesh Narayan (India/United States; accretion and high-energy astrophysics); Sera Markoff (Netherlands/United Kingdom; black-hole accretion and jets).
+- **Potential contribution:** Distinguish stellar-mass and supermassive black-hole phenomena; study accretion, jets, strong gravity, and observational inference.
+- **Scope warning:** The existing detailed charter body is about stellar composition and metallicity, not black-hole astrophysics.
+- **Starting evidence:** University and research-institute profiles and peer-reviewed black-hole accretion literature.
+
+### 035 — Society of Stellar Nucleosynthesis
+- **Historical legacy:** Margaret Burbidge, Geoffrey Burbidge, William Fowler, and Fred Hoyle (international research collaboration; foundational synthesis of stellar element-production processes); Maria Goeppert Mayer (Germany/United States; nuclear shell model).
+- **Contemporary candidates:** Maria Lugaro (Hungary/Australia; nuclear astrophysics and stellar nucleosynthesis); Marco Pignatari (Italy/Switzerland; computational nuclear astrophysics).
+- **Potential contribution:** Connect nuclear reaction networks, stellar environments, observed abundance patterns, and uncertainty in reaction rates.
+- **Starting evidence:** Nobel Prize and primary literature on the B2FH framework; current institutional profiles and nuclear-astrophysics publications.
+
+### 036 — Society of Stellar Spectroscopy
+- **Historical legacy:** Joseph von Fraunhofer (Germany; stellar and solar spectral lines); Cecilia Payne-Gaposchkin (United Kingdom/United States; foundational interpretation of stellar spectra and composition).
+- **Contemporary candidates:** Conny Aerts (Belgium; asteroseismology and stellar diagnostics); Earl Patrick Bellinger (United States; stellar inference and data-driven modeling).
+- **Potential contribution:** Spectral classification, abundance inference, line formation, calibration, and uncertainty propagation.
+- **Scope warning:** The existing detailed charter body is about stellar rotation and angular momentum, not spectroscopy.
+- **Starting evidence:** Historical publications; current university profiles and spectroscopy/asteroseismology literature.
+
+### 037 — Society of Stellar Magnetism
+- **Historical legacy:** George Ellery Hale (United States; solar magnetic fields); Hannes Alfvén (Sweden; magnetohydrodynamics and plasma physics).
+- **Contemporary candidates:** Jean-François Donati (France; stellar magnetism and spectropolarimetry); Ofer Cohen (Israel/United States; stellar and solar magnetic environments).
+- **Potential contribution:** Magnetic-field measurement, stellar dynamos, magnetic cycles, and links between magnetism, rotation, and activity.
+- **Starting evidence:** Royal Society/observatory biographies and current institutional research profiles to be added in the source audit.
+
+### 038 — Society of Stellar Rotation
+- **Historical legacy:** George Darwin (United Kingdom; tidal evolution and rotational dynamics); Subrahmanyan Chandrasekhar (India/United States; stellar structure and dynamics).
+- **Contemporary candidates:** James Fuller (United States; stellar interiors, rotation-related processes, binaries, and asteroseismology); Earl Patrick Bellinger (United States; stellar evolution and asteroseismology).
+- **Potential contribution:** Angular-momentum transport, rotation-age relations, internal rotation, and interaction between rotation and magnetic activity.
+- **Scope warning:** The existing detailed charter body is about variable stars, not stellar rotation.
+- **Starting evidence:** Caltech profile of James Fuller; Yale profile of Bellinger.
+
+### 039 — Society of Binary Star Systems
+- **Historical legacy:** William Herschel (Germany/United Kingdom; systematic study of binary stars); Robert Grant Aitken (United States; observational double-star cataloguing).
+- **Contemporary candidates:** Guillermo Torres (United States; precise masses and parameters of eclipsing binaries); James Fuller (United States; binary evolution and stellar interactions).
+- **Potential contribution:** Orbital solutions, stellar masses and radii, mass transfer, multiplicity, and benchmark systems for stellar models.
+- **Starting evidence:** Caltech profile of Fuller; peer-reviewed binary-star catalogues and institutional profiles to be added.
+
+### 040 — Society of Variable Stars
+- **Historical legacy:** Henrietta Swan Leavitt (United States; period-luminosity relation); Ejnar Hertzsprung (Denmark; stellar classification and variable-star research).
+- **Contemporary candidates:** Rainer Klement (Germany; stellar populations and time-domain/stellar research); researchers leading AAVSO and survey-based variable-star programs, selected by documented contributions and current roles.
+- **Potential contribution:** Pulsation, eclipses, eruptions, long-term monitoring, citizen-science validation, and time-domain data quality.
+- **Scope warning:** The existing detailed charter body is about stellar mergers and interactions, not variable stars.
+- **Starting evidence:** AAVSO historical archive and current survey collaboration publications; candidate-specific verification remains required.
+
+### 041 — Society of Supernovae
+- **Historical legacy:** Walter Baade and Fritz Zwicky (Germany/Switzerland/United States; supernova concept and classification); William Fowler (United States; nuclear astrophysics).
+- **Contemporary candidates:** Alex Filippenko (United States; supernova observations and classification); Lars Bildsten (United States; stellar explosions, thermonuclear processes, and transients).
+- **Potential contribution:** Progenitor systems, explosion mechanisms, transient surveys, radiative transfer, and evidence-based classification.
+- **Starting evidence:** UCSB profile of Bildsten; AAS and university profiles/publications for Filippenko.
+
+### 042 — Society of Novae and Recurrent Novae
+- **Historical legacy:** Cecilia Payne-Gaposchkin (United Kingdom/United States; stellar astrophysics and spectroscopy); Robert Kraft (United States; cataclysmic variables and stellar evolution).
+- **Contemporary candidates:** Sumner Starrfield (United States; theoretical and observational nova research); Jennifer Sokoloski (United States; nova explosions and accretion-powered systems).
+- **Potential contribution:** Thermonuclear runaway, accretion onto white dwarfs, recurrence, ejecta composition, and multiwavelength follow-up.
+- **Scope warning:** The existing detailed charter body is about supernova remnants, not novae.
+- **Starting evidence:** Peer-reviewed nova reviews and current university research profiles to be checked before outreach.
+
+### 043 — Society of Planetary Nebulae
+- **Historical legacy:** William Herschel (Germany/United Kingdom; named and studied planetary nebulae); Rudolph Minkowski (Germany/United States; nebular classification and spectroscopy).
+- **Contemporary candidates:** Orsola De Marco (Australia; planetary nebulae and binary evolution); Martín A. Guerrero (Spain; planetary nebulae and high-energy observations).
+- **Potential contribution:** Late-stage stellar mass loss, nebular shaping, central stars, binary interactions, and chemical enrichment.
+- **Scope warning:** The existing detailed charter body is about white dwarfs, not planetary nebulae.
+- **Starting evidence:** Current university/observatory profiles and planetary-nebula review literature to be assembled.
+
+### 044 — Society of Star Clusters
+- **Historical legacy:** Harlow Shapley (United States; globular clusters and Milky Way structure); Henrietta Swan Leavitt (United States; variable stars used in cluster and distance studies).
+- **Contemporary candidates:** Nate Bastian (United Kingdom; star-cluster formation and evolution); Charles Lada (United States; star formation and embedded clusters).
+- **Potential contribution:** Cluster formation, dynamics, age distributions, stellar populations, and environmental effects.
+- **Scope warning:** The existing detailed charter body is about neutron stars, not star clusters.
+- **Starting evidence:** American Astronomical Society Fellows directory; National Academies astronomy decadal survey.
+
+### 045 — Society of Stellar Populations
+- **Historical legacy:** Walter Baade (Germany/United States; stellar populations); Jan Oort (Netherlands; stellar dynamics and Galactic structure).
+- **Contemporary candidates:** Sally Oey (United States; massive stars and stellar populations); Nate Bastian (United Kingdom; star-cluster populations and evolution).
+- **Potential contribution:** Population synthesis, age and metallicity distributions, selection functions, and reconstruction of stellar histories.
+- **Scope warning:** The existing detailed charter body is about stellar-origin black holes, not stellar populations.
+- **Starting evidence:** AAS Fellows directory and current institutional profiles.
+
+### 046 — Society of Solar Physics
+- **Historical legacy:** George Ellery Hale (United States; solar magnetic fields and observatory instrumentation); Eugene Parker (United States; solar wind and heliophysics).
+- **Contemporary candidates:** Sarah Gibson (United States; solar coronal magnetic structure); Holly Gilbert (United States; solar physics and heliophysics leadership/research).
+- **Potential contribution:** Solar interior and atmosphere, magnetic activity, flares, coronal mass ejections, and safe public solar-science education.
+- **Starting evidence:** NASA/NSF solar-science institutional biographies and current research publications.
+
+### 047 — Society of Helioseismology
+- **Historical legacy:** Robert Leighton (United States; solar oscillations and observational solar physics); Roger Ulrich (United States; theoretical foundations and interpretation of helioseismology).
+- **Contemporary candidates:** Laurent Gizon (Germany/France; helioseismology and solar interior); Yvonne Elsworth (United Kingdom; helioseismology and stellar/solar oscillations).
+- **Potential contribution:** Infer internal solar structure and dynamics from oscillations; quantify inversion limits and instrument systematics.
+- **Scope warning:** The existing detailed charter body is about stellar winds and mass loss, not helioseismology.
+- **Starting evidence:** Max Planck Institute for Solar System Research and university helioseismology profiles to be checked in the bibliography pass.
+
+### 048 — Society of Stellar Winds
+- **Historical legacy:** Eugene Parker (United States; solar-wind theory); James Castor, Richard Abbott, and Richard Klein (United States; radiatively driven stellar-wind theory).
+- **Contemporary candidates:** Stan Owocki (United States; massive-star winds and radiation hydrodynamics); Asif ud-Doula (United States; magnetic massive-star winds).
+- **Potential contribution:** Wind-driving mechanisms, mass-loss rates, magnetic confinement, and stellar-environment feedback.
+- **Starting evidence:** Peer-reviewed stellar-wind literature and current institutional profiles to be added during source audit.
+
+### 049 — Society of Stellar Remnants
+- **Historical legacy:** Subrahmanyan Chandrasekhar (India/United States; compact stellar remnants); Jocelyn Bell Burnell (Northern Ireland/United Kingdom; pulsars as neutron-star evidence).
+- **Contemporary candidates:** Pier-Emmanuel Tremblay (France/United Kingdom; white dwarfs); Anna Watts (Netherlands; neutron stars and dense matter).
+- **Potential contribution:** Compare white dwarfs, neutron stars, and stellar-origin black holes without collapsing distinct physical classes into one category.
+- **Scope warning:** The existing detailed charter body is about explosive and transient events, not the full canonical stellar-remnant scope.
+- **Starting evidence:** Chandra Observatory biography; University of Amsterdam profile of Watts; current white-dwarf research profiles.
+
+### 050 — Society of Stellar Evolution Modelling
+- **Historical legacy:** Arthur Eddington (United Kingdom; stellar structure); Henyey, Forbes, and other early computational stellar-evolution model developers (United States; numerical methods for stellar evolution).
+- **Contemporary candidates:** Bill Paxton (United States; lead developer associated with the MESA stellar-evolution code); Earl Patrick Bellinger (United States; MESA development, stellar inference, and machine learning).
+- **Potential contribution:** Reproducible stellar-evolution calculations, code verification, uncertainty propagation, and transparent comparison between model grids and observations.
+- **Scope warning:** The existing detailed charter body is about stellar populations and Galactic archaeology, not stellar-evolution modelling.
+- **Starting evidence:** UCSB profile of Lars Bildsten describing MESA's development; Yale profile of Bellinger; MESA project documentation.
+
+## Cross-realm and global balance recommendations
+
+1. Include researchers from Africa, Asia, Europe, Latin America, the Middle East, Oceania, and North America as the source review expands. Nationality or birthplace alone is not a substitute for documented expertise.
+2. Include instrument builders, data archivists, software developers, observatory staff, and collaborative survey teams—not only highly visible principal investigators.
+3. For every major claim, include at least one primary research paper and, where possible, an independent review or authoritative data source.
+4. Preserve competing interpretations, particularly in stellar evolution, mass loss, compact-object equations of state, and transient classification.
+5. Use open datasets and reproducible computational methods where licences permit.
+6. Do not rank people by fame. Select them by fit to a defined research question and quality of evidence.
+7. Do not contact a person's institution or publish personal contact details without a legitimate, consent-based outreach plan.
+
+## Initial authoritative source directory
+
+- NASA Goddard — Jennifer J. Wiseman, research biography: https://science.gsfc.nasa.gov/sci/bio/jennifer.j.wiseman
+- National Academies — *Pathways to Discovery in Astronomy and Astrophysics for the 2020s*, panel biographies and research context: https://www.nationalacademies.org/read/26141/chapter/27
+- University of Amsterdam — Astronomy experts, including star/planet formation, neutron stars, and high-energy astrophysics: https://www.uva.nl/en/press-office/uva-experts/physics-and-astronomy
+- Yale University — Earl Patrick Bellinger, stellar astrophysics: https://earlbellinger.com/
+- Indiana University — Stellar astrophysics research and researchers: https://astro.indiana.edu/research/research-areas/stellar-astrophysics.html
+- UCSB — Lars Bildsten, stellar astrophysics and MESA: https://astro.physics.ucsb.edu/people/bildsten/
+- Caltech — James Fuller, theoretical astrophysics: https://www.pma.caltech.edu/people/james-fuller
+- MIT — Deepto Chakrabarty, neutron stars and high-energy astrophysics: https://physics.mit.edu/faculty/deepto-chakrabarty/
+- Stony Brook University — James Lattimer, neutron-star structure and equation of state: https://www.astro.sunysb.edu/astro/research.html
+- American Astronomical Society — Fellows and documented contributions: https://aas.org/aas-fellows
+- NASA — Star clusters, formation, and protostellar context: https://science.nasa.gov/universe/stars/star-clusters-inside-the-universes-stellar-collections/
+- Chandra X-ray Observatory — Subrahmanyan Chandrasekhar biography and stellar-structure contributions: https://www.chandra.harvard.edu/about/chandra.html
+- National Science Foundation — Chandrasekhar National Medal of Science profile: https://www.nsf.gov/honorary-awards/national-medal-science/recipients/subrahmanyan-chandrasekhar
+
+## Verification status and next gate
+
+- Initial candidate slates prepared for all 25 canonical Realm 2 societies.
+- The list is a research shortlist, not a fully verified directory of 100 biographies.
+- Several entries require a stronger primary institutional source before publication as final recommendations.
+- Current status, affiliations, and contact routes must be rechecked immediately before any outreach.
+- The next work package is the Realm 2 charter-body scope audit, society by society, followed by a source-verification pass on every named contributor.
