@@ -144,11 +144,12 @@
 - **Starting evidence:** Swiggum et al. (2024), Nature, DOI 10.1038/s41586-024-07496-9; Reina-Campos et al. (2025), ApJ, DOI 10.3847/1538-4357/ad909f; Li et al. (2025), AJ, DOI 10.3847/1538-3881/ae0cb6; Laverde-Villarreal et al. (2025), ApJ, DOI 10.3847/1538-4357/ade9b5; Gaia DR3 and ESA Gaia archive.
 
 ### 045 — Society of Stellar Populations
-- **Historical legacy:** Walter Baade (Germany/United States; stellar populations); Jan Oort (Netherlands; stellar dynamics and Galactic structure).
-- **Contemporary candidates:** Sally Oey (United States; massive stars and stellar populations); Nate Bastian (United Kingdom; star-cluster populations and evolution).
-- **Potential contribution:** Population synthesis, age and metallicity distributions, selection functions, and reconstruction of stellar histories.
-- **Scope warning:** The existing detailed charter body is about stellar-origin black holes, not stellar populations.
-- **Starting evidence:** AAS Fellows directory and current institutional profiles.
+- **Historical foundations:** Walter Baade (stellar populations and galaxy structure); Jan Oort (Galactic dynamics and structure); Olin Eggen (stellar kinematics and moving groups); Kenneth Freeman (Galactic structure); Allan Sandage (stellar evolution and populations); Beatrice Tinsley (galaxy evolution and stellar population synthesis).
+- **Contemporary research candidates:** Amina Helmi (Galactic archaeology and accreted populations); Joss Bland-Hawthorn (Galactic archaeology and survey science); Kathryn Johnston (Galactic dynamics and halo assembly); Melissa Ness (chemical tagging and Galactic populations); Diane Feuillet (stellar ages and Galactic archaeology); Gail Zasowski (APOGEE and Milky Way populations); Charlie Conroy (stellar population synthesis); Maria Bergemann (stellar abundances); Hans-Walter Rix (Galactic structure and survey inference); Sarah Martell (stellar abundances and Galactic archaeology); Emma Fernández-Alvar (resolved stellar populations).
+- **Potential contribution:** Population synthesis, stellar age and abundance distributions, Galactic assembly, chemical tagging, resolved and integrated-light histories, IMF constraints, selection functions, and reproducible cross-survey inference.
+- **Verification requirements:** Confirm current institutional profiles, recent research fit, and bibliographic details before outreach. Candidate inclusion is not appointment, invitation, consent, affiliation, or endorsement.
+- **Legacy transfer:** The former Society 045 stellar-origin black-hole charter is assigned to Society 034. Society 045 may use black-hole demographics as a population constraint in collaboration, but does not own black-hole physics.
+- **Starting evidence:** Pinsonneault et al. (2025), ApJS, DOI 10.3847/1538-4365/ad9fef; Huang et al. (2024), ApJ, DOI 10.3847/1538-4357/ad6b94; Gountanis et al. (2025), ApJ, DOI 10.3847/1538-4357/adc4e6; Tan et al. (2026), ApJ, DOI 10.3847/1538-4357/aea6dc; Garling et al. (2026), ApJ, DOI 10.3847/1538-4357/ae84be; Gaia, APOGEE, GALAH, LAMOST, WEAVE, and 4MOST public resources.
 
 ### 046 — Society of Solar Physics
 - **Historical legacy:** George Ellery Hale (United States; solar magnetic fields and observatory instrumentation); Eugene Parker (United States; solar wind and heliophysics).
