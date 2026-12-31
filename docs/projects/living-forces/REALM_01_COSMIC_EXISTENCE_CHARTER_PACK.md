@@ -5,6 +5,7 @@
 **Project:** The Living Forces Project — 500 Societies of Life  
 **Realm:** 1 of 20 — Cosmic Existence  
 **Society range:** 001–025  
+**Global contributor register:** [Realm 1 — historical and contemporary contributor recommendations](GLOBAL_CONTRIBUTORS_REALM_01_COSMIC_EXISTENCE.md). These are research recommendations only, not appointments or endorsements.  
 **Status:** Proposed institutional blueprints for consultation. None of these societies is represented as incorporated, staffed, funded, accredited, or operational. No officer, member, fellow, or research partner is appointed by this document.
 
 ## 1. Realm charter
