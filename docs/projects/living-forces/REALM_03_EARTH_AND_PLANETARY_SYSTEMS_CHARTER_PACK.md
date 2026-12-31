@@ -1,5 +1,7 @@
 # Realm 3 Charter Pack — Earth and Planetary Systems (Societies 051–075)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **Project:** The Living Forces Project — 500 Societies of Life  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -81,7 +83,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Data sources traceable; comparative claims qualified by observation limits.  
 **Collaborates with:** 054–059, 063, 071, Realm 7.
 
-### 053 — Society of Giant Planets
+### 053 — Society of Gas Giant Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Giant Planets. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate gas and ice giant planets, their interiors, atmospheres, rings, moons, and formation histories.  
 **Boundary:** Giant-planet systems; detailed atmospheric dynamics coordinate with Realm 4.  
 **Core questions:** What do gravity and magnetic measurements reveal about interiors? How do giant planets form and migrate? How do their moons and rings evolve?  
@@ -90,7 +95,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Inferences distinguished from direct measurements; model limitations stated.  
 **Collaborates with:** 055, 057–058, 061–062, 071.
 
-### 054 — Society of Mercury and Inner Rocky Worlds
+### 054 — Society of Ice Giant Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mercury and Inner Rocky Worlds. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study Mercury and comparative inner rocky-planet conditions, including surface composition, impact history, and internal structure.  
 **Boundary:** Mercury-focused planetary science; Venus and Mars have dedicated societies.  
 **Core questions:** How did Mercury develop its unusual interior proportions? What do its surface and magnetic field reveal?  
@@ -99,7 +107,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Mission data cited; instrument resolution and coverage explained.  
 **Collaborates with:** 052, 059, 063, 064, Realm 7.
 
-### 055 — Society of Venus
+### 055 — Society of Exoplanet Characterization
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Venus. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study Venus's geology, atmosphere, climate history, interior, and evolution as a terrestrial planet.  
 **Boundary:** Planetary context and comparative evolution; detailed atmospheric dynamics coordinate with Realm 4.  
 **Core questions:** How did Venus reach its present surface conditions? What can be inferred about past water and climate? What processes shape its surface?  
@@ -108,7 +119,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Historical reconstructions labeled as hypotheses or model results; evidence gaps disclosed.  
 **Collaborates with:** 052, 056, 064, 071, Realm 4.
 
-### 056 — Society of Mars
+### 056 — Society of Exoplanet Atmospheres
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study Mars's geology, climate history, surface environments, interior, and exploration evidence.  
 **Boundary:** Planetary science of Mars; water-cycle details coordinate with Realm 5 and potential biological evidence with relevant life-science realms.  
 **Core questions:** What does the geological record reveal about ancient environments? How has Mars lost or redistributed volatiles? What can current samples and remote sensing establish?  
@@ -117,7 +131,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Sample provenance preserved; life claims evidence-graded; mission data and uncertainty cited.  
 **Collaborates with:** 052, 055, 063, 065, 072, Realms 5 and 7.
 
-### 057 — Society of Dwarf Planets and Trans-Neptunian Worlds
+### 057 — Society of Planetary Interiors
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Dwarf Planets and Trans-Neptunian Worlds. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study dwarf planets and distant planetary bodies, including their surfaces, interiors, volatiles, and orbital populations.  
 **Boundary:** Dwarf planets and trans-Neptunian objects; small-body population dynamics coordinate with 066.  
 **Core questions:** What do surface materials reveal about formation and migration? How do distant worlds retain and transport volatiles?  
@@ -126,7 +143,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Classification standards cited; observation limits and model assumptions stated.  
 **Collaborates with:** 053, 058, 066, 071.
 
-### 058 — Society of Planetary Moons
+### 058 — Society of Planetary Magnetospheres
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Moons. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study natural satellites, their formation, interiors, surfaces, orbital evolution, and interactions with parent planets.  
 **Boundary:** Moons as planetary bodies; ocean-world and ring topics coordinate with 061–062.  
 **Core questions:** How do moons form and evolve? What drives internal heating? What observations constrain subsurface structure?  
@@ -135,7 +155,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Inferences about subsurface oceans or interiors qualified by evidence; mission provenance documented.  
 **Collaborates with:** 053, 057, 061–063, 072.
 
-### 059 — Society of Planetary Surfaces and Impact Cratering
+### 059 — Society of Planetary Surfaces
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Surfaces and Impact Cratering. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study planetary surface processes and impact craters as records of geological history and external bombardment.  
 **Boundary:** Comparative surface morphology and impacts; detailed mineralogy coordinates with Realm 7.  
 **Core questions:** How are crater ages estimated? How do volcanism, erosion, tectonics, and impacts modify surfaces?  
@@ -144,7 +167,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Mapping methods reproducible; dating assumptions and resolution limits explicit.  
 **Collaborates with:** 052, 054–057, 063–065, Realm 7.
 
-### 060 — Society of Protoplanetary Disks and Planetary Architectures
+### 060 — Society of Impact Cratering
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Protoplanetary Disks and Planetary Architectures. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Examine the disks and system architectures in which planets form, including orbital spacing, migration, resonances, and diversity of planetary systems.  
 **Boundary:** Planetary system structure; star formation and stellar evolution coordinate with Realm 2.  
 **Core questions:** How do disk conditions shape planetary architectures? How do migration and dynamical interactions reorganize systems?  
@@ -153,7 +179,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Simulation assumptions disclosed; comparisons use well-characterized observations.  
 **Collaborates with:** 051, 061, 067–071, Realm 2.
 
-### 061 — Society of Planetary Rings
+### 061 — Society of Lunar Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Rings. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study ring systems, their particles, dynamics, structure, origin, and evolution around planets and small bodies.  
 **Boundary:** Ring systems; moon interactions coordinate with 058 and planetary atmospheres with 053.  
 **Core questions:** How do particles collide and aggregate? What shapes ring gaps and waves? What can ring structure reveal about moons and planetary gravity?  
@@ -162,7 +191,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Image processing disclosed; physical interpretations distinguished from visual description.  
 **Collaborates with:** 053, 058, 060, 062.
 
-### 062 — Society of Ocean Worlds and Subsurface Environments
+### 062 — Society of Mars Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ocean Worlds and Subsurface Environments. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate worlds where evidence or models suggest subsurface liquid layers or other potentially water-rich internal environments.  
 **Boundary:** Planetary geophysics and ocean-world assessment; water chemistry and terrestrial hydrology coordinate with Realm 5.  
 **Core questions:** What evidence supports subsurface liquids? How do tides and internal heat affect them? What measurements could test hypotheses?  
@@ -171,7 +203,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Candidate environments not described as confirmed habitats; contamination safeguards reviewed.  
 **Collaborates with:** 058, 061, 063, 072, Realm 5.
 
-### 063 — Society of Planetary Interiors and Geophysics
+### 063 — Society of Venus Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Interiors and Geophysics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study the internal structure, heat flow, differentiation, seismicity, and geophysical properties of planets and moons.  
 **Boundary:** Comparative planetary interiors; mineral and rock science coordinates with Realm 7.  
 **Core questions:** How are interior layers inferred? What drives planetary heat loss? How do seismic, gravity, and magnetic data constrain internal models?  
@@ -180,7 +215,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Non-unique solutions and assumptions explained; independent data constraints compared.  
 **Collaborates with:** 052, 054–059, 062, 064.
 
-### 064 — Society of Planetary Tectonics and Volcanism
+### 064 — Society of Mercury Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Tectonics and Volcanism. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Examine tectonic and volcanic processes across planetary bodies and their influence on surfaces, interiors, and atmosphere evolution.  
 **Boundary:** Comparative tectonics and volcanism; detailed terrestrial geology coordinates with Realm 7.  
 **Core questions:** Why do tectonic regimes differ between worlds? What evidence identifies past or present volcanism? How does internal heat drive resurfacing?  
@@ -189,7 +227,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Landform interpretations reviewed; temporal claims appropriately qualified.  
 **Collaborates with:** 052, 054–056, 063, 065, Realm 7.
 
-### 065 — Society of Planetary Climate Histories
+### 065 — Society of Dwarf Planets
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Climate Histories. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study long-term climate evolution on planets and moons, including feedbacks among atmosphere, surface, interior, and orbital conditions.  
 **Boundary:** Comparative planetary climate history; detailed weather and atmospheric physics coordinate with Realm 4.  
 **Core questions:** What causes climate transitions? How are ancient atmospheres reconstructed? What are the limits of paleoclimate analogies?  
@@ -198,7 +239,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Model assumptions and boundary conditions documented; competing reconstructions presented fairly.  
 **Collaborates with:** 055–056, 063–064, 071, Realm 4.
 
-### 066 — Society of Asteroids and Small Solar System Bodies
+### 066 — Society of Asteroids
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Asteroids and Small Solar System Bodies. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study asteroids and other small bodies as records of planetary formation, dynamical evolution, and material diversity.  
 **Boundary:** Small-body composition and populations; cometary activity has dedicated coordination with 067.  
 **Core questions:** What do small bodies reveal about early solar-system materials? How do collisions and resonances shape populations?  
@@ -207,7 +251,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Taxonomy and orbital uncertainty stated; sample provenance respected.  
 **Collaborates with:** 057, 067–068, 073, 075.
 
-### 067 — Society of Comets and Icy Bodies
+### 067 — Society of Comets
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Comets and Icy Bodies. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate comets and icy small bodies, including their activity, composition, structure, and orbital evolution.  
 **Boundary:** Cometary and icy-body science; broader volatile chemistry coordinates with Realm 8 and water science with Realm 5.  
 **Core questions:** How do cometary nuclei release gas and dust? What can composition reveal about formation? How do solar heating and rotation drive activity?  
@@ -216,7 +263,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Activity observations timestamped and sourced; compositional inference limitations stated.  
 **Collaborates with:** 066, 068, 073, 075, Realms 5 and 8.
 
-### 068 — Society of Meteoroids, Meteors, and Meteorites
+### 068 — Society of Kuiper Belt Objects
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Meteoroids, Meteors, and Meteorites. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study small solid bodies in space, their atmospheric luminous phenomena, and recovered meteorites as physical samples.  
 **Boundary:** Meteoroid populations, meteor observations, and meteorite evidence; atmospheric entry physics coordinates with Realm 4 and mineral detail with Realm 7.  
 **Core questions:** What can meteorite composition reveal? How are meteor trajectories reconstructed? How do parent bodies relate to asteroid populations?  
@@ -225,7 +275,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Sample chain-of-custody and classification cited; witnessed reports distinguished from recovered samples.  
 **Collaborates with:** 066–067, 073–075, Realms 4 and 7.
 
-### 069 — Society of Orbital Mechanics and Celestial Dynamics
+### 069 — Society of Planetary Rings
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Orbital Mechanics and Celestial Dynamics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study the motion and gravitational interactions of planets, moons, and small bodies, including stability, resonances, and orbital evolution.  
 **Boundary:** Planetary-system dynamics; stellar binary dynamics coordinate with Realm 2.  
 **Core questions:** How do resonances shape systems? What defines long-term orbital stability? How do perturbations affect impact and migration pathways?  
@@ -234,7 +287,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Numerical methods and initial conditions disclosed; validation and sensitivity tests documented.  
 **Collaborates with:** 058, 060–061, 066–067, 070–071.
 
-### 070 — Society of Planetary Magnetospheres
+### 070 — Society of Planetary Habitability
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Magnetospheres. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study magnetic fields and plasma environments around planets and moons, including solar-wind interactions and induced magnetospheres.  
 **Boundary:** Planetary magnetic environments; stellar drivers coordinate with Realm 2 and terrestrial space-weather impacts with Realm 4.  
 **Core questions:** How are magnetospheres generated and shaped? How do charged particles interact with atmospheres and surfaces?  
@@ -243,7 +299,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Instrument and coordinate conventions documented; model and measurement distinguished.  
 **Collaborates with:** 053, 056, 071–072, Realm 2 and Realm 4.
 
-### 071 — Society of Exoplanetary Systems
+### 071 — Society of Comparative Planetology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Exoplanetary Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study planets beyond the Solar System, their detection, orbital architectures, physical properties, and population diversity.  
 **Boundary:** Planetary properties and system architectures; host-star physics coordinates with Realm 2.  
 **Core questions:** How do detection methods bias known populations? How are masses, radii, and orbits inferred? What can population statistics establish?  
@@ -252,7 +311,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Candidate and confirmed status clear; selection effects and measurement uncertainties reported.  
 **Collaborates with:** 051, 060, 065, 069, 072, Realm 2.
 
-### 072 — Society of Planetary Habitability and Astrobiological Environments
+### 072 — Society of Planetary Geodesy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Habitability and Astrobiological Environments. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Evaluate planetary and moon environments for conditions relevant to life, while maintaining a strict distinction between habitability potential and evidence of life.  
 **Boundary:** Environmental habitability assessment; biology and biosignature interpretation coordinate with relevant biological realms and appropriate scientific specialists.  
 **Core questions:** Which environmental factors matter for habitability? How can false positives and false negatives be evaluated? What measurements would strengthen or weaken a claim?  
@@ -261,7 +323,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** No life claim without robust evidence; alternative explanations and detection limits addressed.  
 **Collaborates with:** 056, 058, 062, 065, 071, biological realms.
 
-### 073 — Society of Planetary Exploration and Mission Science
+### 073 — Society of Space Weathering
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Exploration and Mission Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Support public understanding and responsible interpretation of robotic and human planetary exploration missions and their scientific data.  
 **Boundary:** Mission science literacy and public data interpretation; engineering development remains with the responsible agencies and institutions.  
 **Core questions:** How do mission objectives shape observations? How are instruments calibrated? How can mission results be communicated accurately?  
@@ -270,7 +335,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Mission sources cited; no implied agency affiliation; archive and licence terms respected.  
 **Collaborates with:** All Realm 3 societies and relevant mission data providers.
 
-### 074 — Society of Planetary Protection and Responsible Exploration
+### 074 — Society of Planetary Mission Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Protection and Responsible Exploration. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Promote understanding of planetary protection, contamination control, sample integrity, and responsible exploration practices.  
 **Boundary:** Educational and policy literacy; formal mission requirements and approvals remain with competent authorities and responsible organizations.  
 **Core questions:** How can Earth organisms contaminate other worlds or returned samples? What safeguards apply to different mission types? How should uncertainty and risk be communicated?  
@@ -279,7 +347,10 @@ All technical claims must be linked to traceable observations, primary publicati
 **Measures:** Guidance reviewed against current authoritative standards; clear disclaimer that the project cannot authorize missions or sample handling.  
 **Collaborates with:** 072–073, biological realms, relevant space agencies and planetary-protection bodies.
 
-### 075 — Society of Comparative Planetology and World Systems
+### 075 — Society of Earth System Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Comparative Planetology and World Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Integrate evidence across planetary bodies to understand why worlds differ and how common physical processes produce diverse outcomes.  
 **Boundary:** Cross-world synthesis; detailed subject-specific work remains with the relevant societies and realms.  
 **Core questions:** Which processes are universal and which depend on local conditions? How can comparative methods avoid false analogies? What can Earth teach about other worlds, and vice versa?  
