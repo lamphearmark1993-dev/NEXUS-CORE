@@ -42,7 +42,7 @@ A society can receive more than one disposition where its legacy material is use
 | 035 | Stellar Nucleosynthesis | Stellar nuclear processes and element production | A | Retain; explicitly distinguish reaction physics, stellar yields, and observed abundance constraints. |
 | 036 | Stellar Spectroscopy | Stellar rotation and angular momentum | C — rewrite drafted | Rotation and angular-momentum theory remain assigned for transfer to 038. A canonical shared-methods charter draft now covers stellar spectral acquisition, reduction, calibration, line formation, atmosphere/radiative-transfer models, classification, parameter and abundance inference, radial velocities, survey pipelines, and reproducibility. Specialist applications remain with their owning societies. Independent review remains open. |
 | 037 | Stellar Magnetism | Stellar magnetic fields | A/B | Retain; normalize legacy wording as a synonymous earlier label and define dynamo, field measurement, and magnetic activity boundaries. |
-| 038 | Stellar Rotation | Variable stars | C/D | Transfer variability/time-domain classification to 040; rewrite 038 around rotation measurements, angular-momentum evolution, internal transport, and rotation/activity coupling. |
+| 038 | Stellar Rotation | Variable stars | C — rewrite drafted | Variable-star classification and time-domain program material remain assigned for transfer to 040. A canonical rotation charter draft now covers initial rotation, internal angular-momentum transport, rotational mixing, magnetic braking, asteroseismic constraints, and rotation in massive/evolved/interacting stars. Independent specialist review remains open. |
 | 039 | Binary Star Systems | Binary and multiple star systems | A | Retain; define orbital dynamics, mass exchange, eclipsing systems, and interaction pathways. |
 | 040 | Variable Stars | Stellar mergers and interactions | C/D | Transfer merger and mass-transfer topics to 039 (with links to 041/042 as outcomes); rewrite 040 around intrinsic/extrinsic variability, pulsation, eclipses, eruptions, and time-domain methods. |
 | 041 | Supernovae | Supernovae | A | Retain; distinguish supernova classes, progenitor evidence, explosion models, and uncertainty. |
@@ -177,5 +177,16 @@ The displaced stellar-composition/metallicity focus is not discarded: the scope 
 The canonical Society 036 body has been replaced with a shared-methods charter for stellar spectroscopy across optical, ultraviolet, infrared, and selected high-energy regimes. It contains seven divisions, research and education programs, data and inference standards, contributor candidates, and current survey/observatory resources.
 
 The former Society 036 focus on stellar rotation and angular momentum is explicitly preserved as legacy material and assigned to Society 038. Society 036 owns shared spectroscopic methods; specialist societies retain scientific interpretation and application ownership. Abundance measurement methods are in scope here, while abundance-pattern and Galactic chemical-evolution interpretation remains with 045 and 035/Realm 8 as appropriate.
+
+**Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
+
+
+## 038 — Stellar Rotation charter rewrite progress
+
+The canonical Society 038 body has been replaced with a rotation-specific charter covering angular-momentum acquisition and redistribution, core-envelope coupling, internal transport mechanisms, rotational mixing, magnetic braking and wind losses, asteroseismic diagnostics, surface rotation, massive/evolved stars, and binary spin exchange.
+
+The seven research divisions and programs include an Angular-Momentum Transport Model Challenge, Core-to-Surface Rotation Observatory, Magnetic Braking and Spin-Down Program, Young-Star Rotation archive, and a rotation-model interface for Society 050.
+
+The former Society 038 variable-star focus is preserved as legacy material and assigned to Society 040. Society 036 retains shared spectroscopic measurement methods; 037 owns stellar magnetism; 039 owns general binary dynamics.
 
 **Status:** Draft rewrite committed. Independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain OPEN. No activation, staffing, funding, appointment, partnership, or endorsement is implied.
