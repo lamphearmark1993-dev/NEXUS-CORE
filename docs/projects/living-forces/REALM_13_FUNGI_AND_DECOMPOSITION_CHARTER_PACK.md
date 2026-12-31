@@ -1,5 +1,7 @@
 # Realm 13 Charter Pack — Fungi and Decomposition (301–325)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -61,7 +63,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 ## 6. Individual society charters
 
-### 301. Society of Fungal Diversity and Systematics
+### 301 — Society of Mycology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Diversity and Systematics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document fungal diversity, classification, phylogeny, and the evidence used to describe fungal lineages.
 
@@ -78,7 +82,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 302. Society of Fungal Cell Biology and Physiology
+### 302 — Society of Fungal Taxonomy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Cell Biology and Physiology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study fungal cell organization, growth, physiology, cell walls, and environmental responses.
 
@@ -95,7 +101,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 303. Society of Mushroom Biology and Fruiting Bodies
+### 303 — Society of Fungal Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mushroom Biology and Fruiting Bodies. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate mushroom-forming fungi, fruiting body development, reproductive structures, and ecological functions.
 
@@ -112,7 +120,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 304. Society of Yeasts and Unicellular Fungi
+### 304 — Society of Fungal Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Yeasts and Unicellular Fungi. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study yeasts and other unicellular fungal forms, their diversity, ecology, and biological roles.
 
@@ -129,7 +139,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 305. Society of Molds and Filamentous Fungi
+### 305 — Society of Mycorrhizal Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Molds and Filamentous Fungi. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore filamentous growth, hyphae, mycelial networks, sporulation, and environmental roles of molds.
 
@@ -146,7 +158,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 306. Society of Lichens and Fungal Partnerships
+### 306 — Society of Lichen Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Lichens and Fungal Partnerships. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study lichens as stable associations involving fungi and photosynthetic partners, their diversity, and ecological significance.
 
@@ -163,7 +177,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 307. Society of Mycorrhizal Symbioses and Plant Partnerships
+### 307 — Society of Wood Decay
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mycorrhizal Symbioses and Plant Partnerships. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate fungal-root associations, nutrient exchange, plant responses, and ecosystem-scale mycorrhizal networks.
 
@@ -180,7 +196,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 308. Society of Fungal Decomposition and Organic Matter
+### 308 — Society of Soil Fungi
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Decomposition and Organic Matter. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study fungal decomposition of dead organic material and the mechanisms contributing to nutrient release and soil formation.
 
@@ -197,7 +215,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 309. Society of Wood-Decaying Fungi and Forest Dynamics
+### 309 — Society of Aquatic Fungi
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Wood-Decaying Fungi and Forest Dynamics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine fungi that decompose wood, deadwood habitats, forest nutrient cycles, and interactions with trees.
 
@@ -214,7 +234,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 310. Society of Soil Fungal Ecology and Networks
+### 310 — Society of Fungal Pathogens of Plants
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Soil Fungal Ecology and Networks. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study soil fungal communities, hyphal distribution, interactions, and contributions to soil structure and function.
 
@@ -231,7 +253,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 311. Society of Fungal Biogeography and Habitat Diversity
+### 311 — Society of Fungal Symbiosis
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Biogeography and Habitat Diversity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore fungal distribution across forests, grasslands, deserts, wetlands, mountains, polar regions, and urban habitats.
 
@@ -248,7 +272,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 312. Society of Fungal Evolution and Adaptation
+### 312 — Society of Fungal Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Evolution and Adaptation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate fungal origins, evolutionary diversification, adaptation, and relationships among major fungal groups.
 
@@ -265,7 +291,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 313. Society of Fungal Reproduction and Life Cycles
+### 313 — Society of Fungal Biogeography
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Reproduction and Life Cycles. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study sexual and asexual reproduction, spores, mating systems, life cycles, and reproductive diversity.
 
@@ -282,7 +310,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 314. Society of Fungal Genetics and Genomics
+### 314 — Society of Fungal Conservation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Genetics and Genomics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore fungal genomes, genetic variation, gene regulation, population structure, and comparative genomics.
 
@@ -299,7 +329,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 315. Society of Fungal Chemical Ecology and Secondary Metabolites
+### 315 — Society of Mushroom Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Chemical Ecology and Secondary Metabolites. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study fungal chemical interactions, secondary metabolites, ecological signaling, and the diversity of fungal chemistry.
 
@@ -316,7 +348,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 316. Society of Fungal Toxins and Environmental Risk Literacy
+### 316 — Society of Yeast Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Toxins and Environmental Risk Literacy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain mycotoxins, fungal exposure pathways, environmental conditions, and evidence-based risk communication.
 
@@ -333,7 +367,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 317. Society of Plant-Associated Fungi and Plant Disease Ecology
+### 317 — Society of Fungal Secondary Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant-Associated Fungi and Plant Disease Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study fungal interactions with plants, including endophytes, pathogens, mutualists, and disease ecology.
 
@@ -350,7 +386,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 318. Society of Animal-Associated Fungi and Ecological Interactions
+### 318 — Society of Decomposition Processes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Animal-Associated Fungi and Ecological Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate fungal associations with invertebrates and vertebrates, including mutualism, parasitism, and disease ecology.
 
@@ -367,7 +405,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 319. Society of Fungal Pathogens and Disease Ecology
+### 319 — Society of Nutrient Cycling by Fungi
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Pathogens and Disease Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study fungal pathogens, host interactions, environmental drivers, and disease emergence at an ecological and educational level.
 
@@ -384,7 +424,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 320. Society of Fungal Biodiversity and Conservation
+### 320 — Society of Fungal Biotechnology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Biodiversity and Conservation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document fungal diversity, threatened taxa, habitat dependencies, conservation gaps, and responsible stewardship.
 
@@ -401,7 +443,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 321. Society of Fungi in Food and Fermentation Systems
+### 321 — Society of Fungal-Plant Networks
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungi in Food and Fermentation Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore fungal roles in traditional and modern food fermentation, food ecology, and food production systems.
 
@@ -418,7 +462,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 322. Society of Industrial and Biotechnological Mycology
+### 322 — Society of Fungal-Animal Interactions
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Industrial and Biotechnological Mycology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Survey responsible fungal applications in enzymes, materials, manufacturing, agriculture, and environmental technologies.
 
@@ -435,7 +481,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 323. Society of Fungal Biomaterials and Bio-based Materials
+### 323 — Society of Extremophile Fungi
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Biomaterials and Bio-based Materials. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study fungal-derived materials and mycelium-based design concepts, including performance, durability, and life-cycle impacts.
 
@@ -452,7 +500,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 324. Society of Fungal Observation, Identification and Data Standards
+### 324 — Society of Fungal Biodiversity Monitoring
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fungal Observation, Identification and Data Standards. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote reliable observation, specimen documentation, microscopy, sequencing literacy, and responsible fungal occurrence data.
 
@@ -469,7 +519,9 @@ Fungal decomposition is important to carbon and nutrient cycling. Its rate and e
 
 **Measures of progress:** Traceable taxonomy; reliable provenance; transparent methods; reproducible analysis; responsible safety practices; independent review; and timely corrections.
 
-### 325. Society of Mycology Education, Biosafety and Research Integrity
+### 325 — Society of Fungal Education and Collections
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mycology Education, Biosafety and Research Integrity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote accurate public understanding of fungi, responsible research practices, biosafety literacy, and transparent science communication.
 
