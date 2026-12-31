@@ -37,7 +37,7 @@ A society can receive more than one disposition where its legacy material is use
 | 030 | Supergiant Stars | Supergiants; Wolf–Rayet focus appears as legacy at 031 | A/B | Retain canonical body; accept Wolf–Rayet stars as a specialist division where scientifically appropriate, with clear evolutionary caveats. |
 | 031 | White Dwarfs | Wolf–Rayet stars | C — rewrite drafted | Wolf–Rayet material remains assigned for transfer to 030; a canonical white-dwarf charter body has now been drafted with scope boundaries, seven research divisions, programs, evidence standards, contributor recommendations, and initial literature. Independent specialist review remains open. |
 | 032 | Neutron Stars | Stellar atmospheres | C — rewrite drafted | General stellar-atmosphere methods remain assigned to 036; neutron-star atmosphere physics is retained as an application within 032. A canonical neutron-star charter has been drafted with dense-matter/EOS, crust-core, cooling, magnetar, accretion/binary, multi-messenger, and formation/population divisions. Independent specialist review remains open. |
-| 033 | Pulsars | Stellar spectroscopy | C/D | Transfer spectroscopy methods to 036; rewrite 033 around pulsar emission, timing, populations, glitches, magnetars where appropriate, and relativistic tests. |
+| 033 | Pulsars | Stellar spectroscopy | C — rewrite drafted | General spectroscopy methods are assigned to 036; pulsar-specific multiwavelength profiles remain an applied method in 033. A canonical pulsar charter has been drafted around emission, timing, rotational dynamics, millisecond-pulsar recycling, relativistic binaries, timing arrays, and populations. Independent specialist review remains open. |
 | 034 | Black Hole Astrophysics | Stellar composition and metallicity | C/D | Transfer abundance/metallicity material to 045 and 035 as appropriate; rewrite 034 around black-hole astrophysics, accretion, jets, strong gravity, and stellar-mass versus supermassive distinctions. |
 | 035 | Stellar Nucleosynthesis | Stellar nuclear processes and element production | A | Retain; explicitly distinguish reaction physics, stellar yields, and observed abundance constraints. |
 | 036 | Stellar Spectroscopy | Stellar rotation and angular momentum | C/D | Transfer rotation material to 038; rewrite 036 around spectra, line formation, radiative transfer, calibration, abundances, and inference uncertainty. |
@@ -150,3 +150,12 @@ The canonical Society 032 body in the Realm 2 charter pack has been replaced wit
 The rewrite includes seven proposed research divisions, education and research programs, methods and evidence standards, historical contributors, living researcher candidates, institutional/data-source leads, and a selected 2024–2025 research bibliography. General stellar-atmosphere methods remain assigned to Society 036, while neutron-star atmosphere applications remain within 032.
 
 **Status:** Draft rewrite committed. Scientific peer review, full citation verification, independent review of candidate balance, transfer-ledger implementation, and final editorial approval remain OPEN. Society 032 is not activated or staffed; named candidates have not endorsed the project.
+
+
+## 033 — Pulsar charter rewrite progress
+
+The canonical Society 033 body has been replaced with a pulsar-specific draft. It covers magnetospheric emission, pulse profiles and polarization, rotational evolution, glitches and timing noise, millisecond-pulsar recycling, relativistic binary tests, pulsar populations, and pulsar timing arrays.
+
+The rewrite includes seven proposed research divisions, public education and research programs, timing/analysis standards, historical discovery credit, contemporary researcher candidates, and selected 2023–2025 timing-array literature. General spectroscopy methods remain assigned to Society 036, while pulsar-specific multiwavelength analysis remains within 033.
+
+**Status:** Draft rewrite committed. Scientific peer review, citation and data-release verification, independent statistical review, transfer-ledger implementation, and final editorial approval remain OPEN. The 2023–2025 PTA evidence must not be overstated as proving a unique source population. Society 033 is not activated or staffed.
