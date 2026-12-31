@@ -51,6 +51,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Ranks and offices](RANKS.md)
 - [Membership rules](MEMBERSHIP.md)
 - [Implementation roadmap](ROADMAP.md)
+- [Global contribution and capability registry](GLOBAL_CONTRIBUTION_REGISTRY.md)
 
 ## Non-negotiable principles
 
