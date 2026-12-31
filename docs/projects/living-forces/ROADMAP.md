@@ -60,6 +60,12 @@
 
 **Exit evidence:** Demonstrated capacity, documented performance, and approved expansion.
 
+## Phase 6 — Global establishment readiness
+
+Follow the [Global Establishment Program](GLOBAL_ESTABLISHMENT_PROGRAM.md) as the controlling implementation sequence. Complete its stage gates in order: baseline, legal route, governance adoption, core appointments, operational readiness, pilot evaluation, and evidence-based expansion.
+
+**Exit evidence:** Each gate has dated supporting records, responsible approvers, and documented unresolved risks. A written plan alone does not pass a gate.
+
 ## Open decisions
 
 - Legal jurisdiction and entity type: TBD — verification required.
