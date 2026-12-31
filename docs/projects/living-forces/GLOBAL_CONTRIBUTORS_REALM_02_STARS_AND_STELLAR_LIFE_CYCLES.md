@@ -166,10 +166,12 @@
 - **Starting evidence:** Kosovichev et al. (2025), Solar Physics, DOI 10.1007/s11207-025-02480-6; Mandal et al. (2025), ApJ, DOI 10.3847/1538-4357/ae061e; Sen et al. (2025), ApJL, DOI 10.3847/2041-8213/adc919; Hanasoge (2026), ApJL, DOI 10.3847/2041-8213/ae3186; NASA SDO/HMI and GONG public archives.
 
 ### 048 — Society of Stellar Winds
-- **Historical legacy:** Eugene Parker (United States; solar-wind theory); James Castor, Richard Abbott, and Richard Klein (United States; radiatively driven stellar-wind theory).
-- **Contemporary candidates:** Stan Owocki (United States; massive-star winds and radiation hydrodynamics); Asif ud-Doula (United States; magnetic massive-star winds).
-- **Potential contribution:** Wind-driving mechanisms, mass-loss rates, magnetic confinement, and stellar-environment feedback.
-- **Starting evidence:** Peer-reviewed stellar-wind literature and current institutional profiles to be added during source audit.
+- **Historical foundations:** Eugene N. Parker (solar-wind theory); James E. Castor, Richard Abbott, and Richard Klein (radiatively driven wind theory); Peter Conti (massive-star winds and Wolf–Rayet evolution); John P. Cassinelli (hot-star wind theory); Hans J. G. L. M. Lamers (wind theory and diagnostics).
+- **Contemporary research candidates:** Stan Owocki (massive-star wind theory and radiation hydrodynamics); Jorick Vink (massive-star mass loss); Asif ud-Doula (magnetically confined massive-star winds); Nathan Smith (eruptive mass loss and circumstellar interaction); Steven R. Cranmer (solar and cool-star winds); Moira Jardine (stellar magnetospheres and winds); Leen Decin (evolved-star outflows and circumstellar chemistry); Jacco Th. van Loon (evolved-star mass loss); Lee Hartmann (young-star accretion/outflow context).
+- **Potential contribution:** Wind launching and acceleration, mass-loss diagnostics, magnetic confinement, dust-driven outflows, wind torques, episodic mass loss, and circumstellar feedback.
+- **Verification requirements:** Confirm current institutional profiles, recent research fit, and bibliographic details before outreach. Candidate inclusion is not appointment, invitation, consent, affiliation, or endorsement.
+- **Legacy transfer:** The former broad stellar-environment and space-weather remit is narrowed. Stellar outflow physics remains here; solar-specific wind context coordinates with 046; planetary and terrestrial consequences transfer to Realms 3 and 4. Former 047 wind content is consolidated here.
+- **Starting evidence:** Puls, Vink & Najarro (2008), DOI 10.1007/s00159-008-0015-8; Vink (2022), DOI 10.1146/annurev-astro-052920-094949; ud-Doula & Owocki (2002), DOI 10.1086/341543; Cranmer & Saar (2011), DOI 10.1088/0004-637X/741/1/54; Decin et al. (2020), DOI 10.1126/science.abb1229.
 
 ### 049 — Society of Stellar Remnants
 - **Historical legacy:** Subrahmanyan Chandrasekhar (India/United States; compact stellar remnants); Jocelyn Bell Burnell (Northern Ireland/United Kingdom; pulsars as neutron-star evidence).
