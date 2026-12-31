@@ -144,3 +144,14 @@ The canonical Society 033 — Pulsars body has been rewritten in the Realm 2 cha
 The contributor register has been expanded to distinguish Jocelyn Bell Burnell's discovery contribution from the separate historical roles of Antony Hewish, Thomas Gold, Franco Pacini, and Donald Backer. Contemporary research candidates and institutional profiles are included. The bibliography includes 2023–2025 pulsar-timing-array literature, with explicit cautions about noise modeling, spatial correlations, and source interpretation.
 
 **Status:** Society 033 draft rewrite committed; independent scientific and statistical review, source verification, transfer-ledger work, and editorial approval remain open. The charter does not claim a unique PTA gravitational-wave source population, project endorsement, or operational activation. G1–G6 remain unpassed.
+
+
+## 14. Superseding Society 034 charter progress
+
+The canonical Society 034 — Black Hole Astrophysics body has been rewritten in the Realm 2 charter pack. The draft covers black-hole formation, strong-gravity tests, accretion disks/coronae, relativistic jets, stellar-mass and supermassive populations, gravitational-wave mergers, horizon-scale imaging, intermediate-mass candidates, and early-universe black-hole seeds and growth.
+
+The contributor register now includes foundational mathematical and theoretical contributors and living research candidates across accretion, jets, imaging, Galactic Center dynamics, and cosmological black-hole growth. The selected evidence set includes NASA black-hole resources, Event Horizon Telescope results, NASA Webb research context, and the December 2026 LVK GWTC-6.0 release.
+
+The legacy stellar-composition/metallicity focus remains assigned for transfer to Society 045 (population interpretation) and Society 035/Realm 8 (nucleosynthetic yields), rather than being deleted.
+
+**Status:** Society 034 draft rewrite committed; independent scientific review, candidate verification, bibliography and data-release audit, transfer-ledger implementation, and final editorial approval remain open. No operational activation, appointment, partnership, funding, or endorsement is implied. G1–G6 remain unpassed.
