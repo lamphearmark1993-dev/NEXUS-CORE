@@ -496,7 +496,6 @@ These are initial authoritative starting points, not a systematic literature rev
 - **Klaus Werner (Germany):** quantitative spectroscopy and radiative-transfer analysis of white-dwarf and compact-object atmospheres; specialist application bridge to 031 and 032.
 - **Conny Aerts (Belgium/Netherlands):** high-resolution time-series spectroscopy and asteroseismic diagnostics; a methods contributor for pulsation and line-profile analysis, with rotation theory assigned to 038.
 - **Kenneth Gayley (United States):** radiative transfer and spectral-line diagnostics in massive-star winds; specialist bridge to 048.
-- **Nils?** Do not create duplicate candidate entries; the names above represent distinct proposed expertise areas.
 
 These individuals are research and possible consultation recommendations only. No person is represented as having agreed to participate, reviewed this charter, or endorsed the Living Forces Project. Verify current institutional roles, relevant publications, availability, and conflicts before outreach. Include independent reviewers who can challenge calibration, atmosphere, line-data, and inference assumptions.
 
