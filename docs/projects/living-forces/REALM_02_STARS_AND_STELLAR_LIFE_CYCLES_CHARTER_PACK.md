@@ -341,16 +341,89 @@ These sources provide an initial evidence map, not a complete review. Before pub
 **Collaborates with:** 032, 036–037, 039–041, 049–050, and Realm 1 gravitational-wave research, with 033 retaining leadership over pulsar timing and emission questions.
 ### 034 — Society of Black Hole Astrophysics
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Composition and Metallicity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Composition and Metallicity. The former abundance and metallicity mandate is superseded for Society 034. Transfer stellar abundance measurement and population interpretation to Society 045 — Stellar Populations; transfer nucleosynthetic yield and chemical-enrichment mechanisms to Society 035 and Realm 8. The legacy focus remains recorded in the Realm 2 scope audit and must not be silently discarded.
 
-**Mandate:** Examine stellar chemical composition and metallicity as records of formation environments and cosmic chemical evolution.  
-**Boundary:** Stellar abundance measurement and interpretation; broad element chemistry and nucleosynthesis mechanisms coordinate with Realm 8 and Society 035.  
-**Core questions:** How are abundances inferred? What systematic effects influence metallicity estimates? How do stellar populations trace enrichment history?  
-**Programs and outputs:** Abundance-literacy guide; comparison of public catalogues; methods note on uncertainty and systematic bias.  
-**Expertise:** Stellar spectroscopy, chemical evolution, atomic physics, statistics.  
-**Measures:** Comparable definitions; transparent systematics; traceable catalogue versions.  
-**Collaborates with:** 033, 035, 045, 050, Realm 8.
+**Mandate:** Advance rigorous observational, theoretical, and computational understanding of black holes across stellar-mass, intermediate-mass candidate, and supermassive regimes, emphasizing formation and growth, spacetime and strong-gravity tests, accretion, relativistic jets, mergers, and the role of black holes in stellar and galactic evolution.
 
+**Scope and boundaries:**
+- Includes black-hole spacetime and horizon-scale physics; observational tests of general relativity in strong gravitational fields; stellar-mass black-hole formation and demographics; black-hole X-ray binaries; accretion disks, coronae, radiative processes, and variability; relativistic jets and outflows; tidal disruption events where a black hole is the central engine; supermassive black holes and active galactic nuclei; black-hole spin and mass inference; gravitational-wave observations of black-hole binaries and merger remnants; black-hole growth and early-universe seed scenarios; intermediate-mass black-hole evidence and candidate assessment; gravitational lensing and dynamical detection of otherwise dark black holes.
+- Distinguish stellar-mass black holes formed through stellar evolution from supermassive black holes in galactic nuclei. Intermediate-mass black holes remain a research category whose individual candidates require evidence grading; do not present every candidate as confirmed.
+- Excludes neutron-star internal structure and equation-of-state research (032), pulsar emission and timing (033), general stellar evolution and progenitor physics except black-hole formation channels (050), general binary dynamics except black-hole applications (039), supernova explosion mechanisms (041), general stellar chemical abundance work (045), and nucleosynthesis/chemical-yield theory (035 and Realm 8).
+- Coordinate with Realm 1 for galaxy evolution, cosmology, and large-scale structure; 030 and 050 for massive-star progenitors and collapse; 032 and 049 for compact-remnant comparisons; 036 for spectroscopy methods; 039 for binary dynamics; 041 for core-collapse and transients; 045 for stellar populations and host-galaxy demographics; and relevant Realm 8 societies for fundamental gravity, plasma physics, and high-energy theory.
+
+**Core research questions:**
+1. What physical conditions determine whether massive stellar cores form neutron stars or black holes, and how do rotation, metallicity, mass loss, binary interaction, and explosion physics alter the outcome?
+2. How do black-hole mass, spin, and accretion state determine the structure and radiative behavior of disks, coronae, winds, and relativistic jets?
+3. What observations most robustly test general relativity in strong gravitational fields, and how do model assumptions affect inferred deviations or consistency tests?
+4. How do stellar-mass black holes grow through accretion and mergers, and what do gravitational-wave populations reveal about their formation channels?
+5. What evidence supports or challenges the existence of intermediate-mass black holes in star clusters, dwarf galaxies, and other environments?
+6. How did supermassive black-hole seeds form and grow rapidly in the early universe, and what can high-redshift observations distinguish among competing scenarios?
+7. How do active galactic nuclei exchange energy and momentum with their host galaxies through radiation, jets, and outflows?
+8. How can horizon-scale imaging, time-domain observations, gravitational waves, stellar dynamics, and lensing be combined while keeping their different selection functions and systematic errors explicit?
+
+**Research divisions:**
+- **034-A — Strong Gravity, Horizons and Relativistic Tests:** spacetime geometry, photon orbits, black-hole shadows, gravitational lensing, relativistic precession, and tests of general relativity.
+- **034-B — Stellar-Mass Black Holes and Formation:** core collapse, fallback, pair-instability-related mass gaps, natal kicks, progenitor environments, and population synthesis, coordinated with 030, 041, and 050.
+- **034-C — Accretion Disks, Coronae and High-Energy Emission:** disk structure, radiative transfer, X-ray binaries, spectral states, reverberation, variability, and accretion-rate inference.
+- **034-D — Relativistic Jets, Winds and Plasma:** jet launching, magnetic fields, particle acceleration, outflows, feedback, and multiwavelength jet observations.
+- **034-E — Supermassive Black Holes and Active Galactic Nuclei:** black-hole growth, AGN demographics, host-galaxy co-evolution, obscuration, and feedback.
+- **034-F — Mergers, Gravitational Waves and Remnant Properties:** binary black-hole populations, waveform inference, remnant mass and spin, recoil, hierarchical mergers, and tests of gravity.
+- **034-G — Intermediate-Mass Candidates and Early-Universe Seeds:** evidence grading for intermediate-mass candidates, seed formation scenarios, high-redshift quasars, and rapid-growth models.
+
+**Proposed research and education programs:**
+- **Black Hole Evidence Atlas:** an evidence-graded resource distinguishing direct observables, model-dependent inferences, and theoretical predictions for mass, spin, horizon-scale structure, and environment.
+- **Accretion State Observatory:** reproducible case studies of X-ray binary and AGN spectral states, variability, disk-corona models, and instrument cross-calibration.
+- **Black Hole Shadow and Imaging Laboratory:** explain very-long-baseline interferometry, calibration, image reconstruction, validation, and uncertainty using published Event Horizon Telescope data products.
+- **Relativistic Jet and Feedback Atlas:** compare jet morphology, spectra, energetics, and host-galaxy impacts across black-hole mass scales.
+- **Gravitational-Wave Black Hole Census:** curate public compact-binary catalogs, document selection effects and population priors, and compare mass/spin distributions across data releases.
+- **Black-Hole Formation Pathways:** synthesize stellar-evolution, collapse, binary-interaction, and merger channels without asserting a single universal formation pathway.
+- **Early Black-Hole Growth Observatory:** evaluate high-redshift supermassive-black-hole observations and seed/accretion models, with explicit treatment of selection effects and model degeneracy.
+- **Intermediate-Mass Candidate Review:** maintain a transparent ledger of candidate objects, measurement type, alternative explanations, confidence level, and independent follow-up requirements.
+- **Black Hole Literacy and Misconceptions Program:** explain event horizons, accretion, gravitational lensing, and the limits of current knowledge without sensational claims that black holes act as cosmic vacuum cleaners.
+
+**Methods and evidence standards:** Integrate electromagnetic observations from radio through gamma rays, horizon-scale very-long-baseline interferometry, stellar and gas dynamics, gravitational lensing, gravitational-wave strain data, numerical relativity, magnetohydrodynamic simulations, radiative-transfer modeling, and population inference. Document instrument calibration, cadence, energy/frequency coverage, distance estimates, host-galaxy assumptions, source selection, waveform approximants, waveform systematics, priors, parameter degeneracies, and software versions. Distinguish the event horizon from the observable shadow and from emission structures in the surrounding plasma. Do not claim direct observation of the black-hole interior. For intermediate-mass candidates, identify the actual observable and competing non-black-hole explanations. For gravitational-wave catalogs, preserve the distinction between candidate events, confident detections, and astrophysical population inferences; use the current catalog version and release notes.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Karl Schwarzschild (Germany, deceased):** derived the Schwarzschild solution to Einstein's field equations, foundational to the mathematical description of a non-rotating black hole.
+- **Roy P. Kerr (New Zealand, living):** derived the rotating black-hole solution; include as a foundational contributor subject to respectful current-status and consultation verification.
+- **Subrahmanyan Chandrasekhar (India/United States, deceased):** major contributions to relativistic astrophysics, black-hole mathematical theory, and stability analysis.
+- **Roger Penrose (United Kingdom, living):** foundational singularity theorems and mathematical work on gravitational collapse; distinguish theoretical contributions from observational black-hole astronomy.
+- **Stephen Hawking (United Kingdom, deceased):** black-hole thermodynamics and quantum-field-theoretic radiation.
+- **Jacob Bekenstein (Mexico/Israel, deceased):** foundational black-hole entropy and thermodynamics.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Ramesh Narayan (United States):** black-hole accretion theory, radiatively inefficient flows, and high-energy astrophysics; verify current institutional profile and availability.
+- **Sera Markoff (Netherlands):** black-hole accretion, jets, and multiwavelength high-energy astrophysics; verify current institutional role and availability.
+- **Sheperd S. Doeleman (United States):** horizon-scale imaging and very-long-baseline interferometry; potential candidate for imaging-method review.
+- **Andrea Ghez (United States):** Galactic Center stellar dynamics and the supermassive black hole at Sagittarius A*; potential candidate for dynamical evidence and uncertainty review.
+- **Reinhard Genzel (Germany):** Galactic Center observations and supermassive-black-hole evidence; potential candidate for historical and observational context.
+- **Priyamvada Natarajan (United States):** black-hole seed formation, growth, and cosmological modeling; potential candidate for early-universe and population-scenario review.
+- **EHT and LIGO–Virgo–KAGRA collaboration authors:** identify specific authors only through relevant papers and formal collaboration policies; do not treat a collaboration as a single consenting advisor.
+
+These names are literature and possible future consultation recommendations only. No person is represented as having agreed to participate, reviewed this charter, or endorsed the Living Forces Project. Verify current roles, publications, availability, and conflicts before outreach. The contributor program must include independent critics of accretion, imaging, waveform, and population-inference assumptions.
+
+**Potential institutional and data connections (not partnerships):** Event Horizon Telescope public papers and data products where released; LIGO–Virgo–KAGRA public strain data and Gravitational-Wave Transient Catalog releases; NASA high-energy mission archives including Chandra, NuSTAR, Swift, and NICER where relevant; ESA archives; radio observatory archives; public stellar-astrometry and Galactic Center datasets; and published simulation/model repositories. No institutional relationship or data-access permission is implied.
+
+**Selected scientific starting literature and authoritative resources:**
+- NASA Science, *Black Holes* — observational detection channels, event horizons, accretion, gravitational waves, and lensing: https://science.nasa.gov/universe/black-holes/
+- NASA Science, *Anatomy of a Black Hole* — event horizon, accretion disk, shadow, photon sphere, corona, and jets: https://science.nasa.gov/universe/black-holes/anatomy/
+- Event Horizon Telescope Collaboration, *First M87 Event Horizon Telescope Results* (2019), Astrophysical Journal Letters: https://eventhorizontelescope.org/press-release-april-10-2019-astronomers-capture-first-image-black-hole
+- Event Horizon Telescope Collaboration, *First Sagittarius A* Event Horizon Telescope Results* (2022), Astrophysical Journal Letters: https://eventhorizontelescope.org/press-release-may-12-2022-astronomers-reveal-first-image-black-hole-heart-our-galaxy
+- LIGO–Virgo–KAGRA Collaboration, *GWTC-6.0* (December 2026), catalog update covering the final part of observing run O4 and its candidate events and parameter measurements: https://ligo.org/science-summaries/O4c_catalog_omnibus/
+- LIGO–Virgo–KAGRA Collaboration, *GWTC-5.0* (May 2026), preceding catalog release and data summary: https://ligo.org/science-summaries/o4b_catalog_omnibus/
+- NASA Webb Science, *The Impact of Webb on Our Understanding of Black Holes* (2026), early-universe black-hole observations and unresolved growth questions: https://science.nasa.gov/mission/webb/science-overview/science-explainers/the-impact-of-webb-on-our-understanding-of-black-holes/
+
+These are initial authoritative starting points, not a systematic literature review. Before publication, verify paper metadata, current catalog release notes, data-product versions, collaboration policies, data licences, and any subsequent corrections. The charter must not treat NASA or any named collaboration as a partner.
+
+**Performance measures:**
+- Educational materials distinguish observable evidence, model-dependent inference, and theory.
+- Imaging and accretion studies document calibration, reconstruction, model assumptions, and uncertainty.
+- Gravitational-wave studies use traceable catalog versions and document priors, selection effects, and waveform systematics.
+- Black-hole mass classes and intermediate-mass candidates are defined consistently and evidence-graded.
+- Formation and growth pathways include competing models and identify unresolved questions.
+- Annual external review includes independent experts in strong gravity, accretion, gravitational-wave inference, and black-hole demographics.
+
+**Collaborates with:** 030, 032–033, 035–036, 039, 041, 045, 049–050, Realm 1 cosmology/galaxy evolution, and relevant Realm 8 fundamental-physics and plasma-physics initiatives.
 ### 035 — Society of Stellar Nucleosynthesis
 **Mandate:** Study nuclear processes inside stars and in stellar explosive events that create and redistribute chemical elements.  
 **Boundary:** Stellar nuclear processes and their astrophysical evidence; fundamental nuclear physics coordinates with relevant physics communities, while general element chemistry belongs with Realm 8.  
