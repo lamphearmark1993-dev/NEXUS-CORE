@@ -74,6 +74,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Realm 13 Charter Pack — Fungi and Decomposition (301–325)](REALM_13_FUNGI_AND_DECOMPOSITION_CHARTER_PACK.md)
 - [Realm 14 Charter Pack — Plants and Botanical Life (326–350)](REALM_14_PLANTS_AND_BOTANICAL_LIFE_CHARTER_PACK.md)
 - [Realm 15 Charter Pack — Animals and Living Creatures (351–375)](REALM_15_ANIMALS_AND_LIVING_CREATURES_CHARTER_PACK.md)
+- [Realm 16 Charter Pack — Ecosystems and Interdependence (376–400)](REALM_16_ECOSYSTEMS_AND_INTERDEPENDENCE_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
