@@ -1,5 +1,7 @@
 # Realm 19 Charter Pack — Natural Cycles and Planetary Renewal (451–475)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -73,7 +75,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 ## 6. Individual society charters
 
-### 451. Society of The Global Water Cycle
+### 451 — Society of Biogeochemical Cycles
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Global Water Cycle. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study evaporation, condensation, precipitation, storage, runoff, infiltration, and exchanges among ocean, atmosphere, land, ice, and life.
 
@@ -91,7 +95,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 452. Society of The Carbon Cycle and Carbon Reservoirs
+### 452 — Society of Carbon Cycle
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Carbon Cycle and Carbon Reservoirs. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine carbon exchange among atmosphere, ocean, soils, rocks, and living organisms across different timescales.
 
@@ -109,7 +115,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 453. Society of The Nitrogen Cycle and Nitrogen Transformation
+### 453 — Society of Nitrogen Cycle
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Nitrogen Cycle and Nitrogen Transformation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study nitrogen fixation, assimilation, mineralization, nitrification, denitrification, and movement through ecosystems.
 
@@ -127,7 +135,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 454. Society of The Phosphorus Cycle and Nutrient Availability
+### 454 — Society of Phosphorus Cycle
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Phosphorus Cycle and Nutrient Availability. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine phosphorus weathering, uptake, recycling, transport, sedimentation, and long-term geological storage.
 
@@ -145,7 +155,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 455. Society of The Sulfur Cycle and Atmospheric Exchange
+### 455 — Society of Sulfur Cycle
+
+> **Legacy blueprint focus (preserved for traceability):** Society of The Sulfur Cycle and Atmospheric Exchange. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study sulfur reservoirs and transformations across rocks, soils, waters, organisms, and atmosphere.
 
@@ -163,7 +175,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 456. Society of Oxygen and Redox Cycles
+### 456 — Society of Water-Energy Coupling
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Oxygen and Redox Cycles. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate oxygen production, consumption, transport, and redox processes in atmosphere, oceans, soils, and organisms.
 
@@ -181,7 +195,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 457. Society of Silicon, Calcium and Mineral Nutrient Cycles
+### 457 — Society of Seasonal Cycles
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Silicon, Calcium and Mineral Nutrient Cycles. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study weathering, biological uptake, carbonate formation, mineral cycling, and exchanges between land and ocean.
 
@@ -199,7 +215,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 458. Society of Soil Formation, Renewal and Soil Carbon
+### 458 — Society of Phenology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Soil Formation, Renewal and Soil Carbon. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine soil formation, organic matter accumulation, mineral interactions, erosion, soil organisms, and soil carbon dynamics.
 
@@ -217,7 +235,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 459. Society of Decomposition and Nutrient Return
+### 459 — Society of Soil Renewal
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Decomposition and Nutrient Return. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study breakdown of organic matter and the return of nutrients through microbial, fungal, and detrital processes.
 
@@ -235,7 +255,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 460. Society of Photosynthesis, Primary Production and Energy Capture
+### 460 — Society of Forest Regeneration
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Photosynthesis, Primary Production and Energy Capture. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine photosynthetic and chemosynthetic energy capture, primary production, and links between energy availability and matter cycling.
 
@@ -253,7 +275,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 461. Society of Respiration, Combustion and Carbon Return
+### 461 — Society of Succession Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Respiration, Combustion and Carbon Return. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study biological respiration, decomposition, combustion, and other processes returning carbon and energy to environmental systems.
 
@@ -271,7 +295,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 462. Society of Ocean Circulation and Global Material Transport
+### 462 — Society of Disturbance and Recovery
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ocean Circulation and Global Material Transport. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore ocean currents, overturning circulation, mixing, upwelling, and transport of heat, carbon, oxygen, and nutrients.
 
@@ -289,7 +315,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 463. Society of Atmosphere, Climate and Hydrological Feedbacks
+### 463 — Society of Fire Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Atmosphere, Climate and Hydrological Feedbacks. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study exchanges among atmospheric circulation, clouds, precipitation, evaporation, land surface, and climate feedbacks.
 
@@ -307,7 +335,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 464. Society of Seasonal Cycles, Phenology and Biological Timing
+### 464 — Society of Floodplain Renewal
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Seasonal Cycles, Phenology and Biological Timing. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate seasonal patterns in temperature, light, migration, flowering, reproduction, dormancy, and ecosystem activity.
 
@@ -325,7 +355,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 465. Society of Ice, Snow, Glaciers and Cryosphere Cycles
+### 465 — Society of Coastal Wetland Renewal
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ice, Snow, Glaciers and Cryosphere Cycles. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study accumulation, melting, freezing, sublimation, glacier mass balance, sea ice, and exchanges with ocean and atmosphere.
 
@@ -343,7 +375,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 466. Society of Fire Regimes and Ecological Renewal
+### 466 — Society of Glacier and Snow Cycles
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Fire Regimes and Ecological Renewal. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine fire as an ecological disturbance, including fuel, weather, vegetation, fire regimes, recovery, and human influence.
 
@@ -361,7 +395,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 467. Society of Flood, Drought and Hydrological Extremes
+### 467 — Society of Climate Feedbacks
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Flood, Drought and Hydrological Extremes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study floods, droughts, water scarcity, hydrological extremes, and the ecological processes affected by them.
 
@@ -379,7 +415,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 468. Society of Ecological Succession and Community Renewal
+### 468 — Society of Carbon Sequestration Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecological Succession and Community Renewal. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate changes in ecological communities after disturbance and through primary and secondary succession.
 
@@ -397,7 +435,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 469. Society of Regeneration, Resilience and Ecosystem Recovery
+### 469 — Society of Nutrient Regeneration
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Regeneration, Resilience and Ecosystem Recovery. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study recovery processes, resistance, resilience, thresholds, ecological memory, and recovery assessment.
 
@@ -415,7 +455,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 470. Society of Natural Disturbance and Landscape Dynamics
+### 470 — Society of Planetary Boundaries Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Natural Disturbance and Landscape Dynamics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine storms, landslides, volcanic activity, erosion, biological outbreaks, and disturbance mosaics across landscapes.
 
@@ -433,7 +475,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 471. Society of Wetland, Watershed and River Renewal
+### 471 — Society of Ecosystem Recovery
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Wetland, Watershed and River Renewal. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study watershed connectivity, river flow, floodplains, wetlands, groundwater exchange, sediment, and nutrient retention.
 
@@ -451,7 +495,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 472. Society of Coastal, Estuarine and Deltaic Renewal
+### 472 — Society of Natural Disturbance Regimes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Coastal, Estuarine and Deltaic Renewal. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine exchanges among rivers, estuaries, coasts, sediment, tides, habitats, and marine systems.
 
@@ -469,7 +515,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 473. Society of Natural Cycles and Human-Driven Change
+### 473 — Society of Long-Term Ecological Monitoring
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Natural Cycles and Human-Driven Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Assess how land use, extraction, pollution, fossil fuel use, agriculture, and infrastructure alter natural cycles and feedbacks.
 
@@ -487,7 +535,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 474. Society of Restoration, Regeneration and Nature-Based Solutions
+### 474 — Society of Planetary Stewardship
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Restoration, Regeneration and Nature-Based Solutions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study ecological restoration, reforestation, wetland recovery, soil restoration, and nature-based approaches with measurable goals.
 
@@ -505,7 +555,9 @@ Agriculture, fertilizer production, fossil fuel combustion, land conversion, ext
 
 **Measures of progress:** Accurate process descriptions; traceable data; explicit boundaries and timescales; credible uncertainty statements; long-term comparability; ethical field practice; and independent review.
 
-### 475. Society of Planetary Renewal, Monitoring and Public Understanding
+### 475 — Society of Resilience and Renewal
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Planetary Renewal, Monitoring and Public Understanding. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Integrate natural cycle science, Earth observation, long-term monitoring, uncertainty communication, and public education.
 
