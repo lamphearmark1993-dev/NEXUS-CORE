@@ -97,3 +97,14 @@ Project ownership, creator-owned intellectual property, funding, partner rights,
 - Never commit credentials, API keys, private customer data, or production secrets.
 - Keep generated artifacts and local environment files out of version control.
 - Require review and tests for authorization, approval, audit, and deployment changes.
+
+## Version 3.5.6 — policy prototype
+
+The repository now includes an executable, dependency-free Node.js policy prototype:
+
+- `packages/policy/index.mjs`: project-scoped permission evaluation, sensitive-action classification, approval digest binding, human decision checks, and an audit hash-chain helper.
+- `tests/policy.test.mjs`: tests for default-deny behavior, project-scope mismatch, agent restrictions, approval integrity/expiry, and audit tamper detection.
+- `package.json`: test command using Node's built-in test runner.
+- `.github/workflows/ci.yml`: CI workflow targeting Node.js 26.
+
+**Local test evidence:** 5 tests passed on Node.js 22.16.0 on 2026-12-31. This is not a Node 26 CI result. The policy module is a pure in-process prototype: it does not authenticate users, persist records, expose an HTTP API, or provide tamper-proof storage. It must not be used as the sole production security boundary. See ADR-0001 for the runtime and security baseline.
