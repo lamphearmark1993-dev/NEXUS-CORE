@@ -1142,15 +1142,90 @@ These are selected starting points, not a systematic review. Verify complete aut
 
 ### 047 — Society of Helioseismology
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Winds and Mass Loss. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Winds and Mass Loss. The former stellar-wind and mass-loss mandate is transferred to Society 048 — Society of Stellar Winds. The legacy subject is retained as a documented transfer, not deleted and not part of Society 047's current mandate.
 
-**Mandate:** Investigate the outflows of matter from stars across evolutionary stages and their effects on stellar evolution and surrounding environments.  
-**Boundary:** Stellar winds and mass loss; planetary atmospheric consequences coordinate with Realm 3 and Realm 4.  
-**Core questions:** What drives winds in different stellar classes? How are mass-loss rates inferred? How do winds shape circumstellar and interstellar environments?  
-**Programs and outputs:** Stellar-wind comparison guide; mass-loss methods primer; public case-study collection.  
-**Expertise:** Plasma physics, radiative transfer, spectroscopy, hydrodynamics, stellar evolution.  
-**Measures:** Rate estimates with uncertainty; model dependencies disclosed; comparisons across methods.  
-**Collaborates with:** 029–032, 037, 046, 048.
+**Mandate:** Advance observational, theoretical, and computational study of the Sun's internal structure and dynamics through its oscillations. Develop robust methods to infer subsurface and deep-interior properties, quantify inversion limits and systematics, and connect measured flows and structural changes to solar convection, rotation, magnetism, and activity cycles.
+
+**Scope:** Global helioseismology of acoustic p modes, gravity-mode searches and constraints, f modes, and inertial modes; local helioseismology including time-distance, ring-diagram, and holographic methods; mode excitation, propagation, damping, and coupling; structural inversions for sound speed, density, and related thermodynamic quantities; internal rotation, meridional circulation, zonal flows, torsional oscillations, convection, near-surface shear, tachocline, and subsurface signatures of active regions. The Sun is the primary subject. Asteroseismology of other stars is coordinated with relevant stellar societies and Society 050.
+
+**Boundary and interfaces:**
+- Society 046 leads solar magnetic activity, atmospheric and heliospheric phenomena, and solar observational context. Society 047 owns seismic inference of internal flows and structure; dynamo interpretation is joint with 046 and theoretical stellar/solar physics.
+- Society 038 leads general stellar rotation and angular-momentum evolution. Society 047 supplies solar internal-rotation measurements and inversion methods as a benchmark.
+- Society 037 leads stellar magnetic fields; Society 047 studies how magnetic fields perturb oscillations and complicate seismic inference, without claiming all magnetic-field physics.
+- Society 050 leads stellar evolution and model infrastructure. Society 047 supplies helioseismic constraints for solar calibration, equation-of-state, opacity, and evolutionary models.
+- Society 036 leads shared spectroscopic methods; surface composition and calibration inputs are coordinated with 036 and Society 045.
+- Society 048 owns stellar winds and mass loss. Society 047 may examine seismic precursors or interior drivers of activity, but does not own wind acceleration or mass-loss physics.
+- Planetary and terrestrial impacts of solar variability belong to Realms 3 and 4; space-weather operational services are interfaces, not the core scientific mandate.
+
+**Core research questions:**
+1. What do solar acoustic, surface-gravity, and inertial oscillations reveal about sound speed, density, stratification, and the dynamical state of the solar interior?
+2. How do differential rotation, meridional circulation, torsional oscillations, and near-surface shear vary with latitude, depth, and solar cycle?
+3. What is the structure and temporal behavior of the tachocline, and how do observations constrain competing solar-dynamo mechanisms?
+4. How do convection and large-scale flows transport angular momentum, heat, and magnetic flux, and which scales are accessible to current helioseismic measurements?
+5. How do active regions, sunspots, and magnetic fields perturb wave excitation, propagation, absorption, scattering, and mode coupling?
+6. What can helioseismic inversions establish about the solar abundance problem, opacity, equation of state, and the depth and helium content of the convection zone?
+7. Which signals can be robustly attributed to inertial modes, Rossby waves, or other weak large-scale motions rather than instrumental artifacts or analysis leakage?
+8. What limits current gravity-mode detection and what independent constraints can bound the radiative interior's rotation?
+9. How can multi-instrument observations and independent pipelines reduce systematic uncertainty and improve long-term continuity?
+
+**Seven research divisions:**
+1. **047-A — Global Oscillations and Mode Physics:** p, f, and candidate g modes; mode identification, excitation, damping, frequency shifts, splitting, and coupling.
+2. **047-B — Local Helioseismology and Active-Region Subsurface Structure:** time-distance analysis, ring diagrams, holography, wave travel times, magnetic perturbations, and active-region emergence.
+3. **047-C — Solar Internal Rotation and Large-Scale Flows:** differential rotation, torsional oscillations, meridional circulation, zonal flows, angular-momentum transport, and tachocline dynamics.
+4. **047-D — Structural Inversions, Equation of State and Opacity:** sound-speed and density profiles, convection-zone depth, helium abundance, opacity constraints, equation-of-state tests, and solar abundance discrepancy.
+5. **047-E — Convection, Inertial Modes and Subsurface Dynamics:** near-surface shear, convective spectra, inertial and Rossby modes, large-scale vorticity, and weak-flow detection.
+6. **047-F — Magnetic Perturbations, Solar Cycle and Dynamo Constraints:** seismic signatures of magnetic structures, cycle-dependent changes, dynamo-relevant flow patterns, and coordinated interpretation with Society 046.
+7. **047-G — Instrumentation, Inversion Validation and Open Data:** HMI, GONG, MDI, ground and space observations, pipeline comparisons, synthetic data, uncertainty budgets, and reproducible analysis.
+
+**Proposed research and education programs:**
+- **Solar Interior Inversion Reference Model:** maintain versioned reference inversions for sound speed, density, rotation, and convection-zone properties, with input datasets and uncertainty budgets.
+- **Global Mode Frequency and Splitting Archive:** curate mode tables and metadata across HMI, GONG, MDI, and successor observations, documenting leakage matrices, duty cycles, and calibration.
+- **Solar Internal Rotation Through the Cycle Observatory:** track zonal flows, torsional oscillations, meridional circulation, and shear-layer evolution using multiple independent pipelines.
+- **Near-Surface Shear Layer Benchmark:** compare ring-diagram, global-mode, and numerical approaches to the radial and latitudinal structure of the near-surface shear layer.
+- **Tachocline and Radiative Interior Constraint Program:** assemble robust constraints on deep rotation and structural transitions, separating detections from upper limits and model-dependent inferences.
+- **Solar Inertial and Rossby Mode Detection Challenge:** test mode-identification methods on blind synthetic and observational time series, quantify leakage and false-positive rates, and publish reproducible detections.
+- **Solar Abundance and Opacity Seismic Testbed:** compare solar models using alternative abundance mixtures, opacity tables, equations of state, and mixing prescriptions against common seismic diagnostics.
+- **Active-Region Subsurface Helioseismology Atlas:** link surface magnetic observations with subsurface flow and wave measurements while reporting magnetic contamination and inversion resolution.
+- **Multi-Instrument Cross-Calibration Network:** compare HMI, GONG, MDI legacy data, and future observations using shared intervals, common observables, and documented instrument changes.
+- **Open Helioseismology Training and Reproducibility Suite:** provide curated data subsets, analysis notebooks, synthetic benchmarks, uncertainty tutorials, and educational materials for students and researchers.
+
+**Methods and evidence standards:**
+- Clearly distinguish measured observables (Dopplergrams, intensity, mode frequencies, travel times, power spectra) from inferred quantities (flows, sound speed, density, rotation) and from physical interpretations (dynamo mechanisms, transport processes).
+- Report instrument, observing interval, cadence, duty cycle, spatial resolution, tracking and projection corrections, data version, and all quality filters.
+- Document mode identification, fitting windows, background model, leakage matrix, spatial apodization, temporal window, and treatment of magnetic regions.
+- For inversions, publish averaging kernels or equivalent resolution diagnostics, cross-talk estimates, regularization choices, reference model, boundary conditions, and propagated measurement errors.
+- Quantify systematic effects from surface terms, mode blending, magnetic activity, foreshortening, image distortion, calibration drift, data gaps, and finite observation length.
+- Do not interpret a localized inversion feature as a resolved physical structure unless the averaging kernel and spatial/temporal resolution support that claim.
+- Compare independent analysis pipelines and instruments. Agreement is not assumed when methods share common data or systematic errors.
+- For weak inertial or gravity-mode claims, report false-alarm procedures, leakage tests, null experiments, synthetic signal injection/recovery, and independent replication.
+- Distinguish a detected oscillation or flow pattern from its proposed excitation mechanism. Competing dynamo or convection explanations must remain explicit where evidence is not decisive.
+- For solar abundance and opacity constraints, state composition mixture, equation of state, opacity source, diffusion and mixing assumptions, and the diagnostics used. Do not treat one inversion as a unique solution.
+- Preserve raw and calibrated data provenance, code versions, analysis parameters, failed tests, and superseded results. Maintain reproducible workflows and machine-readable outputs.
+
+**Selected scientific starting literature and data resources:**
+- Kosovichev, A. G., Basu, S., Bekki, Y., et al. (2025). Structure and Dynamics of the Sun's Interior Revealed by the Helioseismic and Magnetic Imager. *Solar Physics, 300*, 70. https://doi.org/10.1007/s11207-025-02480-6
+- Mandal, K., Kosovichev, A. G., Pipin, V. V., & Korzennik, S. G. (2025). Investigating Variations in Solar Differential Rotation by Helioseismology. *The Astrophysical Journal, 993*, 71. https://doi.org/10.3847/1538-4357/ae061e
+- Sen, A., Rajaguru, S. P., Iyer, A. G., Chen, R., Zhao, J., & Kholikov, S. (2025). Solar Cycle Variations in Meridional Flows and Rotational Shear within the Sun's Near-surface Shear Layer. *The Astrophysical Journal Letters, 984*, L1. https://doi.org/10.3847/2041-8213/adc919
+- Rabello Soares, M. C., Basu, S., & Bogart, R. S. (2024). Exploring the Substructure of the Near-surface Shear Layer of the Sun. *The Astrophysical Journal, 967*, 143. https://doi.org/10.3847/1538-4357/ad3d59
+- Mandal, K., & Hanasoge, S. M. (2024). Probing Depth Variations of Solar Inertial Modes through Normal Mode Coupling. *The Astrophysical Journal, 967*, 46. https://doi.org/10.3847/1538-4357/ad391b
+- Hanasoge, S. M. (2026). Discovery of Thermal Rossby Waves and Evidence for Weak Large-scale Convection in the Solar Interior. *The Astrophysical Journal Letters, 997*, L22. https://doi.org/10.3847/2041-8213/ae3186
+- Buldgen, G., et al. (2024). Helioseismic inference of the solar radiative opacity. *Nature Communications*. https://doi.org/10.1038/s41467-024-54793-y
+- NASA Solar Dynamics Observatory / Helioseismic and Magnetic Imager (HMI); Global Oscillation Network Group (GONG); SOHO/Michelson Doppler Imager (MDI) archive; JSOC data systems; ESA/NASA Solar Orbiter context data. These are public scientific data resources, not project partnerships.
+
+**Potential historical contributors for educational context:** Robert B. Leighton (observed solar oscillations and foundational solar observations); Roger K. Ulrich (theoretical foundations of helioseismology); John W. Leibacher (solar oscillation research and community infrastructure); Franz-Ludwig Deubner (solar oscillation observations); Douglas O. Gough (stellar and solar oscillation theory); Jørgen Christensen-Dalsgaard (helio- and asteroseismic theory and inference). Describe contributions with historical precision.
+
+**Contemporary research candidates for independent profile verification:** Laurent Gizon (global and local helioseismology); Sarbani Basu (solar structure and inversions); Alexander G. Kosovichev (HMI helioseismology and solar dynamics); Shravan M. Hanasoge (solar convection and inertial modes); Rachel Howe (solar internal rotation and torsional oscillations); S. Paul Rajaguru (local helioseismology and flows); Yuto Bekki (solar interior modeling); Kiran Jain (GONG and helioseismic observations); Sylvain G. Korzennik (mode analysis and instrumentation); Lisa A. Upton (solar internal dynamics and observations). These are research leads only, not appointments, invitations, endorsements, or evidence of consent.
+
+**Performance and quality measures:**
+- Reference datasets with documented provenance, calibration, inversion kernels, and uncertainty budgets.
+- Cross-instrument and cross-pipeline reproducibility for key structural and flow inferences.
+- Quantified false-positive and recovery rates for weak-mode searches.
+- Benchmark coverage of near-surface shear, tachocline, convection, and solar-cycle flow measurements.
+- Publicly reproducible tests of opacity, equation-of-state, and abundance-mixture sensitivity.
+- Timely correction and versioning of mode catalogues, inversions, and model comparisons.
+- Education resources that clearly distinguish observation, inversion, and physical interpretation.
+
+**Society 047 legacy transfer note:** The former stellar-winds and mass-loss charter body is superseded here but its subject matter is not discarded. Stellar-wind driving, mass-loss rates, circumstellar outflows, and evolutionary mass-loss prescriptions are assigned to Society 048 — Society of Stellar Winds. Society 047 retains only the helioseismic study of internal processes that may relate to solar activity and cycle evolution; it does not own wind or mass-loss physics.
 
 ### 048 — Society of Stellar Winds
 
