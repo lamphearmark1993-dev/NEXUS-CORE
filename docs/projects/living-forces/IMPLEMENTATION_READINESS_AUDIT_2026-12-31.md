@@ -220,3 +220,13 @@ The charter contains seven research divisions, proposed research and education p
 The former neutron-star focus is preserved as legacy material and transferred to Society 032. Society 044 retains a limited interface concerning cluster environments that form, retain, or eject compact objects; it does not own neutron-star structure or pulsar astrophysics.
 
 **Status:** Society 044 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness (including final verification of the 2026 review citation), transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
+
+## 21. Superseding Society 045 charter progress
+
+The canonical Society 045 — Stellar Populations body has been rewritten to cover Galactic components and assembly, stellar ages and star-formation histories, chemical abundance patterns, resolved extragalactic populations, integrated-light population synthesis, IMF constraints, population dynamics and migration, and cross-survey statistical inference.
+
+The charter contains seven research divisions, ten proposed research and education programs, detailed provenance/selection-function and model-validation standards, historical foundations, contemporary research candidates, and selected 2024–2026 literature including APOKASC-3, J-PLUS DR3, resolved stellar-population histories, and chemical-enrichment frameworks.
+
+The former stellar-origin black-hole focus is preserved as legacy material and transferred to Society 034. Society 045 may use black-hole demographics as a population constraint in collaboration with 034, but it does not own black-hole physics. Abundance measurement methods remain with 036, nucleosynthetic yield theory with 035/Realm 8, and integrated stellar-evolution model infrastructure with 050.
+
+**Status:** Society 045 draft rewrite committed; independent scientific review, candidate verification, bibliography completeness, transfer-ledger implementation, and final editorial approval remain open. G1–G6 remain unpassed. No operational activation, appointment, partnership, funding, or endorsement is implied.
