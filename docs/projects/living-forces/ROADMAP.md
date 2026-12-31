@@ -62,7 +62,7 @@
 
 ## Phase 6 — Global establishment readiness
 
-Follow the [Global Establishment Program](GLOBAL_ESTABLISHMENT_PROGRAM.md) as the controlling implementation sequence. Use the [Founding Governance Package](FOUNDING_GOVERNANCE_PACKAGE.md) as the consolidated governance design for legal review and consultation. Complete its stage gates in order: baseline, legal route, governance adoption, core appointments, operational readiness, pilot evaluation, and evidence-based expansion.
+Follow the [Global Establishment Program](GLOBAL_ESTABLISHMENT_PROGRAM.md) as the controlling implementation sequence. The [Five Pilot Society Launch Charters](FIVE_PILOT_SOCIETY_LAUNCH_CHARTERS.md) define proposed initial pilots, subject to formal approval and activation conditions. Use the [Founding Governance Package](FOUNDING_GOVERNANCE_PACKAGE.md) as the consolidated governance design for legal review and consultation. Complete its stage gates in order: baseline, legal route, governance adoption, core appointments, operational readiness, pilot evaluation, and evidence-based expansion.
 
 **Exit evidence:** Each gate has dated supporting records, responsible approvers, and documented unresolved risks. A written plan alone does not pass a gate.
 
