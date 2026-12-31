@@ -158,11 +158,12 @@
 - **Starting evidence:** NASA/NSF solar-science institutional biographies and current research publications.
 
 ### 047 — Society of Helioseismology
-- **Historical legacy:** Robert Leighton (United States; solar oscillations and observational solar physics); Roger Ulrich (United States; theoretical foundations and interpretation of helioseismology).
-- **Contemporary candidates:** Laurent Gizon (Germany/France; helioseismology and solar interior); Yvonne Elsworth (United Kingdom; helioseismology and stellar/solar oscillations).
-- **Potential contribution:** Infer internal solar structure and dynamics from oscillations; quantify inversion limits and instrument systematics.
-- **Scope warning:** The existing detailed charter body is about stellar winds and mass loss, not helioseismology.
-- **Starting evidence:** Max Planck Institute for Solar System Research and university helioseismology profiles to be checked in the bibliography pass.
+- **Historical foundations:** Robert B. Leighton (solar oscillation observations); Roger K. Ulrich (theoretical foundations); John W. Leibacher (solar oscillations and community infrastructure); Franz-Ludwig Deubner (solar oscillation observations); Douglas O. Gough (oscillation theory); Jørgen Christensen-Dalsgaard (helio- and asteroseismic theory and inference).
+- **Contemporary research candidates:** Laurent Gizon (global/local helioseismology); Sarbani Basu (solar structure and inversions); Alexander G. Kosovichev (HMI helioseismology and solar dynamics); Shravan M. Hanasoge (solar convection and inertial modes); Rachel Howe (internal rotation and torsional oscillations); S. Paul Rajaguru (local helioseismology and flows); Yuto Bekki (solar interior modeling); Kiran Jain (GONG and helioseismic observations); Sylvain G. Korzennik (mode analysis and instrumentation); Lisa A. Upton (solar internal dynamics and observations).
+- **Potential contribution:** Infer solar internal structure, rotation, flows, convection, and dynamo-relevant dynamics from oscillations; validate inversion methods and quantify instrumental and analysis systematics.
+- **Verification requirements:** Confirm current institutional profiles, recent research fit, and bibliographic details before outreach. Candidate inclusion is not appointment, invitation, consent, affiliation, or endorsement.
+- **Legacy transfer:** The former Society 047 stellar-wind and mass-loss charter is assigned to Society 048. Society 047 does not own stellar-wind driving or mass-loss prescriptions.
+- **Starting evidence:** Kosovichev et al. (2025), Solar Physics, DOI 10.1007/s11207-025-02480-6; Mandal et al. (2025), ApJ, DOI 10.3847/1538-4357/ae061e; Sen et al. (2025), ApJL, DOI 10.3847/2041-8213/adc919; Hanasoge (2026), ApJL, DOI 10.3847/2041-8213/ae3186; NASA SDO/HMI and GONG public archives.
 
 ### 048 — Society of Stellar Winds
 - **Historical legacy:** Eugene Parker (United States; solar-wind theory); James Castor, Richard Abbott, and Richard Klein (United States; radiatively driven stellar-wind theory).
