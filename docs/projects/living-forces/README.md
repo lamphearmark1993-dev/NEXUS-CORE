@@ -61,6 +61,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Complete 500 Societies Master Directory](500_SOCIETIES_MASTER_DIRECTORY.md)
 - [Realm 1 Charter Pack — Cosmic Existence (001–025)](REALM_01_COSMIC_EXISTENCE_CHARTER_PACK.md)
 - [Realm 2 Charter Pack — Stars and Stellar Life Cycles (026–050)](REALM_02_STARS_AND_STELLAR_LIFE_CYCLES_CHARTER_PACK.md)
+- [Realm 3 Charter Pack — Earth and Planetary Systems (051–075)](REALM_03_EARTH_AND_PLANETARY_SYSTEMS_CHARTER_PACK.md)
 
 ## Non-negotiable principles
 
