@@ -1,5 +1,7 @@
 # Realm 6 Charter Pack — Oceans and Marine Existence (126–150)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -45,7 +47,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 ## 5. Individual society charters
 
-### 126. Society of Oceanography and Ocean Systems
+### 126 — Society of Physical Oceanography
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Oceanography and Ocean Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Integrate physical, chemical, geological, and biological study of ocean systems.
 
@@ -62,7 +66,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 127. Society of Marine Circulation and Currents
+### 127 — Society of Chemical Oceanography
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Circulation and Currents. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study surface and deep-ocean circulation, water masses, and exchanges.
 
@@ -79,7 +85,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 128. Society of Waves, Tides, and Coastal Dynamics
+### 128 — Society of Biological Oceanography
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Waves, Tides, and Coastal Dynamics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate waves, tides, storm surge processes, and coastal water motion.
 
@@ -96,7 +104,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 129. Society of Ocean Temperature and Heat Exchange
+### 129 — Society of Marine Geology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ocean Temperature and Heat Exchange. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study ocean heat content, thermal structure, and exchanges with atmosphere and ice.
 
@@ -113,7 +123,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 130. Society of Ocean Salinity and Water-Mass Chemistry
+### 130 — Society of Deep-Sea Ecosystems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ocean Salinity and Water-Mass Chemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine salinity patterns, mixing, and their role in ocean structure.
 
@@ -130,7 +142,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 131. Society of Marine Biogeochemistry
+### 131 — Society of Coral Reef Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Biogeochemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study carbon, nitrogen, phosphorus, silica, and other biogeochemical cycles at sea.
 
@@ -147,7 +161,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 132. Society of Ocean Carbon and Acidification
+### 132 — Society of Coastal Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ocean Carbon and Acidification. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate ocean carbon uptake, carbonate chemistry, and acidification effects.
 
@@ -164,7 +180,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 133. Society of Marine Oxygen and Deoxygenation
+### 133 — Society of Estuary Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Oxygen and Deoxygenation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study oxygen distribution, low-oxygen zones, ventilation, and biological consequences.
 
@@ -181,7 +199,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 134. Society of Phytoplankton and Primary Production
+### 134 — Society of Open Ocean Ecosystems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Phytoplankton and Primary Production. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study marine phytoplankton diversity, productivity, and environmental controls.
 
@@ -198,7 +218,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 135. Society of Marine Food Webs and Trophic Dynamics
+### 135 — Society of Polar Oceans
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Food Webs and Trophic Dynamics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate energy transfer, trophic relationships, and food-web change.
 
@@ -215,7 +237,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 136. Society of Coral Reef Systems
+### 136 — Society of Marine Mammals
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Coral Reef Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study coral reef ecology, resilience, biodiversity, and restoration evidence.
 
@@ -232,7 +256,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 137. Society of Deep-Sea Ecosystems
+### 137 — Society of Marine Fisheries Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Deep-Sea Ecosystems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate deep-sea habitats, biodiversity, and ecological processes.
 
@@ -249,7 +275,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 138. Society of Hydrothermal Vents and Cold Seeps
+### 138 — Society of Plankton Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Hydrothermal Vents and Cold Seeps. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study chemosynthetic ecosystems and geological-fluid interactions.
 
@@ -266,7 +294,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 139. Society of Polar Oceans and Sea-Ice Interfaces
+### 139 — Society of Marine Microbiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Polar Oceans and Sea-Ice Interfaces. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study Arctic and Antarctic marine systems, sea ice, and seasonal processes.
 
@@ -283,7 +313,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 140. Society of Marine Mammal Science
+### 140 — Society of Seafloor Mapping
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Mammal Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Support evidence-based study of marine mammals, behavior, health, and populations.
 
@@ -300,7 +332,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 141. Society of Marine Fish Diversity and Ecology
+### 141 — Society of Ocean Circulation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Fish Diversity and Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study marine fish diversity, life histories, habitats, and population ecology.
 
@@ -317,7 +351,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 142. Society of Marine Invertebrate Diversity
+### 142 — Society of Ocean-Atmosphere Exchange
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Invertebrate Diversity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study mollusks, crustaceans, cnidarians, echinoderms, and other marine invertebrates.
 
@@ -334,7 +370,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 143. Society of Marine Microbial Life
+### 143 — Society of Ocean Acidification
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Microbial Life. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate marine bacteria, archaea, viruses, and microbial community functions.
 
@@ -351,7 +389,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 144. Society of Seabed Geology and Marine Geophysics
+### 144 — Society of Marine Protected Areas
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Seabed Geology and Marine Geophysics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study seafloor structure, sediments, tectonic processes, and geophysical observations.
 
@@ -368,7 +408,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 145. Society of Marine Biodiversity and Biogeography
+### 145 — Society of Coastal Resilience
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Biodiversity and Biogeography. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document patterns of marine species diversity, distribution, and endemism.
 
@@ -385,7 +427,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 146. Society of Marine Protected Areas and Conservation
+### 146 — Society of Marine Migration
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Protected Areas and Conservation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Evaluate protected areas, conservation measures, connectivity, and outcomes.
 
@@ -402,7 +446,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 147. Society of Sustainable Fisheries and Aquaculture
+### 147 — Society of Sea-Level Processes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Sustainable Fisheries and Aquaculture. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Assess ecological sustainability, fisheries impacts, and responsible aquaculture evidence.
 
@@ -419,7 +465,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 148. Society of Marine Pollution and Debris
+### 148 — Society of Marine Biodiversity
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Pollution and Debris. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study plastics, chemicals, noise, nutrient pollution, and marine debris pathways.
 
@@ -436,7 +484,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 149. Society of Coastal Wetlands, Estuaries, and Mangroves
+### 149 — Society of Ocean Observation Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Coastal Wetlands, Estuaries, and Mangroves. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study estuaries, salt marshes, mangroves, and other coastal transition ecosystems.
 
@@ -453,7 +503,9 @@ This realm is not a regulator, maritime authority, emergency-response service, f
 
 **Measures of progress:** Transparent datasets or reviews where appropriate; documented methods; reproducibility; correction of errors; responsible collaboration; and clear communication of uncertainty.
 
-### 150. Society of Ocean Literacy, Observation, and Stewardship
+### 150 — Society of Marine Restoration
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ocean Literacy, Observation, and Stewardship. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Improve public understanding, responsible observation, data literacy, and ocean stewardship.
 
