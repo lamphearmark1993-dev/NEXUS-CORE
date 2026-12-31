@@ -55,6 +55,7 @@ No society, council, office, or rank is represented as legally established or oc
 - [Implementation roadmap](ROADMAP.md)
 - [Global Establishment Program](GLOBAL_ESTABLISHMENT_PROGRAM.md)
 - [Founding Governance Package](FOUNDING_GOVERNANCE_PACKAGE.md)
+- [Proposed Scientific Advisory Board Charter](SCIENTIFIC_ADVISORY_BOARD_CHARTER.md)
 - [Five Pilot Society Launch Charters](FIVE_PILOT_SOCIETY_LAUNCH_CHARTERS.md)
 - [Global contribution and capability registry](GLOBAL_CONTRIBUTION_REGISTRY.md)
 - [Founding candidate research register](FOUNDING_CANDIDATE_REGISTER.md)
