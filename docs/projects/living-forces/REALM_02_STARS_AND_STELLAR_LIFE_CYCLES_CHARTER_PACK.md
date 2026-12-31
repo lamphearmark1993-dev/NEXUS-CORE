@@ -435,16 +435,96 @@ These are initial authoritative starting points, not a systematic literature rev
 
 ### 036 — Society of Stellar Spectroscopy
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Rotation and Angular Momentum. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Rotation and Angular Momentum. Its rotation and angular-momentum transport mandate is superseded for Society 036 and is assigned to Society 038 — Stellar Rotation and Angular Momentum. Preserve that legacy focus in the audit and transfer ledger; do not erase it. Society 036 is the shared methods and evidence society for stellar spectroscopy. Applied spectroscopy remains embedded in specialist societies where it serves their scientific mandate.
 
-**Mandate:** Investigate stellar rotation, angular-momentum transport, and their effects on stellar structure, activity, and evolution.  
-**Boundary:** Rotation and internal transport in stars; planetary orbital dynamics are coordinated with Realm 3.  
-**Core questions:** How do stars gain and lose angular momentum? How does rotation change with age? How do internal transport processes affect evolutionary predictions?  
-**Programs and outputs:** Rotation measurement guide; age/rotation caveats resource; model comparison notebooks.  
-**Expertise:** Stellar dynamics, asteroseismology, time-domain astronomy, magnetohydrodynamics.  
-**Measures:** Method comparison; selection effects disclosed; reproducible parameter estimation.  
-**Collaborates with:** 027–029, 037, 038, 046, 050.
+**Mandate:** Develop, validate, compare, and teach the observational, instrumental, computational, and physical methods used to acquire and interpret stellar spectra across the electromagnetic spectrum. Establish reproducible standards for spectral classification, wavelength and flux calibration, continuum treatment, line identification and formation, radial-velocity measurement, atmospheric-parameter inference, abundance analysis, spectral synthesis, and uncertainty quantification.
 
+**Scope and boundaries:**
+- Leads general stellar spectroscopy methodology, including optical, ultraviolet, infrared, and high-resolution X-ray/EUV spectroscopy where stellar sources are involved; observing strategies; detector and instrument characterization; extraction and reduction; wavelength and flux calibration; telluric and interstellar correction; continuum normalization; line lists and atomic/molecular data; line-profile analysis; spectral classification; radial and projected rotational velocity measurement methods; spectral synthesis; stellar-atmosphere inference; and reproducibility across instruments, surveys, and analysis pipelines.
+- Includes methodological research on LTE and non-LTE assumptions, 1D and 3D atmosphere models, radiative transfer, line broadening, blending, microturbulence/macroturbulence, magnetic and pressure effects, stellar activity and spots, pulsational line-profile variability, spectral disentangling, and data-driven or machine-learning inference.
+- Stellar chemical-abundance and metallicity measurements are methodological subjects here, but the scientific interpretation of abundance patterns, Galactic chemical evolution, and stellar population history is led by Society 045 and coordinated with 035 and Realm 8.
+- Stellar rotation and angular-momentum evolution are led by Society 038. Society 036 may develop and validate spectroscopic rotation diagnostics, line broadening, and time-series methods but does not own rotation theory or evolution.
+- Specialist application ownership remains with the relevant society: 030 massive/supergiant stars; 031 white dwarfs; 032 neutron stars; 033 pulsars; 034 black holes; 037 stellar magnetic fields; 038 rotation; 039 binaries; 040 variables; 041–044 explosive and transient stellar events; 045 populations; 046 solar physics; 047–048 stellar environments, winds, and mass loss; 049 remnants; and 050 stellar evolution modeling.
+- Planetary and exoplanet atmospheric spectroscopy coordinates with Realm 3 and other relevant realms; this society contributes shared spectroscopic methods without taking ownership of planetary science.
+- Instrument-specific pipelines remain maintained by their respective observatory or survey teams. This society documents, benchmarks, and cross-validates public methods; it does not imply control over observatory data, proprietary software, or survey collaborations.
+
+**Core research questions:**
+1. How do spectral resolution, wavelength coverage, signal-to-noise ratio, detector response, instrumental profile, and observing cadence limit the physical quantities recoverable from stellar spectra?
+2. How can calibration, extraction, continuum placement, telluric correction, and sky/background subtraction be quantified and propagated into downstream physical inference?
+3. Under what conditions do LTE, non-LTE, hydrostatic, plane-parallel, spherical, 1D, or 3D atmosphere assumptions materially alter derived stellar parameters and line abundances?
+4. How should atomic and molecular line lists, oscillator strengths, collisional data, isotopic and hyperfine structure, and molecular opacity be validated and versioned?
+5. How can line blending, magnetic broadening, pressure broadening, rotation, turbulence, pulsation, winds, and unresolved multiplicity be disentangled without over-interpreting degenerate signals?
+6. How can spectral classification and inference pipelines remain calibrated across stellar types, metallicity ranges, evolutionary stages, instruments, and survey data releases?
+7. What is the appropriate role of data-driven and machine-learning methods, and how can training-set limitations, domain shift, label leakage, model opacity, and extrapolation be detected?
+8. How should spectral measurements be combined with photometry, astrometry, asteroseismology, polarimetry, and time-domain data while preserving provenance and correlated uncertainties?
+
+**Research divisions:**
+- **036-A — Instrumentation, Observing Design and Calibration:** spectral resolution and line-spread functions, wavelength solutions, flux standards, detector characterization, spectrograph stability, observing strategy, calibration transfer, and instrument cross-comparison.
+- **036-B — Spectral Reduction, Extraction and Data Quality:** bias/dark/flat correction, scattered light, cosmic-ray rejection, sky subtraction, order merging, extraction, resampling, covariance, quality flags, and reproducible data-reduction workflows.
+- **036-C — Stellar Atmospheres, Radiative Transfer and Spectral Synthesis:** atmosphere grids, radiative transfer, LTE/non-LTE, 1D/3D models, line formation, opacity, atomic/molecular data, synthetic spectra, and model validation.
+- **036-D — Spectral Classification and Stellar Parameter Inference:** spectral types, effective temperature, surface gravity, metallicity, abundance methods, Bayesian inference, degeneracy analysis, calibration against independent measurements, and uncertainty propagation.
+- **036-E — Line Profiles, Velocities and Time-Series Spectroscopy:** radial velocities, line broadening, projected rotation diagnostics, line-profile variability, pulsation signatures, winds, activity, spectral disentangling, and multi-epoch consistency.
+- **036-F — Multiwavelength Stellar Spectroscopy and Specialized Regimes:** ultraviolet, optical, near/mid/far-infrared, and high-energy stellar spectra; cool stars, hot stars, white dwarfs, neutron-star atmospheres, stellar coronae, and transient stellar spectra, in coordination with specialist societies.
+- **036-G — Survey Pipelines, Data-Driven Methods and Reproducibility:** large-scale spectral surveys, automated pipelines, machine learning, synthetic spectral emulators, domain adaptation, benchmark datasets, software validation, versioned data products, and open reproducible analysis.
+
+**Proposed research and education programs:**
+- **Stellar Spectrum Standards Library:** versioned reference spectra, line lists, calibration metadata, synthetic benchmarks, and documented limitations spanning representative stellar classes and wavelength regimes.
+- **Calibration and Reduction Intercomparison:** blind or semi-blind comparison of public reduction pipelines using shared test data, injected signals, and clearly defined metrics.
+- **Stellar Atmosphere Model Challenge:** compare atmosphere grids and radiative-transfer assumptions against benchmark stars with independent constraints, reporting systematic offsets and parameter domains where models are reliable.
+- **Spectral Line Formation Atlas:** explain line formation, blending, broadening, non-LTE effects, molecular features, and diagnostic sensitivity with traceable atomic/molecular data sources.
+- **Stellar Parameter Benchmark Set:** assemble benchmark stars with independently constrained temperatures, gravities, radii, masses, and where possible abundances; preserve disagreements rather than forcing artificial consensus.
+- **Radial Velocity and Line-Profile Validation Suite:** quantify precision, accuracy, zero-point drift, activity-induced signals, pulsational variability, and binary contamination using simulated and observed time series.
+- **Survey Cross-Match and Selection Audit:** compare public survey products only after documenting selection functions, resolution, wavelength coverage, quality flags, target selection, and release-specific calibrations.
+- **Open Spectroscopy Workflows:** provide reproducible notebooks and documented pipelines with software environments, code versions, data provenance, uncertainty propagation, and publication-ready validation outputs.
+- **Spectroscopy for All Stellar Societies:** supply reusable methods notes and specialist consultation templates for 030–050 without overriding each society's domain expertise.
+
+**Methods and evidence standards:** Preserve raw-to-derived provenance wherever data licences and access permit. Record instrument, setup, observing date, exposure details, spectral resolution, wavelength scale (air or vacuum), barycentric correction, flux standard, calibration files, reduction software/version, masks, continuum method, line list and atomic-data version, atmosphere grid, radiative-transfer assumptions, priors, fit statistic, covariance treatment, and quality flags. Distinguish precision from accuracy and random uncertainty from systematic error. Avoid treating pipeline outputs as direct observables: effective temperature, gravity, abundances, rotation, and activity indicators are model-dependent inferences. Report the valid parameter domain and flag extrapolation. For machine-learning products, document training labels, training-set coverage, validation design, domain shift, missing-data behavior, and uncertainty calibration. Do not merge catalogues or compare abundance scales without checking zero points, resolution, selection effects, and analysis assumptions. For time-series spectra, disclose cadence, window functions, aliases, instrumental drift, and activity/pulsation/binarity confounders. Maintain a clear distinction between spectroscopy's shared methods mandate and the specialist scientific interpretation owned by other societies.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Joseph von Fraunhofer (Germany, deceased):** systematic study of dark lines in the solar spectrum and foundational optical spectroscopy.
+- **Gustav Kirchhoff (Germany, deceased):** foundational spectroscopy and the laws connecting spectral lines with emission and absorption.
+- **Robert Bunsen (Germany, deceased):** experimental spectroscopy and its chemical-analysis foundations, in collaboration with Kirchhoff.
+- **Annie Jump Cannon (United States, deceased):** influential stellar spectral classification and the Harvard classification system.
+- **Cecilia Payne-Gaposchkin (United Kingdom/United States, deceased):** foundational physical interpretation of stellar spectra and stellar atmospheric composition.
+- **Henry Norris Russell (United States, deceased):** stellar classification, spectra, and the relation between stellar properties and evolutionary interpretation.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Sven Buder (Australia/Germany):** GALAH survey leadership and end-to-end high-resolution spectroscopy, survey pipelines, spectral synthesis, calibration, and data-driven methods.
+- **Rana Ezzeddine (United States):** quantitative stellar spectroscopy, non-LTE radiative transfer, stellar atmosphere models, and high-precision abundance methods.
+- **Nils Ryde (Sweden):** high-resolution near-infrared stellar spectroscopy and Galactic Center/bulge stellar observations.
+- **Peter Hauschildt (Germany):** PHOENIX stellar-atmosphere and spectral modeling, radiative transfer, and synthetic spectra across stellar classes.
+- **Klaus Werner (Germany):** quantitative spectroscopy and radiative-transfer analysis of white-dwarf and compact-object atmospheres; specialist application bridge to 031 and 032.
+- **Conny Aerts (Belgium/Netherlands):** high-resolution time-series spectroscopy and asteroseismic diagnostics; a methods contributor for pulsation and line-profile analysis, with rotation theory assigned to 038.
+- **Kenneth Gayley (United States):** radiative transfer and spectral-line diagnostics in massive-star winds; specialist bridge to 048.
+- **Nils?** Do not create duplicate candidate entries; the names above represent distinct proposed expertise areas.
+
+These individuals are research and possible consultation recommendations only. No person is represented as having agreed to participate, reviewed this charter, or endorsed the Living Forces Project. Verify current institutional roles, relevant publications, availability, and conflicts before outreach. Include independent reviewers who can challenge calibration, atmosphere, line-data, and inference assumptions.
+
+**Potential institutional and data connections (not partnerships):** Sloan Digital Sky Survey (SDSS/APOGEE), GALAH, Gaia archives and spectroscopic products, Gaia-ESO and 4MOST public releases as available, ESO Science Archive and instrument pipelines, NASA/ESA mission archives, public observatory archives, and community-maintained spectral synthesis and atmosphere-model repositories. Survey teams and observatories retain their own governance, release schedules, software, and data terms. No institutional relationship, endorsement, privileged access, or collaboration is implied.
+
+**Selected scientific starting literature and authoritative resources:**
+- SDSS Data Release 20, *APOGEE Pipeline* — current pipeline documentation, including visit combination, wavelength handling, calibration, and data products: https://www.sdss.org/dr20/software/pipelines/apogee/
+- SDSS Data Release 17, *Using APOGEE Spectra* — visit, combined, and pseudo-continuum-normalized spectral products: https://www.sdss4.org/dr17/irspec/spectra/
+- SDSS, *Using APOGEE Stellar Parameters* — calibrated versus raw-fit parameters and comparison to independent constraints: https://www.sdss4.org/dr17/irspec/parameters
+- GALAH Survey, *Data Release 3* — public spectra, atmospheric parameters, and elemental abundances for its published sample: https://www.galah-survey.org/dr3/overview/
+- GALAH Survey, *Survey Management* — transparent description of survey reduction and analysis responsibilities and the DR4 analysis approach: https://www.galah-survey.org/survey/structure/
+- European Southern Observatory, *X-shooter Science Data Processing* — pipeline products, calibration, extraction, and quality-control caveats: https://www.eso.org/observing/dfo/quality/XSHOOTER/pipeline/pipe_science.html
+- European Southern Observatory, *X-shooter Calibration Recipes* — flux and telluric standard calibration procedures: https://www.eso.org/observing/dfo/quality/XSHOOTER/pipeline/recipe_calib.html
+- *Data-Driven Methods in Spectroscopy*, Annual Review of Astronomy and Astrophysics (2025/2026 online publication) — strengths, biases, and complementary role of data-driven spectral models: https://www.annualreviews.org/content/journals/10.1146/annurev-astro-052722-095654
+- Rieke et al. (2024), *Absolute Calibration. IV. Use of G-type Stars as Primary Calibrators*, Astronomical Journal 167, 213: https://iopscience.iop.org/article/10.3847/1538-3881/ad24f7
+
+These resources are initial starting points, not a complete systematic review. Confirm exact release versions, article metadata, software licences, and any later updates before publication or operational adoption.
+
+**Performance measures:**
+- Reproducible reduction and inference workflows include provenance, versioning, and uncertainty propagation.
+- Benchmark comparisons quantify offsets and systematics across instruments, surveys, stellar types, and wavelength regimes.
+- Reference datasets include representative parameter domains and explicit quality/selection metadata.
+- Spectral classification and parameter products are validated against independent constraints where possible.
+- Data-driven models disclose training coverage, bias tests, uncertainty calibration, and extrapolation limits.
+- Applied methods are reusable across specialist societies while scientific ownership and interpretation boundaries remain clear.
+- Annual independent review covers calibration, line formation, atmosphere models, survey selection, and inference reproducibility.
+
+**Collaborates with:** 030–035, 037–050, Realm 3 for planetary/exoplanet applications, Realm 8 for atomic/molecular physics and radiative processes, and public survey/observatory data communities under their published access and collaboration rules.
 ### 037 — Society of Stellar Magnetism
 
 > **Legacy blueprint focus (preserved for traceability):** Society of Stellar Magnetic Fields. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
