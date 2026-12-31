@@ -538,16 +538,100 @@ These resources are initial starting points, not a complete systematic review. C
 
 ### 038 — Society of Stellar Rotation
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Variable Stars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Variable Stars. The former variability mandate is superseded for Society 038 and assigned to Society 040 — Variable Stars. Preserve the legacy material in the scope audit and transfer ledger. This society leads stellar rotation and angular-momentum evolution; variability and time-domain classification remain with 040, while rotational measurement techniques remain shared with 036.
 
-**Mandate:** Study stars whose observed brightness or spectra change over time, including pulsating, eruptive, eclipsing, and other variable systems.  
-**Boundary:** Stellar variability and time-domain methods; binary geometry is coordinated with 039.  
-**Core questions:** What physical mechanisms drive variability? How do cadence and selection affect detection? How can citizen-science observations be validated?  
-**Programs and outputs:** Variable-star observing curriculum; open light-curve analysis exercises; reproducible classification guide.  
-**Expertise:** Time-domain astronomy, photometry, stellar pulsation, statistics, data science.  
-**Measures:** Reproducible classifications; quality controls for contributed observations; clear cadence limitations.  
-**Collaborates with:** 033, 036–037, 039, 046, 049.
+**Mandate:** Understand how stars acquire, redistribute, and lose angular momentum from formation through their final evolutionary stages, and determine how rotation modifies stellar structure, internal mixing, magnetic activity, mass loss, oscillations, binary interaction, and observable evolution. Integrate theory, numerical simulation, and observational constraints to develop physically testable models of rotation across stellar masses and evolutionary states.
 
+**Scope and boundaries:**
+- Leads stellar rotation as a physical process: initial angular-momentum distribution, surface and internal rotation, differential rotation, angular-momentum transport, rotational instabilities, rotationally induced mixing, magnetic braking, spin-down, spin-up, and the coupling of rotation with stellar structure and evolution.
+- Includes rotation in pre-main-sequence stars, main-sequence stars, evolved stars, massive stars, low-mass stars, and stellar remnants where the relevant question concerns stellar rotational history or angular-momentum evolution. Specialist compact-object spin physics is coordinated with 031–034 and 049.
+- Studies internal transport by hydrodynamic instabilities, meridional circulation, shear, internal gravity waves, magnetic stresses, magnetohydrodynamic processes, and other proposed mechanisms. Competing mechanisms must be tested against observational constraints rather than assumed universal.
+- Covers rotationally induced chemical mixing and its effects on stellar lifetimes, core size, surface abundances, and remnant angular momentum. Detailed nucleosynthesis and population-level chemical evolution remain with 035, 045, and Realm 8.
+- Includes angular-momentum loss through magnetized winds and mass loss, including mass- and rotation-dependent braking, weakened braking regimes, and the interaction between rotation and magnetic activity. Stellar magnetic-field generation and topology are led by 037; solar-specific rotation and dynamo observations coordinate with 046.
+- Includes rotation in binary and multiple systems where tides, mass transfer, accretion, or mergers change stellar spin. Orbital architecture and general binary dynamics are led by 039; exoplanetary orbital dynamics remain in Realm 3.
+- Does not own the general classification of variable stars, pulsation taxonomy, eclipsing-binary classification, or time-domain survey operations; these belong to 040 and 039. Rotation signatures in spectra, photometry, and asteroseismic data are shared methods with 036 and 040.
+- Stellar evolution models and their integrated predictions are coordinated with 050; stellar population and age-distribution inference with 045; stellar magnetism with 037; winds and mass loss with 048; and progenitor/remnant outcomes with 041, 049, and 050.
+
+**Core research questions:**
+1. What initial rotation distributions emerge from star formation, disk interaction, accretion, and early magnetic coupling, and how do they depend on mass, environment, and multiplicity?
+2. How is angular momentum transported between stellar cores and envelopes during core hydrogen burning, post-main-sequence evolution, giant phases, and late stellar evolution?
+3. Which combination of hydrodynamic instabilities, internal gravity waves, magnetic stresses, and other mechanisms can explain observed internal rotation profiles across stellar mass and evolutionary state?
+4. How do rotation and rotationally induced mixing alter convective-core sizes, chemical gradients, main-sequence lifetimes, surface abundances, and final remnant properties?
+5. How do magnetized winds remove angular momentum, and under what conditions does magnetic braking weaken, saturate, or depart from simple empirical spin-down laws?
+6. How can asteroseismology, spectroscopy, photometric modulation, interferometry, and spectropolarimetry jointly constrain internal and surface rotation while accounting for inclination and selection biases?
+7. How do tidal synchronization, mass transfer, accretion, and mergers alter stellar spins, and how should these effects be represented in single-star and binary evolution models?
+8. How does rotation evolve in massive stars and what consequences follow for mass loss, mixing, core structure, supernova progenitors, compact remnants, and gravitational-wave source populations?
+9. How do rotation, magnetic activity, and stellar age interact, and where do gyrochronology relations remain reliable or fail?
+10. What reproducible observational benchmarks are needed to calibrate rotation prescriptions in stellar evolution codes across the full range of stellar masses?
+
+**Research divisions:**
+- **038-A — Initial Rotation and Pre-Main-Sequence Angular Momentum:** protostellar inheritance, disk locking and disk dispersal, accretion histories, young clusters, rotation distributions, and early angular-momentum evolution.
+- **038-B — Internal Angular-Momentum Transport:** differential rotation, core-envelope coupling, shear instabilities, meridional circulation, internal gravity waves, magnetic transport, hydrodynamic and magnetohydrodynamic simulations, and asteroseismic constraints.
+- **038-C — Rotational Mixing and Stellar Structure:** chemical transport, convective boundaries, core growth, rotationally modified lifetimes, surface abundance signatures, and coupling to stellar evolution models.
+- **038-D — Magnetic Braking, Winds and Spin-Down:** magnetized stellar winds, braking laws, saturation, weakened braking, mass dependence, age-rotation relations, and coordination with 037 and 048.
+- **038-E — Asteroseismology and Internal Rotation Diagnostics:** rotational splittings, gravity-mode and pressure-mode diagnostics, mixed modes, inversion methods, mode identification, inclination effects, and validation of inferred internal rotation profiles.
+- **038-F — Surface Rotation, Activity and Observational Methods:** spot modulation, projected rotation from spectral line broadening, rotation periods, interferometric constraints, activity indicators, spectropolarimetric context, and cross-survey calibration with 036 and 037.
+- **038-G — Rotation in Massive, Evolved and Interacting Stars:** rotation of massive stars, evolved stars, compact-remnant progenitors, tides, accretion-driven spin-up, merger products, and angular-momentum budgets across binary evolution, coordinated with 039, 041, 048–050.
+
+**Proposed research and education programs:**
+- **Stellar Rotation Benchmark Atlas:** a curated collection of stars with rotation constraints, age estimates, masses, evolutionary states, inclination information, and transparent provenance; distinguish direct observables from model-dependent inference.
+- **Core-to-Surface Rotation Observatory:** compare asteroseismic internal-rotation measurements with stellar evolution and transport models across main-sequence, subgiant, and giant phases.
+- **Angular-Momentum Transport Model Challenge:** benchmark competing transport prescriptions against common observational targets and publish model residuals, parameter assumptions, and uncertainty budgets.
+- **Magnetic Braking and Spin-Down Program:** evaluate rotation-age relations across mass and evolutionary state, including weakened-braking candidates and the effects of magnetic topology, activity, and selection.
+- **Young-Star Rotation and Disk-Evolution Archive:** compare rotation distributions in star-forming regions and open clusters while documenting age, membership, extinction, multiplicity, and detection completeness.
+- **Massive-Star Rotation and Mixing Program:** integrate asteroseismic, spectroscopic, photometric, and binary constraints to test internal mixing, core growth, and angular-momentum retention.
+- **Binary Spin Exchange Observatory:** document tidal synchronization, accretion, mass transfer, and merger-driven spin changes using well-characterized systems in partnership with 039.
+- **Open Rotation Inference Workflows:** provide reproducible notebooks for period estimation, rotational splitting, projected rotation, inclination, gyrochronology, and uncertainty propagation.
+- **Rotation Model Interface for Society 050:** publish versioned prescriptions and calibration tables that stellar evolution modelers can test, without claiming a single prescription is universally valid.
+
+**Methods and evidence standards:** Separate directly measured quantities (for example, photometric periodicity, line broadening, rotational splittings, or interferometric oblateness) from inferred equatorial velocity, inclination, internal rotation profile, angular-momentum transport efficiency, and age. Report the assumptions used to identify spot modulation, distinguish rotation from pulsation or aliases, model differential rotation, infer inclination, and correct for instrumental broadening. For asteroseismology, document mode identification, frequency resolution, rotational-splitting model, inclination dependence, mixed-mode treatment, and inversion limitations. For gyrochronology, disclose calibration domain, mass/temperature range, metallicity, age regime, activity selection, and known weakened-braking or convergence limitations. For theoretical transport models, publish governing equations, numerical resolution, boundary conditions, transport coefficients, magnetic assumptions, and calibration datasets. Preserve competing physical explanations and quantify where current models fail. Do not infer internal rotation from surface period alone.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Andrew Skumanich (United States, deceased):** foundational empirical relation between stellar rotation, age, and chromospheric activity.
+- **Eugene N. Parker (United States, deceased):** foundational solar/stellar wind and magnetohydrodynamic theory relevant to angular-momentum loss.
+- **John N. Bahcall (United States, deceased):** major contributions to solar structure and neutrino astrophysics; include only for relevant stellar-interior modeling context, not as a specialist rotation authority.
+- **George W. Collins II (United States, deceased):** stellar rotation, distorted stellar structure, and theoretical modeling of rapidly rotating stars.
+- **Jean-Louis Tassoul (France/Canada, deceased):** stellar rotation, internal transport, and theoretical treatment of rotating stellar interiors.
+- **Donald D. Clayton (United States, deceased):** stellar evolution and nucleosynthesis context where rotational mixing changes yields; cross-reference rather than assign core rotation leadership.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Conny Aerts (Belgium):** asteroseismology, internal stellar rotation, angular-momentum transport, and calibration of stellar evolution models.
+- **Stéphane Mathis (France):** theoretical angular-momentum transport, stellar fluid dynamics, and rotational evolution.
+- **Tamara M. Rogers (United States):** internal gravity waves and transport processes in stellar interiors.
+- **Jennifer L. van Saders (United States):** stellar rotation, magnetic braking, gyrochronology, and weakened braking.
+- **Sabrina L. H. te?** Omit uncertain or unverified names; do not include a candidate without a traceable research connection.
+- **Dennis Stello (Australia):** asteroseismology, internal stellar properties, and large-scale analysis of Kepler/TESS data.
+- **Andrew Tkachenko (Belgium):** asteroseismic modeling of rotating stars, gravito-inertial modes, and stellar interior constraints.
+- **Richard H. D. Townsend (United States):** theoretical and computational stellar astrophysics, rapid rotation, oscillations, and stellar evolution modeling.
+- **Jørgen Christensen-Dalsgaard (Denmark):** helio- and asteroseismology, stellar structure, and oscillation-based interior diagnostics.
+- **Søren Frandsen (Denmark):** asteroseismology and stellar oscillation observations; verify current research role and availability before outreach.
+
+These people are research references and possible future consultation candidates only. No consent, appointment, review, institutional affiliation, or endorsement of the Living Forces Project is implied. Verify current roles, publication fit, availability, and conflicts before outreach. Seek independent review from researchers who support different physical explanations for angular-momentum transport and magnetic braking.
+
+**Potential institutional and data connections (not partnerships):** NASA Kepler and TESS public data archives; ESA Gaia and PLATO mission resources as released; ground-based asteroseismic and spectroscopic archives; open cluster rotation datasets; public stellar evolution codes and model grids; and peer-reviewed repositories of rotation and oscillation measurements. Access, licences, and collaboration terms remain controlled by their respective providers. No institutional relationship or privileged data access is implied.
+
+**Selected scientific starting literature and authoritative resources:**
+- Aerts, C., Mathis, S., & Rogers, T. M. (2019), *Angular Momentum Transport in Stellar Interiors*, Annual Review of Astronomy and Astrophysics 57, 35–78: https://doi.org/10.1146/annurev-astro-091918-104359
+- Aerts, C. & Tkachenko, A. (2023), *Asteroseismic Modelling of Fast Rotators and its Opportunities for Astrophysics*: https://arxiv.org/abs/2311.08453
+- Saunders, N. et al. (2024), *Stellar Cruise Control: Weakened Magnetic Braking Leads to Sustained Rapid Rotation of Old Stars*, Astrophysical Journal 962, 138: https://doi.org/10.3847/1538-4357/ad1516
+- *Scaling and Evolution of Stellar Magnetic Activity* (2024), Space Science Reviews: https://doi.org/10.1007/s11214-023-01016-3
+- Skoutnev, V. A. & Beloborodov, A. M. (2025), *Magnetic Webs in Stellar Radiative Zones*, Astrophysical Journal Letters 989, L4: https://doi.org/10.3847/2041-8213/adefda
+- Aerts, C. et al. (2023), *A Calibration Point for Stellar Evolution from Massive Star Asteroseismology*: https://arxiv.org/abs/2306.11798
+- European Research Council, *Asteroseismology Shakes Up Theory of Stellar Evolution*: https://erc.europa.eu/projects-statistics/science-stories/asteroseismology-shakes-theory-stellar-evolution
+- KU Leuven, *4D-STAR: Lifting Stellar Structure and Evolution to Higher Dimensions in the Era of Space Asteroseismology*: https://fys.kuleuven.be/ster/education/seminars/abstract-conny-aerts
+
+These are selected starting points, not a systematic review. Verify bibliographic metadata, current mission status, data-release versions, and later corrections before publication or operational adoption.
+
+**Performance measures:**
+- Rotation measurements report observational method, inclination limitations, cadence, and systematic uncertainty.
+- Internal-rotation benchmarks cover multiple stellar masses and evolutionary stages, with explicit selection functions.
+- Angular-momentum transport models are tested against common data and publish assumptions, residuals, and failure domains.
+- Magnetic-braking prescriptions are validated across age, mass, and activity regimes without assuming universal gyrochronology.
+- Rotation-induced mixing prescriptions are traceable to observations and consistently versioned for use by Society 050.
+- Binary spin-exchange case studies document orbital and stellar parameter uncertainties and coordinate with 039.
+- Annual independent review includes observational asteroseismologists, stellar-structure modelers, magnetohydrodynamic theorists, and critics of prevailing transport prescriptions.
+
+**Collaborates with:** 030, 036–037, 039–040, 041, 045–046, 048–050, Realm 3 exoplanet host-star studies, and Realm 8 fluid dynamics, plasma physics, and fundamental transport theory.
 ### 039 — Society of Binary Star Systems
 
 > **Legacy blueprint focus (preserved for traceability):** Society of Binary and Multiple Star Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
