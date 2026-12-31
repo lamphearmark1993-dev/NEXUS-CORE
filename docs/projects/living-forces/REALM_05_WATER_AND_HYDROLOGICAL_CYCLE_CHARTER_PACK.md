@@ -1,5 +1,7 @@
 # Realm 5 Charter Pack — Water and the Hydrological Cycle (Societies 101–125)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **Project:** The Living Forces Project — 500 Societies of Life  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -64,7 +66,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 
 ## 2. Society blueprints
 
-### 101 — Society of the Hydrological Cycle
+### 101 — Society of Hydrological Cycle
+
+> **Legacy blueprint focus (preserved for traceability):** Society of the Hydrological Cycle. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study the movement and storage of water among atmosphere, land, surface water, groundwater, ice, and living systems.  
 **Boundary:** Integrated water-cycle framework; detailed atmospheric processes coordinate with Realm 4 and ocean processes with Realm 6.  
 **Core questions:** How do water fluxes connect different reservoirs? How do human and natural processes alter cycle pathways? How are water budgets estimated?  
@@ -73,7 +78,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Fluxes and storage clearly distinguished; assumptions and uncertainty documented.  
 **Collaborates with:** 102–105, 111, 121, Realms 4, 6, and 19.
 
-### 102 — Society of Evaporation and Evapotranspiration
+### 102 — Society of Watershed Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evaporation and Evapotranspiration. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Examine evaporation from water and land surfaces and evapotranspiration from soils and vegetation.  
 **Boundary:** Surface-to-atmosphere water fluxes; plant physiology coordinates with Realm 14 and atmospheric boundary layers with Realm 4.  
 **Core questions:** How do energy, humidity, wind, and vegetation control water loss? How are actual and potential evapotranspiration estimated?  
@@ -82,7 +90,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Methods and reference conditions stated; estimates not confused with direct measurements.  
 **Collaborates with:** 101, 103–104, 110, 121, Realms 4 and 14.
 
-### 103 — Society of Precipitation, Infiltration, and Recharge
+### 103 — Society of River Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Precipitation, Infiltration, and Recharge. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study how precipitation reaches the land surface, enters soils, replenishes shallow storage, and contributes to groundwater recharge.  
 **Boundary:** Terrestrial water entry and recharge; cloud formation and precipitation physics coordinate with Realm 4.  
 **Core questions:** How do soil, vegetation, geology, and land use affect infiltration? What controls recharge timing and magnitude?  
@@ -91,7 +102,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Recharge estimates include assumptions; local geology and land cover documented.  
 **Collaborates with:** 101–102, 108–110, 111, Realm 4 and Realm 7.
 
-### 104 — Society of Runoff and Surface Flow
+### 104 — Society of Lake Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Runoff and Surface Flow. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate overland flow, runoff generation, drainage pathways, and the movement of water across land surfaces.  
 **Boundary:** Surface runoff processes; channelized river systems coordinate with 105 and flood hazards with 121.  
 **Core questions:** How do rainfall intensity, soil, slope, and land cover influence runoff? How do urban surfaces change flow pathways?  
@@ -100,7 +114,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Model inputs and calibration disclosed; local conditions not overgeneralized.  
 **Collaborates with:** 103, 105–106, 111, 121, Realm 7.
 
-### 105 — Society of Rivers and Streams
+### 105 — Society of Wetland Hydrology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Rivers and Streams. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study river and stream systems, channel processes, flow regimes, connectivity, and freshwater transport.  
 **Boundary:** Inland flowing waters; estuarine and ocean processes coordinate with Realm 6.  
 **Core questions:** How do discharge and channel form interact? How do rivers connect landscapes? How do flow alterations affect sediment and habitats?  
@@ -109,7 +126,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Gauge records and rating-curve limitations stated; ecological context included where appropriate.  
 **Collaborates with:** 104, 106–107, 111–113, 118, Realm 16.
 
-### 106 — Society of Lakes and Inland Waters
+### 106 — Society of Groundwater Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Lakes and Inland Waters. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study lakes and other inland standing waters, including their hydrology, mixing, stratification, chemistry, and water balance.  
 **Boundary:** Inland standing waters; marine and coastal lagoons coordinate with Realm 6.  
 **Core questions:** How do lakes mix and stratify? What controls water residence time? How do catchments influence lake conditions?  
@@ -118,7 +138,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Sampling depth and season documented; lake-specific conditions retained.  
 **Collaborates with:** 105, 107, 112–114, 118, Realm 16.
 
-### 107 — Society of Wetlands and Marsh Hydrology
+### 107 — Society of Aquifer Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Wetlands and Marsh Hydrology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Understand the hydrology of wetlands, marshes, swamps, peatlands, and other water-saturated landscapes.  
 **Boundary:** Wetland water regimes and storage; wetland biodiversity coordinates with Realms 13–16.  
 **Core questions:** What controls wetland hydroperiods? How do wetlands exchange surface and groundwater? How do drainage and restoration alter hydrology?  
@@ -127,7 +150,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Wetland types and seasonal context identified; restoration claims evidence-graded.  
 **Collaborates with:** 105–106, 110–113, 118–119, Realm 16.
 
-### 108 — Society of Groundwater and Aquifers
+### 108 — Society of Glaciers and Ice Sheets
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Groundwater and Aquifers. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study groundwater occurrence, aquifer structure, recharge, storage, flow, and discharge.  
 **Boundary:** Groundwater systems; subsurface geology and mineral controls coordinate with Realm 7.  
 **Core questions:** How do aquifer properties govern flow and storage? How are groundwater levels monitored? What limits sustainable-yield estimates?  
@@ -136,7 +162,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Well construction and measurement metadata preserved; uncertainty in aquifer boundaries and storage stated.  
 **Collaborates with:** 103, 109–110, 112, 120, Realm 7.
 
-### 109 — Society of Springs, Seeps, and Groundwater Discharge
+### 109 — Society of Snow Hydrology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Springs, Seeps, and Groundwater Discharge. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Investigate springs, seeps, and other natural expressions of groundwater discharge.  
 **Boundary:** Groundwater emergence and associated systems; cave and karst geology coordinate with Realm 7.  
 **Core questions:** What controls spring flow and chemistry? How do recharge areas connect to discharge sites? How can sensitive springs be protected?  
@@ -145,7 +174,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Sensitive locations protected; sampling and access permissions documented.  
 **Collaborates with:** 108, 110–112, 118, Realm 7 and Realm 16.
 
-### 110 — Society of Soil Moisture and Vadose-Zone Water
+### 110 — Society of Rainfall and Runoff
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Soil Moisture and Vadose-Zone Water. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study water in soils and the unsaturated zone between the land surface and groundwater.  
 **Boundary:** Soil-water storage and movement; soil formation and mineral processes coordinate with Realm 7 and plant interactions with Realm 14.  
 **Core questions:** How does soil texture control water retention? How does water move through unsaturated materials? How do soil-moisture observations support drought and land-surface analysis?  
@@ -154,7 +186,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Sensor calibration and depth documented; point measurements not treated as universal field conditions.  
 **Collaborates with:** 102–104, 107–108, 121, Realms 7 and 14.
 
-### 111 — Society of Watersheds and Drainage Basins
+### 111 — Society of Flood Processes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Watersheds and Drainage Basins. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study watersheds as connected land areas that collect and route water toward shared drainage outlets.  
 **Boundary:** Watershed systems and basin-scale synthesis; river channel science coordinates with 105.  
 **Core questions:** How do topography, land cover, soils, and infrastructure shape basin response? How are watershed boundaries mapped?  
@@ -163,7 +198,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Map scale and data sources disclosed; boundaries verified against authoritative datasets where possible.  
 **Collaborates with:** 103–107, 112–121, Realms 4, 7, and 16.
 
-### 112 — Society of Water Quality and Freshwater Chemistry
+### 112 — Society of Drought Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Water Quality and Freshwater Chemistry. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study the physical and chemical characteristics of freshwater and the processes that influence water quality.  
 **Boundary:** Freshwater chemistry and measurement literacy; broader chemical principles coordinate with Realm 8 and public-health determinations with competent authorities.  
 **Core questions:** How do pH, conductivity, dissolved oxygen, nutrients, and contaminants vary? How do sampling and preservation affect results?  
@@ -172,7 +210,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Methods, detection limits, sample handling, and quality controls disclosed; no unsupported drinking-water safety conclusions.  
 **Collaborates with:** 105–109, 113–115, 120, Realm 8.
 
-### 113 — Society of Freshwater Sediment and Nutrient Transport
+### 113 — Society of Water Quality
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Freshwater Sediment and Nutrient Transport. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Examine the movement and transformation of sediment and nutrients through rivers, lakes, wetlands, and connected catchments.  
 **Boundary:** Inland sediment and nutrient pathways; marine deposition and coastal processes coordinate with Realm 6.  
 **Core questions:** How are sediments mobilized and deposited? How do nutrients move through catchments? What controls retention and release?  
@@ -181,7 +222,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Sampling and analytical methods stated; source attribution appropriately qualified.  
 **Collaborates with:** 105–107, 111–112, 118, Realms 7 and 16.
 
-### 114 — Society of Freshwater Temperature and Thermal Regimes
+### 114 — Society of Water Chemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Freshwater Temperature and Thermal Regimes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study temperature patterns in rivers, lakes, groundwater-fed systems, and other inland waters.  
 **Boundary:** Freshwater thermal conditions; atmospheric drivers coordinate with Realm 4 and biological responses with Realms 9–16.  
 **Core questions:** How do depth, flow, shade, groundwater, and weather affect temperature? How do thermal regimes vary seasonally?  
@@ -190,7 +234,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Sensor placement and time intervals documented; thermal thresholds tied to specific evidence.  
 **Collaborates with:** 105–107, 112, 118, Realms 4 and 16.
 
-### 115 — Society of Freshwater Contaminants and Pollution Pathways
+### 115 — Society of Water Resources Modelling
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Freshwater Contaminants and Pollution Pathways. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study contaminant sources, transport, persistence, transformation, and monitoring in freshwater systems.  
 **Boundary:** Environmental contaminant pathways; toxicology and human-health interpretation require qualified specialists and competent authorities.  
 **Core questions:** How do contaminants enter water systems? How do they move and transform? What sampling designs can detect them reliably?  
@@ -199,7 +246,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Claims tied to analyte-specific evidence; detection limits and uncertainty reported; no unverified health assurances.  
 **Collaborates with:** 108, 112–113, 120, Realms 7 and 8.
 
-### 116 — Society of Snowpack and Seasonal Water Storage
+### 116 — Society of Freshwater Biodiversity
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Snowpack and Seasonal Water Storage. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study seasonal snow accumulation, snow properties, melt processes, and the contribution of snowpack to water availability.  
 **Boundary:** Snow as terrestrial water storage; atmospheric snowfall processes coordinate with Realm 4 and glacier ice with 117.  
 **Core questions:** How do snow density and structure affect stored water? How do melt timing and rain-on-snow events alter runoff?  
@@ -208,7 +258,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Snow measurements and retrieval uncertainty stated; regional transferability qualified.  
 **Collaborates with:** 101, 103–105, 117, 121, Realm 4.
 
-### 117 — Society of Glaciers and Ice-Driven Hydrology
+### 117 — Society of Stream Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Glaciers and Ice-Driven Hydrology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study glaciers, icefields, and their role in freshwater storage, runoff, landscape processes, and long-term water availability.  
 **Boundary:** Glacial hydrology; ice-sheet and polar-ocean interactions coordinate with Realm 6 and cryospheric planetary comparisons with Realm 3.  
 **Core questions:** How do glaciers accumulate and lose mass? How does meltwater move through glacier systems? How do glacier changes affect downstream water regimes?  
@@ -217,7 +270,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Mass-balance methods and time periods documented; projections separated from observations.  
 **Collaborates with:** 105, 116, 121, Realms 3, 4, 6, and 19.
 
-### 118 — Society of Freshwater Ecosystem Hydrology
+### 118 — Society of Water Infrastructure Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Freshwater Ecosystem Hydrology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Explore how water quantity, timing, connectivity, and physical conditions shape freshwater habitats and ecological processes.  
 **Boundary:** Hydrological drivers of freshwater ecosystems; species biology and ecosystem assessment coordinate with Realms 9–16.  
 **Core questions:** How do flow regimes support habitat diversity? How do flood pulses and seasonal connectivity influence freshwater life?  
@@ -226,7 +282,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Ecological claims supported by domain evidence; local and seasonal context preserved.  
 **Collaborates with:** 105–107, 109, 113–114, 119, Realm 16.
 
-### 119 — Society of Floodplains and River-Wetland Connectivity
+### 119 — Society of Desalination Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Floodplains and River-Wetland Connectivity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study the exchange of water, sediment, nutrients, and organisms between rivers and connected floodplains and wetlands.  
 **Boundary:** Inland floodplain processes; coastal flood dynamics coordinate with Realm 6.  
 **Core questions:** How do floodplains store and convey water? How does channel modification alter connectivity? What evidence supports restoration approaches?  
@@ -235,7 +294,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Floodplain maps and event context documented; restoration outcomes evaluated rather than assumed.  
 **Collaborates with:** 105, 107, 111, 113, 118, 121.
 
-### 120 — Society of Water Resources and Sustainable Use
+### 120 — Society of Water Reuse
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Water Resources and Sustainable Use. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study freshwater availability, withdrawals, allocation concepts, conservation, and the evidence needed for sustainable water-use decisions.  
 **Boundary:** Research and public literacy on water resources; legal authority, allocation decisions, and utility operations remain with legitimate governments, rights holders, and service providers.  
 **Core questions:** How are water budgets developed? How do withdrawals affect surface and groundwater systems? What makes conservation equitable and effective?  
@@ -244,7 +306,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Assumptions and stakeholder impacts disclosed; local law and rights acknowledged; no authority claimed to allocate water.  
 **Collaborates with:** 108, 111–115, 121–125, Realms 6 and 16.
 
-### 121 — Society of Droughts, Floods, and Hydrological Extremes
+### 121 — Society of Water Security
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Droughts, Floods, and Hydrological Extremes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study extreme hydrological conditions, including river floods, flash floods, prolonged low flows, and water scarcity.  
 **Boundary:** Hydrological hazards and indicators; meteorological drivers coordinate with Realm 4 and official warnings with competent agencies.  
 **Core questions:** How are hydrological extremes defined? How do catchment conditions shape flood response? How are drought indicators combined across water stores?  
@@ -253,7 +318,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Definitions, baselines, and return-period assumptions stated; educational content directs people to official alerts and local instructions.  
 **Collaborates with:** 104–105, 108, 111, 116–120, Realms 4 and 19.
 
-### 122 — Society of Water Monitoring, Gauging, and Instrumentation
+### 122 — Society of Catchment Restoration
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Water Monitoring, Gauging, and Instrumentation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Improve understanding of instruments and methods used to measure water levels, discharge, groundwater, precipitation inputs, snow, and water quality.  
 **Boundary:** Monitoring methods and data quality; interpretation of specialized measurements remains with relevant societies.  
 **Core questions:** How are gauges calibrated? What errors affect discharge estimates? How can sensor networks be validated and maintained?  
@@ -262,7 +330,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Calibration and maintenance records emphasized; data gaps and uncertainty documented.  
 **Collaborates with:** All Realm 5 societies and authorized monitoring networks.
 
-### 123 — Society of Water Mapping, Remote Sensing, and Data Systems
+### 123 — Society of Urban Hydrology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Water Mapping, Remote Sensing, and Data Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Study mapping and remote-sensing methods for surface water, soil moisture, snow, ice, groundwater proxies, and watershed change.  
 **Boundary:** Geospatial observation and data systems; specialist interpretation coordinates with each subject society.  
 **Core questions:** What can satellites measure directly or infer indirectly? How do spatial resolution and cloud cover affect products? How can datasets be combined responsibly?  
@@ -271,7 +342,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Product algorithms and limitations cited; sensitive locations protected; data licences respected.  
 **Collaborates with:** All Realm 5 societies, Realms 4, 6, and 7.
 
-### 124 — Society of Water Conservation, Restoration, and Stewardship
+### 124 — Society of Cryosphere Hydrology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Water Conservation, Restoration, and Stewardship. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Promote evidence-based understanding of water conservation, watershed protection, freshwater restoration, and responsible stewardship.  
 **Boundary:** Education, research synthesis, and voluntary collaboration; regulatory authority and project approvals remain with legitimate authorities and rights holders.  
 **Core questions:** Which interventions have measurable benefits? How should restoration outcomes be monitored? How can stewardship include affected communities?  
@@ -280,7 +354,10 @@ All datasets must include provenance, dates, units, measurement methods, and kno
 **Measures:** Outcomes evaluated with transparent indicators; local consent and permissions documented; no unsupported claims of restoration success.  
 **Collaborates with:** 105–120, 125, Realms 7 and 16.
 
-### 125 — Society of Water Education, Equity, and Community Knowledge
+### 125 — Society of Transboundary Water Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Water Education, Equity, and Community Knowledge. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+
 **Mandate:** Improve public understanding of water systems, water access challenges, water governance, and the ethical use of community and traditional knowledge.  
 **Boundary:** Education and knowledge stewardship; it does not adjudicate water rights, speak for communities, or claim authority over Indigenous knowledge.  
 **Core questions:** How can water science be made accessible? How do inequities in water access arise? What consent and governance are required before community knowledge is recorded or shared?  
