@@ -112,16 +112,70 @@ All scientific outputs must identify evidence sources, methods, assumptions, unc
 
 ### 031 — Society of White Dwarfs
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Wolf–Rayet Stars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Wolf–Rayet Stars. The former detailed mandate is superseded for Society 031. Its Wolf–Rayet material is retained in the Realm 2 scope audit for transfer to Society 030 — Supergiant Stars; it must not be treated as part of this society's canonical remit.
 
-**Mandate:** Study evolved massive stars with strong winds and distinctive emission-line spectra, including their structure and evolutionary context.  
-**Boundary:** Wolf–Rayet stellar properties and populations; supernova outcomes are coordinated with 041–042.  
-**Core questions:** How do massive stars expose processed layers? What drives dense stellar winds? How do metallicity and environment influence these phases?  
-**Programs and outputs:** Spectral-feature learning guide; stellar-wind explainer; evidence-based population summaries.  
-**Expertise:** Stellar spectroscopy, radiative transfer, massive-star evolution, plasma physics.  
-**Measures:** Spectral interpretations independently checked; uncertainties and competing classifications reported.  
-**Collaborates with:** 030, 035, 041–042, 045.
+**Mandate:** Advance rigorous understanding of white dwarfs as compact stellar remnants, including internal structure, degenerate matter, cooling and crystallization, atmospheric composition, magnetic properties, binary evolution, accretion, mergers, and their use as probes of stellar and Galactic history.
 
+**Scope and boundaries:**
+- Includes white-dwarf formation channels; mass-radius relations; electron-degenerate interiors; core composition; envelope and atmospheric physics; cooling sequences; crystallization and phase separation; spectral classes; magnetic white dwarfs; polluted atmospheres and planetary debris; accreting systems where the white dwarf is the central object; double-white-dwarf binaries and merger pathways.
+- Excludes neutron-star structure and pulsar physics (032–033), black-hole astrophysics (034), general stellar spectroscopy as a discipline (036, with white-dwarf applications here), general binary-star dynamics (039, with white-dwarf applications here), novae as a distinct event class (042), planetary-nebula formation (043), and broad stellar-remnant comparisons (049).
+- Coordinate with 035 on nucleosynthesis and core composition, 036 on spectral methods, 039 on binary dynamics, 042 on nova events, 043 on progenitor context, 045 on population statistics, 049 on comparative remnants, and 050 on stellar-evolution and cooling models.
+
+**Core research questions:**
+1. How do progenitor mass, metallicity, binary interaction, and mass loss determine white-dwarf mass and composition?
+2. How do electron degeneracy, Coulomb interactions, crystallization, phase separation, and sedimentation shape internal structure and cooling?
+3. How do hydrogen-, helium-, carbon-, and metal-bearing atmospheres evolve, and what transport processes explain observed spectral diversity?
+4. How do magnetic fields, rotation, accretion, and binary interaction modify observable properties and evolutionary pathways?
+5. What can polluted atmospheres and circumstellar debris reveal about planetary systems surviving post-main-sequence evolution?
+6. How reliably can white dwarfs constrain stellar ages and Galactic history when model and observational uncertainties are included?
+
+**Research divisions:**
+- **031-A — Structure and Degenerate Matter:** mass-radius relations, equation of state, internal composition, high-density plasma physics.
+- **031-B — Cooling, Crystallization and Chronology:** cooling sequences, latent heat, phase separation, sedimentation, cooling-age systematics.
+- **031-C — Atmospheres and Spectral Evolution:** atmospheric composition, diffusion, convection, opacity, line formation, spectral transitions.
+- **031-D — Magnetic and Rotating White Dwarfs:** magnetic-field measurements, rotation, magneto-thermal effects, polarimetry.
+- **031-E — Binaries, Accretion and Mergers:** interacting binaries, accretion, double degenerates, merger remnants, transient pathways coordinated with relevant societies.
+- **031-F — Planetary Debris and Exoplanetary Relics:** metal-polluted atmospheres, circumstellar discs, accreted planetary material, post-main-sequence planetary-system evolution.
+- **031-G — Population Surveys and Galactic Archaeology:** Gaia-based samples, survey selection functions, luminosity functions, population synthesis, age inference.
+
+**Proposed research and education programs:**
+- **White Dwarf Atlas:** a sourced, uncertainty-aware guide to spectral classes, masses, temperatures, luminosities, and evolutionary pathways.
+- **Cooling Sequence Benchmark:** compare published cooling tracks and document input physics, model versions, and systematic uncertainties.
+- **Gaia White Dwarf Census:** educational analysis of public Gaia-derived samples, with reproducible selection criteria and data licences.
+- **Atmospheric Composition Observatory:** case studies showing how spectroscopy, photometry, and atmosphere models constrain surface composition.
+- **Crystallization and Dense-Matter Initiative:** compare evidence for crystallization, phase separation, and cooling delays; distinguish observations from model-dependent interpretations.
+- **Planetary Debris Forensics:** study published evidence for accreted planetary material without overstating what an individual polluted atmosphere can reveal.
+- **Double-Degenerate Pathways:** synthesize evidence on binary evolution, mergers, and possible transient outcomes with Societies 039, 041, and 042.
+
+**Methods and evidence standards:** Use peer-reviewed observational and theoretical literature, documented public survey catalogues, instrument calibration records, and reproducible analysis. Report sample selection, completeness, distance and parallax uncertainties, atmospheric-model assumptions, mass and temperature systematics, and competing evolutionary interpretations. Distinguish direct observations from inferred parameters and simulations. Do not present one cooling model or spectral classification as universally definitive where model dependence remains.
+
+**Recommended intellectual contributors — historical legacy:**
+- **Subrahmanyan Chandrasekhar (India/United States, deceased):** foundational theory of degenerate stellar structure and the limiting mass of white dwarfs.
+- **Willem Luyten (Netherlands/United States, deceased):** major observational discovery and cataloguing contributions to nearby white-dwarf populations.
+- **Jesse L. Greenstein (United States, deceased):** influential white-dwarf spectroscopy and classification.
+- **Gilles Fontaine (Canada, deceased):** major contributions to white-dwarf asteroseismology and cooling theory.
+
+**Recommended contemporary research references — living candidates, not appointees:**
+- **Pier-Emmanuel Tremblay:** white-dwarf atmospheres, 3D radiation-hydrodynamical modeling, Gaia-based population research, and crystallization studies.
+- **Antoine Bédard:** white-dwarf spectral evolution, atmospheric composition, and transport physics.
+- **Simon Blouin:** dense-matter physics, crystallization, phase separation, and cooling.
+- **Boris T. Gänsicke:** white-dwarf binaries, accretion, planetary debris, and evolved planetary systems.
+- **Mukremin Kilic:** white-dwarf surveys, population studies, mergers, and observational samples.
+- **Pierre Bergeron:** white-dwarf atmosphere models, fundamental parameters, and cooling sequences.
+- **J. J. Hermes:** white-dwarf variability, pulsations, and time-domain studies.
+
+These are recommendations for literature mapping and possible future independent consultation only. No person is represented as having agreed to participate, reviewed this charter, or endorsed the Living Forces Project. Verify current affiliations and availability before outreach.
+
+**Potential institutional and data connections (not partnerships):** European Space Agency Gaia archive; NASA/MAST archives where relevant; Sloan Digital Sky Survey; public white-dwarf catalogues and model repositories; research groups at the University of Warwick, University of Montreal, University of British Columbia, and other institutions identified through publication-level review. No institutional relationship is implied.
+
+**Performance measures:**
+- Every educational claim has a traceable primary paper or authoritative review.
+- Cooling and atmosphere-model comparisons document model versions and assumptions.
+- Public datasets have clear provenance, licences, selection criteria, and reproducible workflows.
+- Age, mass, composition, and merger inferences report uncertainties and alternative explanations.
+- Annual external review includes white-dwarf specialists independent of project governance.
+
+**Collaborates with:** 030, 035–036, 039, 042–045, 049–050, with boundaries and responsibilities recorded for each joint activity.
 ### 032 — Society of Neutron Stars
 
 > **Legacy blueprint focus (preserved for traceability):** Society of Stellar Atmospheres. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
