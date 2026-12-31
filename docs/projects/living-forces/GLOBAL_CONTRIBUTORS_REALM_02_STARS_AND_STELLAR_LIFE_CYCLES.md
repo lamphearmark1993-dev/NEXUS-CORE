@@ -96,12 +96,12 @@
 - **Starting evidence:** Royal Society/observatory biographies and current institutional research profiles to be added in the source audit.
 
 ### 038 — Society of Stellar Rotation
-- **Historical legacy:** George Darwin (United Kingdom; tidal evolution and rotational dynamics); Subrahmanyan Chandrasekhar (India/United States; stellar structure and dynamics).
-- **Contemporary candidates:** James Fuller (United States; stellar interiors, rotation-related processes, binaries, and asteroseismology); Earl Patrick Bellinger (United States; stellar evolution and asteroseismology).
-- **Potential contribution:** Angular-momentum transport, rotation-age relations, internal rotation, and interaction between rotation and magnetic activity.
-- **Scope warning:** The existing detailed charter body is about variable stars, not stellar rotation.
-- **Starting evidence:** Caltech profile of James Fuller; Yale profile of Bellinger.
-
+- **Historical and foundational contributors:** Andrew Skumanich (United States; empirical rotation-age-activity relation); Eugene N. Parker (United States; solar/stellar wind and magnetohydrodynamic theory relevant to angular-momentum loss); George W. Collins II (United States; rapidly rotating stellar structure); Jean-Louis Tassoul (France/Canada; rotating stellar interiors and transport theory).
+- **Contemporary research candidates:** Conny Aerts (Belgium; asteroseismology, internal rotation, and angular-momentum transport); Stéphane Mathis (France; theoretical transport and stellar fluid dynamics); Tamara M. Rogers (United States; internal gravity waves and stellar-interior transport); Jennifer L. van Saders (United States; magnetic braking, stellar rotation, and gyrochronology); James Fuller (United States; stellar interiors, oscillations, and angular-momentum transport); Dennis Stello (Australia; asteroseismology and Kepler/TESS stellar data); Andrew Tkachenko (Belgium; gravito-inertial modes and rotating-star modeling); Richard H. D. Townsend (United States; stellar rotation, oscillations, and computational modeling); Jørgen Christensen-Dalsgaard (Denmark; helio/asteroseismology and stellar interiors).
+- **Potential contribution:** Initial stellar rotation distributions; core-envelope coupling; angular-momentum transport; rotational mixing; magnetic braking and spin-down; asteroseismic internal-rotation constraints; rotation in massive and evolved stars; and spin exchange in interacting systems.
+- **Scope boundary:** Society 038 leads stellar rotation and angular-momentum evolution. Society 040 leads variable-star classification and time-domain programs; Society 036 provides shared spectroscopy and line-broadening methods; 037 leads stellar magnetism; 039 leads general binary dynamics; 050 integrates rotation prescriptions into stellar evolution models.
+- **Starting evidence:** Aerts, Mathis & Rogers (2019), [Angular Momentum Transport in Stellar Interiors](https://doi.org/10.1146/annurev-astro-091918-104359); Aerts & Tkachenko (2023), [Asteroseismic Modelling of Fast Rotators](https://arxiv.org/abs/2311.08453); Saunders et al. (2024), [Stellar Cruise Control: Weakened Magnetic Braking](https://doi.org/10.3847/1538-4357/ad1516); [KU Leuven Conny Aerts profile](https://www.kuleuven.be/wieiswie/en/person/00002448); [UNSW Dennis Stello profile](https://www.unsw.edu.au/staff/dennis-stello); [Max Planck Solar and Stellar Interiors Department](https://www.mps.mpg.de/helioseismology-asteroseismology).
+- **Selection caution:** All names are research and possible consultation recommendations only. No consent, appointment, review, institutional affiliation, or endorsement is implied. Verify current roles, relevant publications, availability, and conflicts before outreach. Include independent reviewers who challenge competing angular-momentum transport and magnetic-braking prescriptions.
 ### 039 — Society of Binary Star Systems
 - **Historical legacy:** William Herschel (Germany/United Kingdom; systematic study of binary stars); Robert Grant Aitken (United States; observational double-star cataloguing).
 - **Contemporary candidates:** Guillermo Torres (United States; precise masses and parameters of eclipsing binaries); James Fuller (United States; binary evolution and stellar interactions).
@@ -245,3 +245,10 @@ The register now links to NASA's black-hole overview and anatomy resources, the 
 The contributor map now spans foundational optical spectroscopy and stellar classification through modern high-resolution surveys, non-LTE atmosphere modeling, near-infrared spectroscopy, compact-object atmosphere analysis, and time-series line-profile diagnostics.
 
 The selected evidence set links to current ANU and GALAH survey documentation, researcher profiles for Sven Buder, Rana Ezzeddine, Nils Ryde, Peter Hauschildt, and Conny Aerts, and official SDSS APOGEE DR20 and ESO X-shooter pipeline documentation. The contributor list is a research-fit map only; it does not represent confirmed participation or institutional endorsement.
+
+
+## Society 038 — Stellar Rotation contributor and evidence update
+
+The contributor map now includes foundational work on rotation-age relations, stellar winds, rotating stellar structure, and transport theory, alongside current researchers in asteroseismology, internal gravity waves, magnetic braking, and stellar evolution modeling.
+
+The selected evidence set includes the 2019 Annual Review synthesis of angular-momentum transport, the 2023 review of asteroseismic modeling of fast rotators, the 2024 weakened-magnetic-braking study, and current institutional research profiles. All listed individuals remain research-fit candidates only; participation and endorsement are not implied.
