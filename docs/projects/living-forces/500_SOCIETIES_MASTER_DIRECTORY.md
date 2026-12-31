@@ -13,6 +13,8 @@ Each society has a unique number, a working title, and a concise proposed missio
 
 ## Cosmic Existence — Societies 1–25
 
+**Global contributor register:** [Realm 1 — historical and contemporary contributor recommendations](GLOBAL_CONTRIBUTORS_REALM_01_COSMIC_EXISTENCE.md). These are research recommendations only, not appointments or endorsements.
+
 ### 001 — Society of Cosmology
 **Proposed mission:** Advance rigorous, ethical study of cosmology; support education, evidence preservation, open scientific exchange, and practical applications that respect life and the natural world.
 
