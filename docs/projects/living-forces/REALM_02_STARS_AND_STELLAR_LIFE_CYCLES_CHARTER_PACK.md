@@ -960,15 +960,89 @@ These are selected starting points, not a systematic review. Verify complete aut
 **Collaborates with:** 031, 035–040, 042, 045, 048–050, Realm 1 Galactic populations and chemical evolution, Realm 3 where evolved-star/planet interactions are relevant, and Realm 8 atomic, molecular, plasma, and nucleosynthetic methods.
 ### 044 — Society of Star Clusters
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Neutron Stars. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Neutron Stars. The former neutron-star mandate and its associated questions, expertise, and programs are transferred to Society 032 — Society of Neutron Stars. This legacy label is not the current mandate of Society 044.
 
-**Mandate:** Study neutron stars as dense compact remnants, including their structure, rotation, magnetic fields, emission, and binary environments.  
-**Boundary:** Neutron-star astrophysics; gravitational-wave and high-energy observations coordinate with Realm 1 and relevant observational communities.  
-**Core questions:** What can observations reveal about matter at extreme density? How do pulsars evolve? How do mergers constrain compact-object physics?  
-**Programs and outputs:** Neutron-star evidence guide; pulsar timing learning module; public explanation of measurement limits and open questions.  
-**Expertise:** High-energy astrophysics, nuclear physics, radio astronomy, gravitational-wave astronomy, plasma physics.  
-**Measures:** Clear separation of observation and equation-of-state inference; independent review; uncertainty disclosure.  
-**Collaborates with:** 045, 049, 050, Realm 1 gravitational-wave and cosmic-structure societies.
+**Mandate:** Advance rigorous, reproducible, and inclusive study of gravitationally associated stellar clusters and their formation environments, internal structure, stellar content, dynamical evolution, dissolution, and role in the assembly and evolution of galaxies. Support education, evidence preservation, open scientific exchange, and responsible research.
+
+**Scope:** Open clusters, embedded clusters, young stellar groups and associations where their physical relationship is tested, young massive clusters, massive compact clusters, globular clusters, nuclear star clusters where comparison is relevant, cluster populations in nearby and distant galaxies, and the transition between clustered and field-star populations. The society studies cluster-scale formation and evolution; it does not claim that every apparent stellar overdensity is gravitationally bound or coeval.
+
+**Boundary and interfaces:**
+- Society 026 leads general stellar formation physics; 027 leads protostellar systems and their immediate environments. Society 044 studies the collective stellar systems and their later evolution.
+- Society 039 leads binary-star physics. Binary populations and dynamical encounters are treated here only as cluster-environment processes and outcomes.
+- Society 045 leads galaxy-wide stellar populations, chemical archaeology, and population synthesis. Society 044 supplies cluster-level evidence and catalogues.
+- Society 038 leads stellar rotation; Society 037 leads stellar magnetism; Society 036 leads shared spectroscopic methods. Their methods and specialist results are integrated without duplicating ownership.
+- Society 041 leads supernovae and their remnants/outcomes; Society 048 leads stellar winds and feedback sources. Society 044 studies the collective impact of stellar feedback on cluster survival and surrounding gas.
+- Society 049 leads compact and other stellar remnants as objects. Cluster formation channels for compact-object binaries and retention/ejection statistics are studied here in collaboration.
+- Galaxy-scale formation and assembly questions coordinate with Realm 1 and the relevant galaxy societies.
+
+**Core research questions:**
+1. Under what molecular-cloud conditions do stars form in bound clusters, unbound associations, hierarchical substructure, or mixtures of these outcomes?
+2. How do gas expulsion, radiation, winds, supernova feedback, magnetic fields, and external tidal fields determine whether a young system remains bound?
+3. How can membership, distance, age, extinction, metallicity, mass, and mass-function measurements be made robust against field contamination, unresolved binaries, incompleteness, and model assumptions?
+4. How do relaxation, mass segregation, core collapse, binary heating, stellar evolution, tidal stripping, and dynamical encounters reshape clusters over time?
+5. What is the origin of multiple stellar populations and abundance variations in globular clusters, and which proposed formation scenarios survive joint chemical, dynamical, and age constraints?
+6. How do cluster populations vary with galaxy mass, star-formation history, environment, and cosmic epoch?
+7. How much of the field-star population originates in dissolved clusters, and how reliably can common birth environments be reconstructed?
+8. What are the formation pathways and observational distinctions among globular clusters, nuclear clusters, ultra-compact dwarfs, and compact star-forming systems?
+
+**Seven research divisions:**
+1. **044-A — Embedded Clusters, Associations and Cluster Formation:** molecular-cloud structure, hierarchical star formation, embedded populations, age spreads, substructure, and the bound-cluster fraction.
+2. **044-B — Open Clusters and Galactic Cluster Census:** discovery, membership, completeness, ages, distances, extinction, metallicities, mass functions, and Galactic distribution.
+3. **044-C — Young Massive Clusters and Extreme Star Formation:** compact high-mass systems, feedback, gas clearing, cluster emergence, and star formation in interacting or starburst galaxies.
+4. **044-D — Globular Clusters and Multiple Stellar Populations:** formation histories, age-metallicity relations, abundance anomalies, internal populations, and links to galaxy assembly.
+5. **044-E — Stellar Dynamics, Encounters and Long-Term Evolution:** relaxation, mass segregation, binaries, collisions, core evolution, tidal effects, evaporation, and dissolution.
+6. **044-F — Cluster Populations Across Galaxies and Cosmic Time:** cluster mass functions, age distributions, environmental dependence, globular-cluster systems, and population-level comparisons.
+7. **044-G — Computational Methods, Catalogues and Reproducibility:** astrometric and spectroscopic membership, Bayesian inference, N-body and hydrodynamic simulations, synthetic observations, data standards, and benchmark challenges.
+
+**Proposed research and education programs:**
+- **Open Cluster Census and Membership Atlas:** maintain a versioned, provenance-rich index of candidate and confirmed open clusters, membership probabilities, selection functions, and cross-identifications.
+- **Gaia Cluster Kinematics Laboratory:** combine astrometry and radial velocities to study internal motions, expansion, common origins, and Galactic orbits, with covariance and systematic-error propagation.
+- **Embedded Cluster Emergence Observatory:** compare infrared, submillimetre, optical, and radio observations to follow the transition from embedded groups to exposed stellar systems.
+- **Young Massive Cluster Benchmark Survey:** assemble comparable measurements of ages, masses, extinction, radii, and environmental conditions in nearby galaxies.
+- **Globular Cluster Origins and Multiple-Population Program:** test competing formation scenarios against abundance patterns, age spreads, kinematics, and host-galaxy context.
+- **Cluster Dynamics and Dissolution Challenge:** compare direct N-body, Monte Carlo, and approximate dynamical models against common initial conditions and observational constraints.
+- **Cluster-to-Field Stellar Archaeology Project:** test whether present-day phase-space and chemical data can recover dissolved birth groups without overstating uniqueness.
+- **Cluster Demographics Across Cosmic Time:** connect resolved nearby-cluster populations with JWST observations of compact stellar systems at larger distances and earlier epochs.
+- **Open Cluster Data and Reproducibility Package:** publish machine-readable catalogues, code, uncertainty descriptions, version histories, and reproducible analysis notebooks.
+- **Star Cluster Public Learning Observatory:** create accessible modules on cluster types, stellar populations, gravitational dynamics, and the limits of astronomical inference.
+
+**Methods and evidence standards:**
+- Distinguish gravitationally bound clusters from unbound associations, moving groups, chance alignments, and transient stellar overdensities. State the operational definition used in each study.
+- Report membership probabilities rather than only hard member/non-member labels when the method supports probabilistic membership. Document field models, contamination estimates, and sensitivity to algorithm choices.
+- Propagate astrometric, photometric, spectroscopic, and calibration uncertainties, including correlated errors where material. Record data release, quality cuts, and selection functions.
+- Treat age, distance, extinction, metallicity, mass, and mass-function estimates as model-dependent quantities. Report adopted isochrones, priors, stellar models, binary assumptions, and alternative fits.
+- Correct or quantify incompleteness, crowding, unresolved multiplicity, differential extinction, mass segregation, and luminosity-dependent detection limits.
+- Do not infer a cluster's initial mass or bound fraction directly from a present-day catalogue without a stated dynamical and selection model.
+- Compare simulations and observations through synthetic observables and common measurement pipelines; do not compare intrinsic model quantities to biased observed samples without forward modelling.
+- For globular-cluster multiple populations, distinguish measured abundance patterns from proposed polluter/formation mechanisms. Do not present a disputed scenario as settled consensus.
+- Preserve null results, catalogue revisions, duplicate handling, and negative membership evidence. Maintain versioned identifiers and machine-readable provenance.
+- Independent replication and specialist review are required before high-impact claims about cluster origins, initial mass functions, or galaxy-assembly histories are elevated.
+
+**Selected scientific starting literature and data resources:**
+- Swiggum, C., et al. (2024). Most nearby young star clusters formed in three massive complexes. *Nature, 631*, 49–53. https://doi.org/10.1038/s41586-024-07496-9
+- Reina-Campos, M., Gnedin, O. Y., Sills, A., & Li, H. (2025). The Star Clusters as Links between Galaxy Evolution and Star Formation Project. I. Numerical Method. *The Astrophysical Journal, 978*, 15. https://doi.org/10.3847/1538-4357/ad909f
+- Li, L., Shao, Z., Li, Z., & Fu, X. (2025). The MiMO Catalog: Physical Parameters and Stellar Mass Functions of 1232 Open Clusters from Gaia DR3. *The Astronomical Journal, 170*, 288. https://doi.org/10.3847/1538-3881/ae0cb6
+- Mayer, L., van Donkelaar, F., Messa, M., Capelo, P. R., & Adamo, A. (2025). In Situ Formation of Star Clusters at z > 7 via Galactic Disk Fragmentation. *The Astrophysical Journal Letters, 981*, L28. https://doi.org/10.3847/2041-8213/adadfe
+- Laverde-Villarreal, E., Sills, A., Cournoyer-Cloutier, C., & Arias Callejas, V. (2025). The Evolution of Substructure during Star Cluster Assembly. *The Astrophysical Journal, 989*, 22. https://doi.org/10.3847/1538-4357/ade9b5
+- Varri, A. L. (2026). The phase space of star clusters. *Proceedings of the International Astronomical Union*. https://doi.org/10.1017/S1743921326000 (verify final DOI and pagination before formal bibliography approval).
+- Cantat-Gaudin, T., & Casamiquela, L. (2024). How Gaia sheds light on the Milky Way star cluster population. *New Astronomy Reviews, 99*, 101696. https://doi.org/10.1016/j.newar.2024.101696
+- Dias, W. S., Monteiro, H., Alessi, B., Lépine, J. R. D., & Alves, R. P. (2026). Discovery of 178 Open Clusters with Gaia DR3. *The Astronomical Journal, 171*, 24. https://doi.org/10.3847/1538-3881/ae1c3e
+- NASA/ESA Gaia archive and mission documentation; ESA Gaia data releases; Hubble and JWST public archives; ESO Science Archive; SDSS and relevant spectroscopic survey archives; VizieR and SIMBAD for cross-identification. These are data resources, not project partnerships.
+
+**Potential historical contributors for educational context:** William Herschel (early cluster observations and cataloguing); Caroline Herschel (systematic observational astronomy and cataloguing); John Herschel (southern-sky cluster observations); Harlow Shapley (globular clusters and Galactic structure); Henrietta Swan Leavitt (variable stars in cluster and distance research); Walter Baade (stellar populations and Galactic structure). Contributions should be described precisely and not imply that all were specialists in modern cluster dynamics.
+
+**Contemporary research candidates for independent profile verification:** Nate Bastian (cluster formation and evolution); Charles J. Lada (embedded clusters and star formation); Anna Lisa Varri (globular-cluster dynamics); Alison Sills (cluster dynamics and simulations); Mark Gieles (star-cluster dynamics); Holger Baumgardt (N-body dynamics and cluster evolution); Elena Pancino (globular-cluster populations and chemical abundances); Tristan Cantat-Gaudin (Gaia open-cluster census); Sara Saracino (resolved stellar populations and clusters); Angela Adamo (young massive clusters and star formation). These are research leads only, not appointments, invitations, endorsements, or evidence of consent.
+
+**Performance and quality measures:**
+- Catalogue records with stable identifiers, traceable source data, membership method, selection function, and uncertainty metadata.
+- Reproducibility rate for benchmark membership, age, mass, and dynamical analyses.
+- Number of cluster populations with documented completeness and contamination assessments.
+- Independent replication of key cluster-formation and globular-cluster-origin results.
+- Coverage across open, embedded, young massive, and globular cluster classes and across different host-galaxy environments.
+- Timely correction of duplicate, misclassified, or superseded catalogue entries.
+- Educational outputs that clearly distinguish evidence, model inference, and unresolved hypotheses.
+
+**Society 044 legacy transfer note:** The former neutron-star charter body is superseded here but its subject matter is not discarded. Neutron-star structure, equations of state, cooling, pulsars, magnetars, accretion, and compact-object merger constraints belong to Society 032, with pulsar emission and timing coordinated with Society 033 and binary pathways with Society 039. Society 044 may study the cluster environments that form, retain, or eject compact objects, but it does not own neutron-star astrophysics.
 
 ### 045 — Society of Stellar Populations
 
