@@ -1,5 +1,7 @@
 # Realm 14 Charter Pack — Plants and Botanical Life (326–350)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -65,7 +67,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 ## 6. Individual society charters
 
-### 326. Society of Plant Diversity and Systematics
+### 326 — Society of Plant Taxonomy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Diversity and Systematics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document plant diversity, classification, nomenclature, phylogeny, and the evidence used to recognize plant groups.
 
@@ -82,7 +86,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 327. Society of Plant Cell Biology and Tissues
+### 327 — Society of Plant Anatomy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Cell Biology and Tissues. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study plant cell structures, tissues, cell walls, plasmodesmata, and specialized cellular functions.
 
@@ -99,7 +105,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 328. Society of Roots and Belowground Plant Systems
+### 328 — Society of Plant Physiology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Roots and Belowground Plant Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore root architecture, absorption, anchorage, soil interactions, and belowground plant function.
 
@@ -116,7 +124,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 329. Society of Stems, Wood and Plant Architecture
+### 329 — Society of Plant Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Stems, Wood and Plant Architecture. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study stems, vascular support, secondary growth, wood formation, and plant architecture.
 
@@ -133,7 +143,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 330. Society of Leaves, Stomata and Gas Exchange
+### 330 — Society of Plant Evolution
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Leaves, Stomata and Gas Exchange. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate leaf diversity, stomatal function, transpiration, and exchange of gases and water.
 
@@ -150,7 +162,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 331. Society of Photosynthesis and Plant Energy Systems
+### 331 — Society of Plant Genetics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Photosynthesis and Plant Energy Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study photosynthetic mechanisms, pigments, carbon fixation pathways, and environmental controls on plant energy capture.
 
@@ -167,7 +181,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 332. Society of Plant Metabolism and Nutrition
+### 332 — Society of Plant Reproduction
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Metabolism and Nutrition. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore mineral nutrition, nutrient uptake, transport, metabolism, and plant responses to nutrient availability.
 
@@ -184,7 +200,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 333. Society of Plant Water Relations and Drought Response
+### 333 — Society of Seed Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Water Relations and Drought Response. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study water transport, hydraulic function, stomatal regulation, drought tolerance, and plant responses to water stress.
 
@@ -201,7 +219,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 334. Society of Plant Hormones, Signaling and Development
+### 334 — Society of Seed Conservation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Hormones, Signaling and Development. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate plant hormones, signaling pathways, growth regulation, and developmental responses to internal and external cues.
 
@@ -218,7 +238,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 335. Society of Flowers, Pollination and Reproductive Biology
+### 335 — Society of Forest Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Flowers, Pollination and Reproductive Biology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study flowering plant reproductive structures, pollination systems, fertilization, and reproductive diversity.
 
@@ -235,7 +257,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 336. Society of Seeds, Fruits and Dispersal
+### 336 — Society of Tree Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Seeds, Fruits and Dispersal. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore seed formation, dormancy, germination, fruit diversity, and dispersal by wind, water, and animals.
 
@@ -252,7 +276,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 337. Society of Plant Genetics and Genomics
+### 337 — Society of Grassland Plants
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Genetics and Genomics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study plant genomes, inheritance, variation, gene expression, and comparative plant genomics.
 
@@ -269,7 +295,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 338. Society of Plant Evolution and Adaptation
+### 338 — Society of Wetland Plants
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Evolution and Adaptation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate plant evolutionary history, major transitions, adaptation, diversification, and evolutionary relationships.
 
@@ -286,7 +314,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 339. Society of Trees, Forests and Dendrology
+### 339 — Society of Desert Plants
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Trees, Forests and Dendrology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document tree diversity, identification, growth, forest structure, and the roles of trees across biomes.
 
@@ -303,7 +333,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 340. Society of Grasses, Grasslands and Pasture Systems
+### 340 — Society of Alpine Plants
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Grasses, Grasslands and Pasture Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study grasses, sedges where relevant to comparative scope, grassland ecology, and plant communities in open landscapes.
 
@@ -320,7 +352,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 341. Society of Aquatic Plants and Wetland Botany
+### 341 — Society of Tropical Botany
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Aquatic Plants and Wetland Botany. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore freshwater and marine plants, aquatic adaptations, submerged vegetation, and wetland botanical communities.
 
@@ -337,7 +371,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 342. Society of Bryophytes, Ferns and Seedless Plants
+### 342 — Society of Medicinal Plant Ethnobotany
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Bryophytes, Ferns and Seedless Plants. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study mosses, liverworts, hornworts, ferns, lycophytes, and other plant lineages that reproduce without seeds.
 
@@ -354,7 +390,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 343. Society of Plant Pathology and Disease Ecology
+### 343 — Society of Crop Wild Relatives
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Pathology and Disease Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study plant diseases, host-pathogen interactions, disease ecology, and the effects of environmental conditions.
 
@@ -371,7 +409,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 344. Society of Plant-Insect and Herbivore Interactions
+### 344 — Society of Plant-Pollinator Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant-Insect and Herbivore Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate herbivory, plant defenses, pollinator relationships, and interactions between plants and other organisms.
 
@@ -388,7 +428,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 345. Society of Ethnobotany and Traditional Plant Knowledge
+### 345 — Society of Plant Pathology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ethnobotany and Traditional Plant Knowledge. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Document human relationships with plants, cultural uses, and community-held botanical knowledge under appropriate authority and consent.
 
@@ -405,7 +447,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 346. Society of Useful Plants, Agriculture and Horticulture
+### 346 — Society of Plant-Microbe Interactions
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Useful Plants, Agriculture and Horticulture. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Survey food, fiber, forestry, ornamental, and other plant uses, including crop diversity and responsible horticultural systems.
 
@@ -422,7 +466,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 347. Society of Medicinal Plants and Botanical Safety
+### 347 — Society of Plant Biogeography
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Medicinal Plants and Botanical Safety. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study evidence standards for medicinal plant research, botanical compounds, historical use, and safety considerations.
 
@@ -439,7 +485,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 348. Society of Plant Conservation and Seed Stewardship
+### 348 — Society of Botanical Gardens and Collections
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plant Conservation and Seed Stewardship. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Address plant extinction risk, habitat protection, restoration, seed banking, and conservation priorities.
 
@@ -456,7 +504,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 349. Society of Botanical Collections, Identification and Data Standards
+### 349 — Society of Plant Restoration
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Botanical Collections, Identification and Data Standards. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote reliable plant observation, herbarium and living-collection documentation, nomenclature, digitization, and biodiversity data quality.
 
@@ -473,7 +523,9 @@ Traditional and community-held botanical knowledge is not an unrestricted public
 
 **Measures of progress:** Reliable identification; traceable sources; geographic and taxonomic coverage; transparent methods; consent and provenance records; independent review; responsible communication; and timely corrections.
 
-### 350. Society of Botanical Education, Public Literacy and Research Integrity
+### 350 — Society of Plant Adaptation to Climate
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Botanical Education, Public Literacy and Research Integrity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Advance accessible plant science education, critical appraisal, research transparency, and public understanding of plant life.
 
