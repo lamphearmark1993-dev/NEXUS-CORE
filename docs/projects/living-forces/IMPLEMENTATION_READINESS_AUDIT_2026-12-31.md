@@ -119,3 +119,10 @@ The earlier audit's taxonomy blocker is therefore closed at the identifier/title
 The initial Realm 2 substantive charter scope audit has been completed and committed at `REALM_02_SCOPE_RECONCILIATION_AUDIT.md`. It reviewed all 25 canonical societies (026–050), identified 15 clear legacy-body/title mismatches, identified 2 legacy focus labels that are substantially aligned (037 and 039), and found 8 entries without explicit legacy notes whose current mandates appear aligned at a high level (026–030, 035, 041, 046). The audit records transfer destinations, rewrite requirements, and a staged rewrite sequence. It does not claim independent scientific peer review or activation readiness.
 
 G0 identity remains PASS. Realm 2 scope triage is complete, but full charter-content alignment remains OPEN until the 15 replacement bodies are drafted and reviewed and the two aligned legacy labels are normalized. This Realm 2 result does not resolve the other 465 legacy scope reviews across the remaining realms. G1–G6 remain unpassed as stated above.
+
+
+## 11. Superseding Society 031 charter progress
+
+The canonical Society 031 — White Dwarfs body has been rewritten in the Realm 2 charter pack. The rewrite defines the society's mandate, scope boundaries, seven research divisions, proposed research and education programs, evidence standards, contributor recommendations, and selected scientific starting literature (including 2024–2026 publications). The previous Wolf–Rayet focus remains documented for transfer to Society 030.
+
+This closes the first drafting action in the Realm 2 rewrite sequence, but not the review gate. Independent specialist review, source verification, consistency of cross-society transfers, and editorial approval remain open. Society 031 is not activated, staffed, funded, or endorsed by any named contributor.
