@@ -1229,15 +1229,95 @@ These are selected starting points, not a systematic review. Verify complete aut
 
 ### 048 — Society of Stellar Winds
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Environments and Space Weather Drivers. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Stellar Environments and Space Weather Drivers. The legacy broad environmental mandate is narrowed and redistributed: stellar-wind launching, acceleration, mass loss, and circumstellar feedback belong here; solar-specific wind and heliospheric physics coordinate with Society 046; planetary and terrestrial consequences are transferred to Realms 3 and 4.
 
-**Mandate:** Study how stellar activity, radiation, winds, and eruptive events influence the environments around stars and planets.  
-**Boundary:** Stellar drivers and astrophysical context; impacts on planetary systems and atmospheres coordinate with Realm 3 and Realm 4.  
-**Core questions:** How does stellar activity vary across stellar types and ages? What can be inferred about radiation and particle environments? How should uncertainty be communicated in habitability discussions?  
-**Programs and outputs:** Stellar-environment literacy resource; evidence map of activity indicators; interdisciplinary case studies with clear caveats.  
-**Expertise:** Stellar activity, plasma physics, space physics, planetary science, atmospheric science, statistics.  
-**Measures:** Avoidance of unsupported habitability claims; transparent assumptions; cross-realm review.  
-**Collaborates with:** 026–027, 037, 046–047, Realm 3 and Realm 4.
+**Mandate:** Advance observational, theoretical, and computational understanding of plasma outflows from stars: their launching, acceleration, magnetic and radiative driving, mass-loss rates, variability, interaction with circumstellar material, and feedback on the surrounding interstellar and planetary environments. Establish reliable diagnostics and uncertainty-aware prescriptions across stellar types and evolutionary stages.
+
+**Scope:** Solar and stellar winds as astrophysical plasma outflows; line-driven winds of hot massive stars; magnetically confined and magnetically accelerated winds; cool-star coronal and Alfvén-wave-driven winds; winds from evolved stars including AGB and red-supergiant outflows; dust-driven winds; wind clumping, porosity, shocks, rotation, binaries, and magnetic topology; mass-loss diagnostics and calibration; wind interaction with disks, astrospheres, and the interstellar medium; wind feedback on stellar evolution and population synthesis. The society studies the stellar source and outflow physics. Planetary atmospheric escape, space-weather impacts, and habitability assessment are interface topics owned by other realms.
+
+**Boundary and interfaces:**
+- Society 046 owns solar physics, solar wind and heliospheric context, and solar-specific activity. Society 048 develops comparative stellar-wind physics and may use the Sun as a calibration case.
+- Society 047 owns seismic inference of solar interior structure and flows. Society 048 may use helioseismic constraints as context for solar wind source regions, but not the seismic methods.
+- Society 037 owns stellar magnetism. Society 048 studies magnetic fields as wind-launching, confinement, and angular-momentum-loss agents, coordinating field measurements and topology.
+- Society 038 owns stellar rotation and angular-momentum evolution. Society 048 quantifies wind torques and mass/angular-momentum fluxes as inputs to rotational evolution.
+- Society 036 owns spectroscopy and shared spectral-analysis methods. Society 048 owns the physical interpretation and calibration of wind-sensitive diagnostics, in collaboration with 036.
+- Society 039 owns binary and multiple-star systems. Society 048 studies how binary interaction changes wind structure, accretion, and outflow geometry.
+- Society 050 owns stellar evolution modelling. Society 048 provides mass-loss and wind-torque prescriptions with explicit calibration domains and uncertainties.
+- Society 045 uses population-level mass-loss consequences and chemical/age distributions; Society 048 owns the underlying outflow physics.
+- Planetary atmospheric escape, magnetospheric interaction, exoplanet habitability, and terrestrial space-weather consequences are coordinated with Realms 3 and 4. They are not Society 048 deliverables except as carefully bounded source-term inputs.
+
+**Core research questions:**
+1. How do radiation pressure in spectral lines, dust opacity, gas pressure, magnetic stresses, and wave pressure launch and accelerate outflows in different stellar regimes?
+2. How do clumping, porosity, shocks, and time-dependent structure bias mass-loss estimates derived from spectroscopy, radio, infrared, ultraviolet, and X-ray observations?
+3. What are the mass-loss rates and angular-momentum-loss torques of cool stars across mass, age, rotation, and magnetic activity?
+4. How do metallicity, abundance patterns, and ionization conditions affect radiatively driven winds of massive stars?
+5. How do dust formation, pulsation, chemistry, and radiation pressure couple in AGB and red-supergiant outflows?
+6. How do magnetic topology, open magnetic flux, and Alfvén-wave transport regulate wind acceleration and spin-down?
+7. How do wind-wind collisions, binary interaction, and eruptive mass ejections modify circumstellar environments and inferred mass-loss histories?
+8. How should steady-state prescriptions be revised when observations indicate episodic, anisotropic, or strongly time-variable mass loss?
+9. What are the limits of extrapolating the solar wind paradigm to young, rapidly rotating, fully convective, or high-mass stars?
+10. How do wind uncertainties propagate into stellar lifetimes, remnant masses, chemical enrichment, feedback, and population synthesis?
+
+**Seven research divisions:**
+1. **048-A — Hot-Star Radiatively Driven Winds:** line driving, ionization, metallicity dependence, wind momentum-luminosity relations, clumping, porosity, and massive-star mass-loss calibration.
+2. **048-B — Cool-Star, Coronal and Alfvénic Winds:** thermal and wave driving, open magnetic flux, coronal heating interfaces, solar-stellar comparisons, and wind torques.
+3. **048-C — Evolved-Star and Dust-Driven Outflows:** AGB and red-supergiant winds, pulsation, dust nucleation and growth, molecular chemistry, and circumstellar envelopes.
+4. **048-D — Magnetospheres, Rotation and Wind Angular-Momentum Loss:** magnetic confinement, topology, rotational modulation, torque laws, and coupling to Society 037 and 038.
+5. **048-E — Wind Diagnostics, Clumping and Mass-Loss Inference:** UV/optical/IR/radio/X-ray diagnostics, recombination and resonance lines, free-free emission, clumping corrections, and cross-method systematics.
+6. **048-F — Binary, Transient and Circumstellar Wind Interactions:** colliding winds, wind accretion, episodic outflows, shocks, shells, disks, and feedback into circumstellar/interstellar gas.
+7. **048-G — Wind Theory, Numerical Methods and Evolutionary Prescriptions:** radiation magnetohydrodynamics, plasma simulations, synthetic observables, uncertainty-calibrated prescriptions, and reproducible model comparison.
+
+**Proposed research and education programs:**
+- **Stellar Mass-Loss Calibration Atlas:** compare mass-loss estimates by stellar class and diagnostic, recording selection, clumping assumptions, metallicity, uncertainty, and calibration range.
+- **Massive-Star Wind Clumping Benchmark:** use coordinated UV, optical, infrared, radio, and X-ray diagnostics to quantify clumping, porosity, and model-dependent corrections.
+- **Cool-Star Wind and Torque Survey:** connect wind-sensitive observables, magnetic activity, rotation, age, and angular-momentum-loss estimates across controlled stellar samples.
+- **Alfvén-Wave and Open-Flux Wind Testbed:** compare wave-driven wind models with solar and stellar constraints, including magnetic topology and open-flux uncertainty.
+- **Evolved-Star Dust-Formation and Outflow Observatory:** integrate pulsation, chemistry, dust formation, infrared/radio imaging, and wind acceleration in AGB and red-supergiant stars.
+- **Metallicity-Dependent Massive-Star Wind Program:** establish observational and theoretical constraints on how metallicity and abundance mixture alter line driving and mass loss.
+- **Binary and Colliding-Wind Interaction Network:** benchmark wind-wind collision, accretion, orbital modulation, and shock diagnostics in massive and evolved binaries.
+- **Episodic Mass Loss and Circumstellar Archaeology Project:** infer time-variable mass-loss histories from shells, arcs, molecular envelopes, and transient observations while testing alternative formation scenarios.
+- **Wind Prescription Uncertainty Library:** publish versioned mass-loss and torque prescriptions with provenance, valid parameter ranges, covariance, and implementation examples for Society 050.
+- **Open Stellar-Wind Simulation and Synthetic-Observation Challenge:** compare radiation-hydrodynamic and magnetohydrodynamic models against common synthetic spectra, polarization, radio, and X-ray observables.
+
+**Methods and evidence standards:**
+- Distinguish directly observed quantities (line profiles, continuum fluxes, polarization, radio/IR emission, X-ray spectra, resolved structures) from inferred mass-loss rates, velocity laws, clumping factors, magnetic confinement, and torque.
+- Every mass-loss estimate must state the diagnostic, geometry, ionization and abundance assumptions, distance, extinction, velocity law, clumping prescription, and uncertainty budget.
+- Do not compare mass-loss rates across methods without accounting for their different density sensitivities; diagnostics proportional to density squared and those closer to density-linear must not be treated as interchangeable.
+- Report whether a wind is assumed smooth, microclumped, macroclumped, porous, asymmetric, time-dependent, or multi-component. State how these assumptions affect the result.
+- For line-driven winds, disclose atomic data, ionization balance, radiative transfer method, metallicity and abundance mixture, and treatment of the line force and instabilities.
+- For cool-star winds, report magnetic field/topology assumptions, rotation, activity state, wind temperature and composition, open magnetic flux, and the boundary conditions used.
+- For dust-driven winds, report dust species, grain-size distribution, condensation chemistry, gas-dust coupling, pulsation input, and radiative transfer assumptions.
+- For binary and colliding-wind systems, disclose orbital parameters, inclination constraints, wind collision geometry, shock cooling assumptions, and possible accretion or eruptive contributions.
+- Validate simulations against synthetic observables and independent diagnostics. Numerical convergence, resolution dependence, and parameter degeneracy must be documented.
+- Separate steady-state wind prescriptions from eruptive or episodic mass loss. Do not average rare high-mass-loss events into a universal prescription without evidence.
+- Quantify propagation of wind uncertainty into stellar evolution and remnant predictions; Society 050 and relevant remnant societies must retain model uncertainty rather than inherit point estimates as facts.
+- Preserve null results, upper limits, discrepant diagnostics, data provenance, code versions, and calibration history. Publish machine-readable tables and reproducible workflows where permitted.
+- Habitability and planetary atmospheric consequences must be framed as conditional source-term inputs with explicit cross-realm review, not as direct conclusions from stellar-wind measurements alone.
+
+**Selected scientific starting literature and data resources:**
+- Puls, J., Vink, J. S., & Najarro, F. (2008). Mass loss from hot massive stars. *Astronomy and Astrophysics Review, 16*, 209–325. https://doi.org/10.1007/s00159-008-0015-orga
+- Vink, J. S. (2022). Theory and diagnostics of hot star mass loss. *Annual Review of Astronomy and Astrophysics, 60*, 203–246. https://doi.org/10.1146/annurev-astro-052920-094949
+- ud-Doula, A., & Owocki, S. P. (2002). Dynamical simulations of magnetically channelled line-driven stellar winds. *The Astrophysical Journal, 576*, 413–416. https://doi.org/10.1086/341543
+- Cranmer, S. R., & Saar, S. H. (2011). Testing a predictive theoretical model of the mass loss rates of cool stars. *The Astrophysical Journal, 741*, 54. https://doi.org/10.1088/0004-637X/741/1/54
+- Kee, N. D., Owocki, S., & Sundqvist, J. O. (2016). Theoretical mass-loss rates for line-driven stellar winds. *Monthly Notices of the Royal Astronomical Society, 458*, 2323–2332. https://doi.org/10.1093/mnras/stw479
+- Decin, L., et al. (2020). The surprising complexity of the circumstellar environment of evolved stars. *Science, 369*, 1497–1500. https://doi.org/10.1126/science.abb1229
+- Lamers, H. J. G. L. M., & Cassinelli, J. P. (1999). *Introduction to Stellar Winds*. Cambridge University Press. https://doi.org/10.1017/CBO978113916592 intuitively
+- NASA/ESA archives and public resources: Hubble, Chandra, XMM-Newton, JWST, ALMA, VLA, ESO/VLT, IUE legacy archive, and relevant stellar spectroscopy and time-domain surveys. Data access and instrument suitability must be verified per project.
+
+**Potential historical contributors for educational context:** Eugene N. Parker (solar-wind theory); James E. Castor, Richard Abbott, and Richard I. Klein (radiatively driven stellar-wind theory); Peter Conti (massive-star winds and Wolf–Rayet evolution); John P. Cassinelli (hot-star winds); Hans J. G. L. M. Lamers (stellar-wind theory and diagnostics).
+
+**Contemporary research candidates for independent profile verification:** Stan Owocki (massive-star wind theory and radiation hydrodynamics); Jorick Vink (massive-star mass loss); Asif ud-Doula (magnetically confined massive-star winds); Nathan Smith (eruptive mass loss and circumstellar interaction); Lee Hartmann (young-star accretion/outflow context); Steven R. Cranmer (solar and cool-star winds); Moira Jardine (stellar magnetospheres and winds); A. N. A. (Amina?) — exclude unverified names pending exact bibliographic confirmation; L. Decin (evolved-star outflows and circumstellar chemistry); Jacco Th. van Loon (evolved-star mass loss); Maria Lugaro (nucleosynthetic and stellar-evolution interfaces). These are research leads only, not appointments, invitations, endorsements, or evidence of consent.
+
+**Performance and quality measures:**
+- Coverage of major stellar wind regimes with traceable, uncertainty-calibrated mass-loss and torque estimates.
+- Cross-diagnostic agreement studies that identify and explain systematic discrepancies rather than averaging them away.
+- Versioned wind prescriptions with valid domains, covariance, and implementation tests for stellar evolution models.
+- Reproducible synthetic-observation benchmarks for line driving, magnetic confinement, dust formation, and colliding winds.
+- Explicit separation of steady winds and episodic mass loss in data products and models.
+- Documented cross-society handoffs for rotation, magnetism, spectroscopy, stellar evolution, remnants, and planetary/terrestrial consequences.
+- Public training resources that distinguish measurement, inference, and model-dependent physical interpretation.
+
+**Society 048 legacy transfer note:** The former broad Society of Stellar Environments and Space Weather Drivers material is not discarded. Stellar outflow physics is the primary remit here. Solar-specific wind and heliospheric physics coordinate with Society 046; seismic interior constraints with Society 047; general magnetic and rotational theory with Societies 037 and 038; planetary atmospheric escape and terrestrial effects with Realms 3 and 4. Stellar winds and mass-loss content previously held under Society 047 is incorporated into this canonical Society 048 mandate.
 
 ### 049 — Society of Stellar Remnants
 
