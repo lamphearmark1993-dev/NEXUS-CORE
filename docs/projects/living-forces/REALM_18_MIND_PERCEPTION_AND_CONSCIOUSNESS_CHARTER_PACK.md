@@ -1,5 +1,7 @@
 # Realm 18 Charter Pack — Mind, Perception and Consciousness (426–450)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -73,7 +75,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 ## 6. Individual society charters
 
-### 426. Society of Foundations of Mind and Cognitive Science
+### 426 — Society of Neuroscience
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Foundations of Mind and Cognitive Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Integrate psychology, neuroscience, philosophy, linguistics, anthropology, and computational approaches to explain mental processes.
 
@@ -91,7 +95,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 427. Society of Consciousness and Subjective Experience
+### 427 — Society of Cognitive Neuroscience
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Consciousness and Subjective Experience. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study conscious experience, wakefulness, awareness, and the methods used to investigate first-person experience.
 
@@ -109,7 +115,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 428. Society of Sensory Perception and Psychophysics
+### 428 — Society of Consciousness Studies
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Sensory Perception and Psychophysics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine how sensory systems detect, encode, and interpret stimuli and how perception relates to physical signals.
 
@@ -127,7 +135,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 429. Society of Vision, Visual Cognition and Scene Understanding
+### 429 — Society of Perception Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Vision, Visual Cognition and Scene Understanding. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study visual processing, object recognition, spatial perception, visual attention, and interpretation of scenes.
 
@@ -145,7 +155,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 430. Society of Hearing, Auditory Perception and Sound
+### 430 — Society of Sensory Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Hearing, Auditory Perception and Sound. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore auditory processing, speech and music perception, sound localization, and auditory scene analysis.
 
@@ -163,7 +175,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 431. Society of Touch, Pain, Interoception and Bodily Awareness
+### 431 — Society of Memory Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Touch, Pain, Interoception and Bodily Awareness. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study tactile processing, nociception, interoception, proprioception, and the brain's representation of bodily states.
 
@@ -181,7 +195,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 432. Society of Attention, Selection and Cognitive Control
+### 432 — Society of Learning Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Attention, Selection and Cognitive Control. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate how attention prioritizes information, supports goal-directed behavior, and interacts with cognitive control.
 
@@ -199,7 +215,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 433. Society of Memory, Learning and Knowledge Formation
+### 433 — Society of Attention Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Memory, Learning and Knowledge Formation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study encoding, consolidation, retrieval, forgetting, skill learning, and the reconstruction of remembered experience.
 
@@ -217,7 +235,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 434. Society of Language, Linguistics and Mental Representation
+### 434 — Society of Language and Brain
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Language, Linguistics and Mental Representation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore language acquisition, comprehension, production, meaning, grammar, and the relationship between language and thought.
 
@@ -235,7 +255,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 435. Society of Reasoning, Logic and Problem Solving
+### 435 — Society of Emotion Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Reasoning, Logic and Problem Solving. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine deductive, inductive, analogical, causal, and creative reasoning and their cognitive limits.
 
@@ -253,7 +275,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 436. Society of Decision-Making, Judgment and Uncertainty
+### 436 — Society of Decision Neuroscience
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Decision-Making, Judgment and Uncertainty. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study choice, risk perception, heuristics, biases, confidence, and decisions under uncertainty.
 
@@ -271,7 +295,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 437. Society of Emotion, Affect and Motivation
+### 437 — Society of Sleep and Dream Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Emotion, Affect and Motivation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate emotional processes, affective experience, motivation, regulation, and interactions with cognition and physiology.
 
@@ -289,7 +315,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 438. Society of Self, Identity and Self-Awareness
+### 438 — Society of Neurobiology of Behavior
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Self, Identity and Self-Awareness. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore self-representation, agency, autobiographical identity, metacognition, and theories of self-awareness.
 
@@ -307,7 +335,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 439. Society of Imagination, Mental Simulation and Creativity
+### 439 — Society of Computational Neuroscience
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Imagination, Mental Simulation and Creativity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study imagery, imagination, counterfactual thought, future simulation, insight, and creative cognition.
 
@@ -325,7 +355,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 440. Society of Cognitive Development Across the Lifespan
+### 440 — Society of Developmental Neuroscience
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Cognitive Development Across the Lifespan. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine changes in perception, language, memory, reasoning, and executive function from infancy through later adulthood.
 
@@ -343,7 +375,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 441. Society of Social Cognition, Empathy and Interpersonal Understanding
+### 441 — Society of Social Cognition
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Social Cognition, Empathy and Interpersonal Understanding. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study how people interpret others' actions, intentions, beliefs, emotions, cooperation, and social contexts.
 
@@ -361,7 +395,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 442. Society of Dreaming, Sleep Experience and Altered States
+### 442 — Society of Neuroplasticity
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Dreaming, Sleep Experience and Altered States. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate dreaming, sleep mentation, changes in awareness, and methods for studying altered states.
 
@@ -379,7 +415,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 443. Society of Comparative Cognition and Animal Minds
+### 443 — Society of Philosophy of Mind
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Comparative Cognition and Animal Minds. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Compare learning, perception, memory, communication, problem-solving, and evidence for subjective experience across species.
 
@@ -397,7 +435,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 444. Society of Evolution of Mind and Cognitive Capacities
+### 444 — Society of Psychology of Perception
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Evolution of Mind and Cognitive Capacities. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study evolutionary explanations for cognitive capacities, comparative evidence, ecological pressures, and continuity or difference across species.
 
@@ -415,7 +455,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 445. Society of Consciousness Measurement and Research Methodology
+### 445 — Society of Animal Cognition and Awareness
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Consciousness Measurement and Research Methodology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Evaluate behavioral reports, psychophysics, electrophysiology, neuroimaging, lesion evidence, computational models, and converging methods.
 
@@ -433,7 +475,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 446. Society of Philosophy of Mind and the Nature of Experience
+### 446 — Society of Altered States Research Ethics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Philosophy of Mind and the Nature of Experience. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine mind-body questions, mental causation, intentionality, personal identity, qualia, and philosophical arguments about experience.
 
@@ -451,7 +495,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 447. Society of Artificial Intelligence, Machine Cognition and Intelligence
+### 447 — Society of Brain Imaging Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Artificial Intelligence, Machine Cognition and Intelligence. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study computational models of cognition, machine learning, language systems, agency, and claims about machine understanding or consciousness.
 
@@ -469,7 +515,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 448. Society of Mental Health Science and Cognitive Wellbeing Literacy
+### 448 — Society of Mind-Body Research
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mental Health Science and Cognitive Wellbeing Literacy. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explain research on cognition, emotion, stress, resilience, and wellbeing while distinguishing scientific literacy from clinical care.
 
@@ -487,7 +535,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 449. Society of Consciousness, Ethics and the Moral Status of Minds
+### 449 — Society of Cognitive Modelling
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Consciousness, Ethics and the Moral Status of Minds. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore ethical questions arising from human, animal, and possible artificial experience, including uncertainty and precaution.
 
@@ -505,7 +555,9 @@ Cognitive performance varies with development, context, language, culture, healt
 
 **Measures of progress:** Conceptual clarity; reproducible and appropriately reviewed evidence; transparent methods; accurate communication of uncertainty; respect for participants and animals; interdisciplinary collaboration; and timely correction of errors.
 
-### 450. Society of Mind, Perception and Consciousness Education
+### 450 — Society of Consciousness Measurement
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mind, Perception and Consciousness Education. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Translate interdisciplinary findings into accessible education, public dialogue, research literacy, and responsible communication.
 
