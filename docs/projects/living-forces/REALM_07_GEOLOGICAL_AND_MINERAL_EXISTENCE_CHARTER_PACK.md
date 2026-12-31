@@ -1,5 +1,7 @@
 # Realm 7 Charter Pack — Geological and Mineral Existence (151–175)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -45,7 +47,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 ## 5. Individual society charters
 
-### 151. Society of Earth Materials and Mineral Systems
+### 151 — Society of Structural Geology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Earth Materials and Mineral Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Synthesize the formation, composition, properties, and distribution of Earth materials and minerals.
 
@@ -62,7 +66,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 152. Society of Mineralogy and Crystal Structures
+### 152 — Society of Tectonic Processes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Mineralogy and Crystal Structures. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study mineral species, crystal structures, properties, and identification methods.
 
@@ -79,7 +85,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 153. Society of Igneous Petrology and Magmatic Processes
+### 153 — Society of Plate Boundaries
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Igneous Petrology and Magmatic Processes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate magma generation, evolution, emplacement, and igneous rocks.
 
@@ -96,7 +104,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 154. Society of Sedimentary Geology and Basin Systems
+### 154 — Society of Volcanology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Sedimentary Geology and Basin Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study sediment production, transport, deposition, lithification, and basin evolution.
 
@@ -113,7 +123,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 155. Society of Metamorphic Geology and Deep Crustal Processes
+### 155 — Society of Seismology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Metamorphic Geology and Deep Crustal Processes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate mineral transformations, pressure-temperature histories, and crustal evolution.
 
@@ -130,7 +142,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 156. Society of Plate Tectonics and Lithospheric Dynamics
+### 156 — Society of Earthquake Processes
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Plate Tectonics and Lithospheric Dynamics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study plate motions, boundaries, deformation, and lithosphere evolution.
 
@@ -147,7 +161,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 157. Society of Earthquakes and Seismotectonics
+### 157 — Society of Mineralogy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Earthquakes and Seismotectonics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study earthquake processes, seismicity, fault systems, and seismic observations.
 
@@ -164,7 +180,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 158. Society of Volcanology and Magmatic Hazards
+### 158 — Society of Petrology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Volcanology and Magmatic Hazards. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study volcano structure, eruptive processes, monitoring evidence, and volcanic systems.
 
@@ -181,7 +199,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 159. Society of Structural Geology and Rock Deformation
+### 159 — Society of Igneous Rocks
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Structural Geology and Rock Deformation. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate faults, folds, fabrics, strain, and deformation across scales.
 
@@ -198,7 +218,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 160. Society of Geomorphology and Landscape Evolution
+### 160 — Society of Metamorphic Rocks
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Geomorphology and Landscape Evolution. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study landforms and the processes shaping landscapes over time.
 
@@ -215,7 +237,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 161. Society of Soils, Regolith, and Critical Zones
+### 161 — Society of Sedimentary Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Soils, Regolith, and Critical Zones. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study soil formation, weathering profiles, regolith, and Earth-surface interactions.
 
@@ -232,7 +256,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 162. Society of Weathering and Erosion Processes
+### 162 — Society of Stratigraphy
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Weathering and Erosion Processes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate physical, chemical, and biological weathering and erosion.
 
@@ -249,7 +275,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 163. Society of Geochronology and Earth History
+### 163 — Society of Paleontology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Geochronology and Earth History. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study geological dating methods, timescales, and chronological interpretation.
 
@@ -266,7 +294,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 164. Society of Paleontology and Fossil Records
+### 164 — Society of Paleoecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Paleontology and Fossil Records. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study fossils, ancient life, taphonomy, and the geological record of biological change.
 
@@ -283,7 +313,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 165. Society of Paleoclimatology and Earth Archives
+### 165 — Society of Geomorphology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Paleoclimatology and Earth Archives. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Interpret geological archives of past climate and environmental change.
 
@@ -300,7 +332,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 166. Society of Geochemistry and Element Cycling
+### 166 — Society of Soil Formation
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Geochemistry and Element Cycling. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study chemical composition, element mobility, and geochemical cycles in Earth systems.
 
@@ -317,7 +351,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 167. Society of Isotope Systems and Tracer Geology
+### 167 — Society of Cave and Karst Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Isotope Systems and Tracer Geology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Use stable and radiogenic isotopes to investigate sources, ages, and Earth processes.
 
@@ -334,7 +370,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 168. Society of Ore Deposits and Mineral Resources
+### 168 — Society of Geothermal Systems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ore Deposits and Mineral Resources. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study geological processes that concentrate minerals and form ore deposits.
 
@@ -351,7 +389,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 169. Society of Critical Minerals and Responsible Supply
+### 169 — Society of Ore Deposits
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Critical Minerals and Responsible Supply. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Assess geological occurrence, material criticality, supply-chain evidence, and responsible sourcing challenges.
 
@@ -368,7 +408,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 170. Society of Gemstones and Natural Crystals
+### 170 — Society of Critical Minerals
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Gemstones and Natural Crystals. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study gem formation, physical properties, provenance methods, and responsible stewardship.
 
@@ -385,7 +427,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 171. Society of Caves, Karst, and Subsurface Landscapes
+### 171 — Society of Geochemistry
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Caves, Karst, and Subsurface Landscapes. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate cave formation, karst aquifers, speleothems, and subsurface geomorphology.
 
@@ -402,7 +446,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 172. Society of Glaciers, Permafrost, and Cryogeology
+### 172 — Society of Geophysics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Glaciers, Permafrost, and Cryogeology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study frozen ground, glaciers, permafrost, and geological processes in cold regions.
 
@@ -419,7 +465,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 173. Society of Geothermal Systems and Earth's Internal Heat
+### 173 — Society of Geological Hazards
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Geothermal Systems and Earth's Internal Heat. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study geothermal gradients, heat flow, and natural hydrothermal systems.
 
@@ -436,7 +484,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 174. Society of Geological Hazards and Risk Reduction
+### 174 — Society of Planetary Geology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Geological Hazards and Risk Reduction. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Synthesize evidence on landslides, subsidence, ground failure, and related geological hazards.
 
@@ -453,7 +503,9 @@ The realm is not a mining company, landowner, geological survey authority, regul
 
 **Measures of progress:** Traceable evidence; reproducible methods; documented uncertainty; independent review; responsible data stewardship; and visible correction of errors.
 
-### 175. Society of Geological Mapping, Remote Sensing, and Public Earth Science
+### 175 — Society of Geological Time and Archives
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Geological Mapping, Remote Sensing, and Public Earth Science. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Advance responsible geological mapping, Earth observation, open data, and public literacy.
 
