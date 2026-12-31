@@ -1,5 +1,7 @@
 # Realm 16 Charter Pack — Ecosystems and Interdependence (376–400)
 
+> **Canonical naming authority — Option A:** The master directory controls each society number and title. Where a legacy blueprint focus is recorded below, it is preserved as historical scope information, not as proof that the detailed charter body already matches the canonical mandate. Substantive scope review is required before activation.
+
 **The Living Forces Project — 500 Societies of Life**  
 **Founding motto:** Understanding Existence. Protecting Life. Exploring What Is Possible.  
 **Project message:** 500 Societies. One Living World.  
@@ -67,7 +69,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 ## 6. Individual society charters
 
-### 376. Society of Ecosystem Science and Systems Ecology
+### 376 — Society of Ecological Theory
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecosystem Science and Systems Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study ecosystems as interacting biological communities and physical environments, including structure, processes, and change.
 
@@ -84,7 +88,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 377. Society of Food Webs and Trophic Networks
+### 377 — Society of Ecosystem Function
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Food Webs and Trophic Networks. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate feeding relationships, trophic positions, energy pathways, and the structure and dynamics of ecological networks.
 
@@ -101,7 +107,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 378. Society of Biodiversity Patterns and Ecological Function
+### 378 — Society of Biodiversity Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Biodiversity Patterns and Ecological Function. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore genetic, species, and ecosystem diversity and their relationships with ecological functions and stability.
 
@@ -118,7 +126,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 379. Society of Population Dynamics and Community Assembly
+### 379 — Society of Landscape Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Population Dynamics and Community Assembly. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study population change, species coexistence, competition, predation, facilitation, and community assembly.
 
@@ -135,7 +145,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 380. Society of Ecosystem Energy Flow and Productivity
+### 380 — Society of Community Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecosystem Energy Flow and Productivity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine primary production, energy transfer, respiration, trophic efficiency, and ecosystem productivity.
 
@@ -152,7 +164,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 381. Society of Nutrient Cycling and Biogeochemical Networks
+### 381 — Society of Population Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Nutrient Cycling and Biogeochemical Networks. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study carbon, nitrogen, phosphorus, sulfur, and other nutrient cycles across organisms, soils, waters, and atmosphere.
 
@@ -169,7 +183,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 382. Society of Ecosystem Resilience, Resistance and Recovery
+### 382 — Society of Food Webs
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecosystem Resilience, Resistance and Recovery. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate how ecosystems respond to disturbance, resist change, recover, reorganize, or shift into different states.
 
@@ -186,7 +202,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 383. Society of Ecological Succession and Community Change
+### 383 — Society of Trophic Dynamics
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecological Succession and Community Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore primary and secondary succession, ecological assembly, disturbance legacies, and long-term community change.
 
@@ -203,7 +221,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 384. Society of Biomes, Ecoregions and Habitat Mosaics
+### 384 — Society of Pollination Networks
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Biomes, Ecoregions and Habitat Mosaics. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Classify and compare major terrestrial, freshwater, and marine biomes and the habitat mosaics within them.
 
@@ -220,7 +240,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 385. Society of Forest Ecosystems and Canopy Ecology
+### 385 — Society of Symbiosis Networks
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Forest Ecosystems and Canopy Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study forest structure, canopy processes, soils, disturbance, biodiversity, and forest ecosystem functions.
 
@@ -237,7 +259,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 386. Society of Grassland, Savanna and Shrubland Ecosystems
+### 386 — Society of Restoration Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Grassland, Savanna and Shrubland Ecosystems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate open terrestrial ecosystems, plant-animal interactions, fire and grazing regimes, soils, and biodiversity.
 
@@ -254,7 +278,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 387. Society of Freshwater Ecosystems and Watershed Ecology
+### 387 — Society of Conservation Biology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Freshwater Ecosystems and Watershed Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study rivers, streams, lakes, ponds, wetlands, and connected watershed processes.
 
@@ -271,7 +297,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 388. Society of Marine Ecosystems and Seascape Ecology
+### 388 — Society of Protected Area Science
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Marine Ecosystems and Seascape Ecology. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine marine habitats, coastal systems, pelagic and benthic communities, and ecological connections across seascapes.
 
@@ -288,7 +316,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 389. Society of Wetlands, Estuaries and Coastal Interfaces
+### 389 — Society of Forest Ecosystems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Wetlands, Estuaries and Coastal Interfaces. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study wetlands and transition zones linking terrestrial, freshwater, and marine systems, including their biodiversity and functions.
 
@@ -305,7 +335,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 390. Society of Deserts, Drylands and Arid Ecosystems
+### 390 — Society of Grassland Ecosystems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Deserts, Drylands and Arid Ecosystems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore arid and semi-arid ecosystem processes, water limitation, biological soil crusts, adaptation, and land-use pressures.
 
@@ -322,7 +354,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 391. Society of Polar, Alpine and Extreme Ecosystems
+### 391 — Society of Desert Ecosystems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Polar, Alpine and Extreme Ecosystems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study high-latitude, high-elevation, and other extreme environments and their ecological constraints and responses.
 
@@ -339,7 +373,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 392. Society of Ecological Networks, Mutualisms and Species Interactions
+### 392 — Society of Freshwater Ecosystems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecological Networks, Mutualisms and Species Interactions. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate interaction networks including pollination, seed dispersal, symbiosis, parasitism, facilitation, and competition.
 
@@ -356,7 +392,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 393. Society of Keystone Species, Foundation Species and Ecosystem Engineers
+### 393 — Society of Island Ecosystems
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Keystone Species, Foundation Species and Ecosystem Engineers. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study organisms whose effects on habitat structure, resource availability, and community dynamics are disproportionate or foundational.
 
@@ -373,7 +411,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 394. Society of Invasive Species and Ecological Change
+### 394 — Society of Urban Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Invasive Species and Ecological Change. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Examine non-native species introductions, establishment, spread, ecological impacts, and evidence-based prevention and management.
 
@@ -390,7 +430,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 395. Society of Disturbance Ecology: Fire, Flood, Storm and Drought
+### 395 — Society of Agroecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Disturbance Ecology: Fire, Flood, Storm and Drought. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study disturbance regimes, ecological responses, compound events, and recovery across ecosystem types.
 
@@ -407,7 +449,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 396. Society of Landscape Ecology and Habitat Connectivity
+### 396 — Society of Ecosystem Services
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Landscape Ecology and Habitat Connectivity. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Investigate spatial patterns, fragmentation, corridors, matrix quality, organism movement, and flows of energy and materials.
 
@@ -424,7 +468,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 397. Society of Ecosystem Services, Nature's Contributions and Human Well-being
+### 397 — Society of Ecological Resilience
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecosystem Services, Nature's Contributions and Human Well-being. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Assess ecological functions and the ways ecosystems contribute to human well-being, livelihoods, culture, and resilience.
 
@@ -441,7 +487,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 398. Society of Ecological Restoration and Rewilding Evidence
+### 398 — Society of Invasive Species Ecology
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecological Restoration and Rewilding Evidence. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Study restoration goals, reference models, recovery processes, monitoring, rewilding approaches, and long-term outcomes.
 
@@ -458,7 +506,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 399. Society of Human Impacts, Land Use and Social-Ecological Systems
+### 399 — Society of Indigenous and Community Stewardship
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Human Impacts, Land Use and Social-Ecological Systems. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Explore how agriculture, infrastructure, extraction, pollution, climate change, and institutions shape ecosystems and human dependencies.
 
@@ -475,7 +525,9 @@ Restoration should be evaluated against explicit goals, ecological reference mod
 
 **Measures of progress:** Clear system definitions; traceable evidence; appropriate indicators; transparent methods; community participation; independent review; and timely corrections.
 
-### 400. Society of Ecosystem Monitoring, Assessment and Public Education
+### 400 — Society of Ecosystem Monitoring
+
+> **Legacy blueprint focus (preserved for traceability):** Society of Ecosystem Monitoring, Assessment and Public Education. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
 
 **Mandate:** Promote reliable ecosystem observation, indicators, long-term monitoring, data standards, synthesis, and accessible ecological literacy.
 
