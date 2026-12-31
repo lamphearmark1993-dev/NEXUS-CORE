@@ -1046,15 +1046,90 @@ These are selected starting points, not a systematic review. Verify complete aut
 
 ### 045 — Society of Stellar Populations
 
-> **Legacy blueprint focus (preserved for traceability):** Society of Black Holes of Stellar Origin. The existing detailed content requires scope reconciliation against the canonical title before this society can be considered ready for activation.
+> **Legacy blueprint focus (preserved for traceability):** Society of Black Holes of Stellar Origin. The former stellar-origin black-hole mandate is transferred to Society 034 — Society of Black Hole Astrophysics. The legacy subject is retained as a documented transfer, not deleted and not part of Society 045's current ownership.
 
-**Mandate:** Study black holes formed through stellar evolution and collapse, including observational signatures and interactions with companion stars.  
-**Boundary:** Stellar-origin black holes and their progenitor pathways; supermassive black holes and broader galactic nuclei are coordinated with Realm 1.  
-**Core questions:** How are stellar-mass black holes detected? What can binary systems reveal? How do formation channels differ?  
-**Programs and outputs:** Detection-method explainer; evidence-graded candidate case studies; gravitational-wave literacy resources.  
-**Expertise:** High-energy astronomy, binary evolution, gravitational-wave science, general relativity, statistics.  
-**Measures:** Candidate/confirmation distinctions maintained; inference limits explicit; reproducible analysis.  
-**Collaborates with:** 030, 039–041, 044, 049–050, Realm 1.
+**Mandate:** Study the distributions, histories, chemical compositions, ages, motions, and evolutionary relationships of stellar populations from individual stars and resolved systems to integrated stellar light. Develop reproducible methods for reconstructing stellar formation histories, Galactic assembly, chemical evolution, and population differences across environments.
+
+**Scope:** Galactic stellar populations; thin- and thick-disk, bulge, halo, and accreted substructures; chemically and kinematically defined populations; age-metallicity and abundance distributions; stellar population gradients; resolved populations in Local Group and nearby galaxies; integrated-light stellar population synthesis; initial mass-function constraints; and the statistical reconstruction of star-formation and assembly histories. The society studies population-level inference and the fossil record carried by stars, not the ownership of every underlying stellar process.
+
+**Boundary and interfaces:**
+- Society 035 leads stellar nucleosynthesis and theoretical production of elements. Society 045 studies observed abundance distributions as population tracers and coordinates yield interpretation with 035 and Realm 8.
+- Society 036 leads stellar spectroscopy and shared measurement methods. Society 045 defines population-level applications, validation samples, and interpretation.
+- Society 038 leads stellar rotation and angular-momentum evolution; Society 037 leads stellar magnetism; Society 040 leads variability. Their effects on population selection and inferred ages are handled as explicit systematics.
+- Society 039 leads binary-star systems. Binary evolution, unresolved multiplicity, and interaction products are modeled as population effects rather than duplicated as core subject matter.
+- Society 044 leads star clusters. Society 045 studies the broader field-star populations and the contribution of dissolved clusters to Galactic structure.
+- Society 050 leads integrated stellar-evolution modeling and model infrastructure. Society 045 defines population-level scientific questions and observational constraints.
+- Society 034 owns stellar-origin black-hole astrophysics; Society 032 owns neutron-star physics; Society 049 owns stellar-remnant populations as remnants. Society 045 may use compact remnants as demographic constraints, not as a substitute for specialist physics.
+- Galaxy-wide structure, cosmological context, and external-galaxy assembly coordinate with Realm 1 and other relevant realms. Society 045 remains focused on stellar populations and their evidence.
+
+**Core research questions:**
+1. How did the Milky Way's major stellar components form, evolve, and assemble, and which conclusions are robust to survey selection and model assumptions?
+2. How do stellar ages, metallicities, and multidimensional abundance patterns vary with position, orbital action, and kinematic substructure?
+3. What can chemical tagging and phase-space information reliably establish about common birth environments, accretion events, and radial migration?
+4. How do stellar population gradients and resolved color-magnitude diagrams constrain star-formation histories in the Milky Way and nearby galaxies?
+5. How do integrated-light spectra and spectral-energy distributions constrain composite populations, and where do age-metallicity, dust, abundance-pattern, and IMF degeneracies limit inference?
+6. How does the stellar initial mass function vary, if at all, across environments, and how can dynamical evolution, unresolved binaries, and selection effects be separated from intrinsic variation?
+7. How do stellar ages and abundance patterns constrain the timescales of chemical enrichment, gas accretion, outflows, and star formation?
+8. What is the relationship between globular/open clusters, dissolved clusters, streams, and the field-star population?
+9. How can resolved stellar populations at different distances be placed on consistent measurement scales without erasing real environmental differences?
+
+**Seven research divisions:**
+1. **045-A — Galactic Components and Assembly History:** thin/thick disks, bulge, halo, streams, accreted populations, orbital actions, and the chronology of Galactic assembly.
+2. **045-B — Stellar Ages, Chronology and Star-Formation Histories:** age inference, asteroseismic anchors, color-magnitude diagrams, age distributions, and chronology across stellar populations.
+3. **045-C — Chemical Abundance Patterns and Galactic Archaeology:** metallicity distributions, alpha and iron-peak elements, neutron-capture tracers, chemical tagging, and enrichment-timescale inference.
+4. **045-D — Resolved Extragalactic Stellar Populations:** Local Group and nearby-galaxy color-magnitude diagrams, spatially resolved populations, gradients, and star-formation histories.
+5. **045-E — Integrated-Light Population Synthesis and IMF Constraints:** composite spectra, spectral-energy distributions, simple/composite population models, IMF diagnostics, and degeneracy analysis.
+6. **045-F — Population Dynamics, Migration and Environmental Effects:** radial migration, heating, phase-space evolution, accretion signatures, cluster dissolution, and environmental selection.
+7. **045-G — Survey Integration, Statistical Inference and Reproducibility:** cross-survey calibration, selection functions, hierarchical inference, uncertainty propagation, synthetic catalogues, and open analysis standards.
+
+**Proposed research and education programs:**
+- **Milky Way Stellar Population Atlas:** a versioned synthesis of spatial, kinematic, age, and abundance distributions with explicit survey provenance and selection functions.
+- **Galactic Archaeology Cross-Survey Calibration Program:** compare Gaia, APOGEE, GALAH, LAMOST, WEAVE, 4MOST, and complementary surveys using common validation stars and documented calibration transformations.
+- **Stellar Chronology Benchmark Network:** combine asteroseismic, cluster, eclipsing-binary, nucleocosmochronology, and color-magnitude constraints while preserving method-specific systematics.
+- **Chemical Tagging and Birth-Environment Testbed:** test whether abundance vectors plus kinematics identify common birth sites, with false-match rates and chemical evolution effects quantified.
+- **Resolved Galaxy History Observatory:** compare HST/JWST resolved-star photometry and spectroscopy across Local Group and nearby galaxies to reconstruct spatially varying star-formation histories.
+- **Integrated-Light Inference Challenge:** compare full-spectrum and SED-fitting codes on shared mock and observed datasets with known input histories and realistic dust, abundance, and noise effects.
+- **Initial Mass Function Evidence Review:** maintain a structured, evidence-graded assessment of IMF constraints from dynamics, stellar counts, lensing, and integrated spectra, including competing explanations.
+- **Accreted Populations and Stellar Streams Program:** connect chemical and phase-space signatures to candidate accretion histories without treating any single diagnostic as definitive.
+- **Cluster-to-Field Population Continuity Project:** quantify how open and globular clusters, associations, and dissolved systems contribute to field-star demographics in coordination with 044.
+- **Open Stellar Population Synthesis Benchmark Suite:** publish reproducible model inputs, versioned isochrones and spectral libraries, synthetic observations, code comparisons, and uncertainty reports.
+
+**Methods and evidence standards:**
+- Separate direct observables (photometry, spectra, astrometry, radial velocities) from derived quantities (age, mass, abundance, distance, orbit, star-formation history) and from model-dependent interpretations (birth radius, accretion event, IMF variation).
+- Record survey release, targeting strategy, magnitude/color cuts, sky footprint, completeness, extinction treatment, quality flags, and all selection functions. Correct for selection only with a documented model and sensitivity analysis.
+- Treat stellar ages as uncertain and often model-dependent. Report adopted stellar tracks, helium and abundance assumptions, binary treatment, priors, calibration sample, and posterior distributions rather than false precision.
+- Preserve abundance-scale systematics, non-LTE and 3D-atmosphere corrections where relevant, zero-point offsets, and cross-survey calibration uncertainty. Do not combine heterogeneous catalogues as if their scales were identical.
+- Distinguish total metallicity [M/H], iron abundance [Fe/H], and individual element ratios. A single metallicity value must not stand in for a full chemical pattern.
+- Account for unresolved binaries, blue stragglers, stellar rotation, diffusion, mass transfer, variable stars, and evolutionary-phase selection when these affect age, abundance, or mass inference.
+- For chemical tagging, quantify abundance covariance, measurement precision, chemical evolution within birth environments, and the chance rate of false associations. Chemical similarity alone does not prove common origin.
+- For integrated-light synthesis, disclose the stellar libraries, isochrones, IMF parameterization, abundance response functions, dust model, nebular treatment, regularization, and age-metallicity degeneracies.
+- Compare population models to data through forward modeling and survey-aware mock catalogues. Report where resolution, crowding, extinction, and surface-brightness limits make a population incomplete.
+- Distinguish observed abundance distributions from nucleosynthetic yield predictions; coordinate yield uncertainties with 035 and Realm 8 rather than silently treating yields as exact.
+- Preserve null results, alternative histories, code and data versions, and negative tests. Independent replication is required before claims of a unique Galactic assembly sequence or universal IMF variation are treated as robust.
+
+**Selected scientific starting literature and data resources:**
+- Pinsonneault, M. H., et al. (2025). APOKASC-3: The Third Joint Spectroscopic and Asteroseismic Catalog for Evolved Stars in the Kepler Fields. *The Astrophysical Journal Supplement Series, 276*, 69. https://doi.org/10.3847/1538-4365/ad9fef
+- Huang, Y., et al. (2024). J-PLUS: Beyond Spectroscopy. III. Stellar Parameters and Elemental-abundance Ratios for Five Million Stars from DR3. *The Astrophysical Journal, 974*, 192. https://doi.org/10.3847/1538-4357/ad6b94
+- Gountanis, N. M., Weinberg, D. H., Beverage, A. G., Sandford, N. R., Conroy, C., & Kriek, M. (2025). Modeling the Ages and Chemical Abundances of Elliptical Galaxies. *The Astrophysical Journal, 985*, 184. https://doi.org/10.3847/1538-4357/adc4e6
+- Tan, V. Y. Y., et al. (2026). Resolved Ages and Stellar Metallicities in Progenitors of Milky Way Analogs: A Closer Look at Their Star Formation Histories Since z = 5. *The Astrophysical Journal, 1011*, 32. https://doi.org/10.3847/1538-4357/aea6dc
+- Garling, C. T., et al. (2026). A Unified Framework Connecting Chemical Enrichment to Resolved Star Formation Histories with Applications to Local Group Dwarf Irregulars. *The Astrophysical Journal, 1007*, 18. https://doi.org/10.3847/1538-4357/ae84be
+- Sextl, E., & Kudritzki, R.-P. (2026). The Hidden Story of Chemical Evolution in Local Star-forming Nuclear Rings. *The Astrophysical Journal, 997*, 329. https://doi.org/10.3847/1538-4357/ae29ee
+- ESA Gaia mission and Gaia archive; SDSS/APOGEE; GALAH; LAMOST; WEAVE; 4MOST; TESS and Kepler asteroseismic catalogues; HST and JWST resolved-star archives; VizieR and SIMBAD. These are public data resources, not project partnerships.
+
+**Potential historical contributors for educational context:** Walter Baade (stellar populations and galaxy structure); Jan Oort (Galactic dynamics and structure); Olin Eggen (stellar kinematics and moving groups); Kenneth Freeman (Galactic structure and stellar populations); Allan Sandage (stellar evolution, populations, and distance-scale work); Beatrice Tinsley (galaxy evolution and stellar population synthesis). Contributions should be described in their historical context and not imply identical modern terminology.
+
+**Contemporary research candidates for independent profile verification:** Amina Helmi (Galactic archaeology and accreted populations); Joss Bland-Hawthorn (Galactic archaeology and survey science); Kathryn Johnston (Galactic dynamics and halo assembly); Melissa Ness (chemical tagging and Galactic populations); Diane Feuillet (stellar ages and Galactic archaeology); Gail Zasowski (APOGEE and Milky Way populations); Charlie Conroy (stellar population synthesis); Maria Bergemann (stellar abundances and spectroscopy); Hans-Walter Rix (Galactic structure and survey inference); Sarah Martell (stellar abundances and Galactic archaeology); Emma Fernández-Alvar (resolved stellar populations). These are research leads only, not appointments, invitations, endorsements, or evidence of consent.
+
+**Performance and quality measures:**
+- Population datasets with complete provenance, selection functions, uncertainty metadata, and versioned cross-survey calibration.
+- Reproducibility of age, abundance, and star-formation-history inferences across independent analysis teams.
+- Quantified false-association and contamination rates for chemical tagging and phase-space group claims.
+- Benchmark performance of integrated-light synthesis codes on common mock and observed datasets.
+- Explicit accounting for binary, rotation, extinction, crowding, and evolutionary-selection systematics.
+- Coverage across Galactic components, Local Group systems, and diverse external-galaxy environments.
+- Public correction and version histories for catalogues, model assumptions, and superseded interpretations.
+
+**Society 045 legacy transfer note:** The former stellar-origin black-hole charter body is superseded here but its subject matter is not discarded. Formation, detection, accretion, binary evolution, gravitational-wave signatures, and population inference for stellar-mass black holes are assigned to Society 034 — Society of Black Hole Astrophysics. Society 045 may use black-hole demographics as a population constraint only in collaboration with 034; it does not own black-hole physics.
 
 ### 046 — Society of Solar Physics
 **Mandate:** Study the Sun as a nearby star, including its interior, surface, atmosphere, magnetic activity, and variability.  
