@@ -1295,13 +1295,13 @@ These are selected starting points, not a systematic review. Verify complete aut
 - Habitability and planetary atmospheric consequences must be framed as conditional source-term inputs with explicit cross-realm review, not as direct conclusions from stellar-wind measurements alone.
 
 **Selected scientific starting literature and data resources:**
-- Puls, J., Vink, J. S., & Najarro, F. (2008). Mass loss from hot massive stars. *Astronomy and Astrophysics Review, 16*, 209–325. https://doi.org/10.1007/s00159-008-0015-orga
+- Puls, J., Vink, J. S., & Najarro, F. (2008). Mass loss from hot massive stars. *Astronomy and Astrophysics Review, 16*, 209–325. https://doi.org/10.1007/s00159-008-0015-8
 - Vink, J. S. (2022). Theory and diagnostics of hot star mass loss. *Annual Review of Astronomy and Astrophysics, 60*, 203–246. https://doi.org/10.1146/annurev-astro-052920-094949
 - ud-Doula, A., & Owocki, S. P. (2002). Dynamical simulations of magnetically channelled line-driven stellar winds. *The Astrophysical Journal, 576*, 413–416. https://doi.org/10.1086/341543
 - Cranmer, S. R., & Saar, S. H. (2011). Testing a predictive theoretical model of the mass loss rates of cool stars. *The Astrophysical Journal, 741*, 54. https://doi.org/10.1088/0004-637X/741/1/54
 - Kee, N. D., Owocki, S., & Sundqvist, J. O. (2016). Theoretical mass-loss rates for line-driven stellar winds. *Monthly Notices of the Royal Astronomical Society, 458*, 2323–2332. https://doi.org/10.1093/mnras/stw479
 - Decin, L., et al. (2020). The surprising complexity of the circumstellar environment of evolved stars. *Science, 369*, 1497–1500. https://doi.org/10.1126/science.abb1229
-- Lamers, H. J. G. L. M., & Cassinelli, J. P. (1999). *Introduction to Stellar Winds*. Cambridge University Press. https://doi.org/10.1017/CBO978113916592 intuitively
+- Lamers, H. J. G. L. M., & Cassinelli, J. P. (1999). *Introduction to Stellar Winds*. Cambridge University Press. Cambridge University Press (book; DOI not supplied here).
 - NASA/ESA archives and public resources: Hubble, Chandra, XMM-Newton, JWST, ALMA, VLA, ESO/VLT, IUE legacy archive, and relevant stellar spectroscopy and time-domain surveys. Data access and instrument suitability must be verified per project.
 
 **Potential historical contributors for educational context:** Eugene N. Parker (solar-wind theory); James E. Castor, Richard Abbott, and Richard I. Klein (radiatively driven stellar-wind theory); Peter Conti (massive-star winds and Wolf–Rayet evolution); John P. Cassinelli (hot-star winds); Hans J. G. L. M. Lamers (stellar-wind theory and diagnostics).
