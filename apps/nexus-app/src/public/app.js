@@ -88,10 +88,13 @@ const speak = async (text) => {
   if ("speechSynthesis" in window) { speechSynthesis.cancel(); speechSynthesis.speak(new SpeechSynthesisUtterance(text)); }
 };
 
+let sending = false;
 $("#chatForm").addEventListener("submit", async (e) => {
   e.preventDefault();
+  if (sending) return; // one turn at a time: a second send would land out of order
   const text = $("#chatInput").value.trim(); const image = pendingImage;
   if (!text && !image) return;
+  sending = true;
   $("#chatInput").value = ""; pendingImage = null; $("#attachPreview").classList.add("hidden");
   addMsg("user", text || "(photo)");
   if (image) { const im = document.createElement("img"); im.src = image; $("#messages").lastChild.appendChild(im); }
@@ -99,9 +102,10 @@ $("#chatForm").addEventListener("submit", async (e) => {
   try {
     const { reply, changes } = await api("/api/chat", { method: "POST", body: JSON.stringify({ message: text, image, model: $("#modelPick").value }) });
     thinking.remove();
-    changes.forEach((c) => { const d = document.createElement("div"); d.className = "change"; d.textContent = `✓ ${c.action === "add_task" ? "Added" : "Updated"}: ${c.task.title}`; $("#messages").appendChild(d); });
+    (changes || []).forEach((c) => { const d = document.createElement("div"); d.className = "change"; d.textContent = `✓ ${c.action === "add_task" ? "Added" : "Updated"}: ${c.task.title}`; $("#messages").appendChild(d); });
     addMsg("assistant", reply); speak(reply);
   } catch (err) { thinking.textContent = "Error: " + err.message; }
+  finally { sending = false; }
 });
 
 async function renderProjects() {

@@ -333,7 +333,7 @@ const callAzure = async (messages, model, toolList = tools, { signal, maxTokens 
   return msg;
 };
 
-const chat = async (userText, image, modelId) => {
+const chatTurn = async (userText, image, modelId) => {
   const model = pickModel(modelId);
   db.chat.push({ role: "user", content: userText + (image ? " [photo]" : ""), at: new Date().toISOString() });
   if (!aiReady()) {
@@ -377,6 +377,18 @@ const chat = async (userText, image, modelId) => {
   db.chat.push({ role: "assistant", content: done, model: model.label, at: new Date().toISOString() });
   await save();
   return { reply: done, model: model.label, changes };
+};
+
+// Chat turns are serialized. Each turn records its user message, calls the model,
+// and writes the reply as one unit. Running two turns concurrently interleaves
+// the transcript (user, user, reply, reply) and hands the model a history whose
+// last message is someone else's question, which is what makes fast typing look
+// like broken chat behavior.
+let chatQueue = Promise.resolve();
+const chat = (userText, image, modelId) => {
+  const run = chatQueue.then(() => chatTurn(userText, image, modelId));
+  chatQueue = run.then(() => {}, () => {});
+  return run;
 };
 
 // ---- Voice: Azure Speech neural text-to-speech (free F0: 0.5M characters/mo) ----
