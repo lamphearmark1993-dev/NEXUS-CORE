@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.lamphear.nexuscore",
+        "sha256_cert_fingerprints": ["A1:E7:B2:41:8C:72:A7:F5:FC:A6:55:90:73:6F:86:20:E9:B7:35:D3:F5:59:14:9B:38:5A:61:AA:C5:38:C9:22"]
+      }
+    }]

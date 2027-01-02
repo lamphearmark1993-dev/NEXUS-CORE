@@ -1,0 +1,20 @@
+{
+  "name": "nexus-core-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local-first starter foundation for the NEXUS project coordination platform",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/agent/agent.test.mjs && python3 tests/agent/ui_e2e.py",
+    "test:api": "node --test tests/agent/agent.test.mjs",
+    "test:ui": "python3 tests/agent/ui_e2e.py"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "pg": "^8.13.0"
+  }
+}

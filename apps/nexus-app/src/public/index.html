@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#101521">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icon-192.png">
+  <title>NEXUS CORE</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, system-ui, sans-serif; background:#101521; color:#eef2f8; }
+    * { box-sizing: border-box; }
+    body { margin:0; min-height:100vh; display:flex; flex-direction:column; }
+    header { padding:16px 20px; border-bottom:1px solid #30394a; background:#151d2b; display:flex; align-items:center; justify-content:space-between; }
+    header h1 { margin:0; font-size:1.3rem; letter-spacing:.08em; }
+    .muted { color:#aab6c8; font-size:.85rem; }
+    nav { display:flex; gap:8px; }
+    nav button, .btn { background:#293c56; color:#eef2f8; border:0; border-radius:10px; padding:9px 14px; font-size:.95rem; }
+    nav button.active { background:#4a7bd0; }
+    main { flex:1; width:100%; max-width:900px; margin:auto; padding:16px; display:flex; flex-direction:column; }
+    .hidden { display:none !important; }
+    #messages { flex:1; overflow-y:auto; display:flex; flex-direction:column; gap:10px; padding-bottom:12px; min-height:50vh; }
+    .msg { max-width:85%; padding:10px 14px; border-radius:14px; white-space:pre-wrap; line-height:1.4; }
+    .user { align-self:flex-end; background:#4a7bd0; }
+    .assistant { align-self:flex-start; background:#192335; border:1px solid #344157; }
+    .change { align-self:flex-start; font-size:.8rem; color:#9fe0b0; }
+    form.row { display:flex; gap:8px; position:sticky; bottom:0; background:#101521; padding:8px 0 calc(8px + env(safe-area-inset-bottom)); }
+    input, select, textarea { background:#192335; color:#eef2f8; border:1px solid #344157; border-radius:10px; padding:10px; font-size:1rem; }
+    form.row input { flex:1; }
+    .card { border:1px solid #344157; background:#192335; border-radius:14px; padding:14px; margin-bottom:14px; }
+    .card h2 { margin:0 0 4px; font-size:1.05rem; }
+    .task { display:flex; gap:8px; align-items:center; padding:8px 0; border-top:1px solid #2a3447; }
+    .task span { flex:1; }
+    .task.done span { text-decoration:line-through; color:#7d8aa0; }
+    .pill { font-size:.7rem; padding:2px 7px; border-radius:10px; background:#293c56; }
+    .high { background:#7a2d38; }
+    #login { max-width:360px; margin:15vh auto; display:flex; flex-direction:column; gap:12px; }
+    .err { color:#ff9b9b; }
+    .icon { padding:9px 11px; }
+    .recording { background:#b0324a !important; }
+    .msg img { max-width:100%; border-radius:10px; display:block; margin-top:6px; }
+    nav { flex-wrap:wrap; justify-content:flex-end; }
+    #agent { display:flex; flex-direction:column; gap:8px; }
+    .screenWrap { position:relative; background:#05070c; border:1px solid #344157; border-radius:12px; overflow:hidden; min-height:160px; }
+    #agentScreen { width:100%; display:block; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; touch-action:manipulation; }
+    #screenLabel { position:absolute; top:6px; left:8px; background:#101521cc; padding:2px 8px; border-radius:8px; font-size:.75rem; }
+    .screenWrap.manual { outline:2px solid #4a7bd0; }
+    .dot { position:absolute; width:22px; height:22px; border:3px solid #ff3c6e; border-radius:50%; transform:translate(-50%,-50%); pointer-events:none; }
+    .bar { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+    .bar .btn { padding:7px 11px; font-size:.85rem; }
+    .bar select { flex:1 1 150px; min-width:0; max-width:100%; padding:7px; font-size:.85rem; }
+    .stop { background:#b0324a; font-weight:600; }
+    .on { background:#4a7bd0; }
+    #agentLog { display:flex; flex-direction:column; gap:6px; }
+    .step { border:1px solid #2a3447; background:#151d2b; border-radius:10px; padding:8px 10px; font-size:.9rem; }
+    .step.user { background:#4a7bd0; border-color:#4a7bd0; align-self:flex-end; max-width:85%; }
+    .step.end { border-color:#4d7a5a; color:#9fe0b0; }
+    .step.bad { border-color:#7a2d38; color:#ff9b9b; }
+    .step .muted { display:block; margin-top:2px; }
+    .step[data-n] { cursor:pointer; }
+    .hist { display:flex; gap:8px; align-items:center; padding:8px 0; border-top:1px solid #2a3447; }
+    .hist span { flex:1; }
+  </style>
+</head>
+<body>
+  <header>
+    <div><h1>NEXUS CORE</h1><div class="muted" id="status">…</div></div>
+    <nav id="nav" class="hidden"><button data-tab="chat" class="active">Chat</button><button data-tab="projects">Projects</button><button data-tab="docs">Docs</button><button data-tab="agent">Agent</button><button data-tab="computer">PC</button></nav>
+  </header>
+  <main>
+    <form id="login" class="hidden">
+      <h2>Sign in</h2>
+      <input id="key" type="password" placeholder="Access key" autocomplete="current-password" required>
+      <button class="btn" type="submit">Enter</button>
+      <div id="loginErr" class="err"></div>
+    </form>
+    <section id="chat" class="hidden" style="display:flex;flex-direction:column;flex:1">
+      <div id="messages"></div>
+      <div id="attachPreview" class="muted hidden"></div>
+      <form class="row" id="chatForm">
+        <button type="button" class="btn icon" id="attachBtn" title="Photo or document">📎</button>
+        <input id="chatInput" placeholder="Ask NEXUS or tell it to plan work…" autocomplete="off">
+        <button type="button" class="btn icon" id="micBtn" title="Talk">🎤</button>
+        <button class="btn">Send</button>
+      </form>
+      <input type="file" id="fileInput" class="hidden" accept="image/*,.pdf,.txt,.md,.csv,.docx,.xlsx,.pptx">
+      <div class="muted" style="margin-top:4px;display:flex;gap:12px;align-items:center;flex-wrap:wrap"><label>Model <select id="modelPick"></select></label><label><input type="checkbox" id="speakToggle"> Read replies aloud</label></div>
+    </section>
+    <section id="projects" class="hidden"></section>
+    <section id="docs" class="hidden">
+      <div class="card"><h2>Documents</h2><div class="muted">Upload PDFs, Word, Excel, text or scans. NEXUS can search and read them in chat.</div>
+        <form class="row" id="docForm"><input type="file" id="docFile" accept=".pdf,.txt,.md,.csv,.docx,.xlsx,.pptx,image/*" required><button class="btn">Upload</button></form>
+        <div id="docStatus" class="muted"></div></div>
+      <div id="docList"></div>
+    </section>
+    <section id="agent" class="hidden">
+      <div id="agentVm" class="card hidden"><h2>The PC is off</h2>
+        <div class="muted" id="agentVmState">Start it to let NEXUS use it.</div>
+        <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" id="agentVmStart">Start PC</button></div>
+        <div class="muted" id="agentVmMsg" style="margin-top:6px"></div></div>
+      <div class="screenWrap" id="screenWrap"><img id="agentScreen" alt="PC screen"><div id="screenLabel">Connecting…</div></div>
+      <div class="bar">
+        <button class="btn stop" id="agentStop" title="Stop the agent now">■ Stop</button>
+        <button class="btn" id="agentMode" title="AI drives, or you tap to click">Mode: AI</button>
+        <select id="agentModel" title="Model"></select>
+        <button class="btn" id="agentNew">New</button>
+        <button class="btn" id="agentHistBtn">History</button>
+      </div>
+      <div class="bar hidden" id="manualKeys">
+        <button class="btn" data-key="enter">Enter</button><button class="btn" data-key="backspace">⌫</button><button class="btn" data-key="esc">Esc</button>
+        <button class="btn" data-key="tab">Tab</button><button class="btn" data-key="win">Win</button>
+        <button class="btn" data-scroll="-3">▲</button><button class="btn" data-scroll="3">▼</button>
+        <span class="muted">Tap = click · hold = right-click</span>
+      </div>
+      <div class="bar hidden" id="replayBar">
+        <button class="btn" id="replayPrev">◀</button><button class="btn" id="replayPlay">▶ Play</button><button class="btn" id="replayNext">▶▶</button>
+        <span class="muted" id="replayPos"></span><button class="btn" id="replayLive">Back to live</button>
+      </div>
+      <form class="row" id="agentForm">
+        <input id="agentInput" placeholder="Tell NEXUS what to do on the PC…" autocomplete="off" enterkeyhint="send">
+        <button type="button" class="btn icon" id="agentMic" title="Talk (say “continue” or “stop”)">🎤</button>
+        <button class="btn">Go</button>
+      </form>
+      <div class="muted" id="agentSession"></div>
+      <div id="agentHistory" class="card hidden"></div>
+      <div id="agentLog"></div>
+    </section>
+    <section id="computer" class="hidden">
+      <div class="card"><h2>Windows 11 computer</h2>
+        <div id="vmState" class="muted">Checking…</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+          <button class="btn" id="vmStart">Start</button><button class="btn" id="vmStop">Stop</button><button class="btn" id="vmExtend">Keep on longer</button><button class="btn" id="vmRefresh">Refresh</button>
+        </div>
+        <div class="muted" id="vmMsg" style="margin-top:8px"></div>
+      </div>
+      <div class="card"><h2>Connect</h2>
+        <div class="muted">Install Microsoft's free <b>Windows App</b> from the Play Store, then add a PC with this address and user <b id="vmUser">mark</b>.</div>
+        <div style="display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap"><input id="vmHost" readonly style="flex:1"><button class="btn" id="vmCopy">Copy</button><button class="btn" id="vmRdp">Download .rdp</button></div>
+        <div class="muted" style="margin-top:8px">It turns itself off after a few hours or at night to save your credit.</div>
+      </div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
