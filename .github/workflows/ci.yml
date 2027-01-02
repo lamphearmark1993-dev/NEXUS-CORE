@@ -2,9 +2,13 @@ name: NEXUS CORE checks
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
+      - nexus-core-3.5.7
   pull_request:
-    branches: [main]
+    branches:
+      - main
+      - nexus-core-3.5.7
 
 permissions:
   contents: read
@@ -17,4 +21,5 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 26
+          cache: npm
       - run: npm test
