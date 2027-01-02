@@ -5,7 +5,7 @@ let projects = [], tasks = [];
 const api = async (path, opts = {}) => {
   const r = await fetch(path, { ...opts, headers: { "Content-Type": "application/json", Authorization: `Bearer ${token}`, ...(opts.headers || {}) } });
   if (r.status === 401 && path !== "/api/login") { logout(); throw new Error("Signed out"); }
-  const body = await r.json();
+  const body = await r.json().catch(() => ({ error: `Server error ${r.status}` }));
   if (!r.ok) throw new Error(body.error || "Request failed");
   return body;
 };
@@ -13,7 +13,7 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 
 function logout() { localStorage.removeItem("nexus_token"); token = null; show("login"); }
 function show(view) {
-  ["login", "chat", "projects", "docs"].forEach((v) => $("#" + v).classList.toggle("hidden", v !== view));
+  ["login", "chat", "projects", "docs", "computer"].forEach((v) => $("#" + v).classList.toggle("hidden", v !== view));
   $("#nav").classList.toggle("hidden", view === "login");
   document.querySelectorAll("nav button").forEach((b) => b.classList.toggle("active", b.dataset.tab === view));
 }
@@ -25,7 +25,8 @@ $("#login").addEventListener("submit", async (e) => {
     token = t; localStorage.setItem("nexus_token", t); start();
   } catch (err) { $("#loginErr").textContent = err.message; }
 });
-document.querySelectorAll("nav button").forEach((b) => b.addEventListener("click", () => { show(b.dataset.tab); if (b.dataset.tab === "projects") renderProjects(); if (b.dataset.tab === "docs") renderDocs(); }));
+const loadErr = (el) => (err) => { if (token) $(el).innerHTML = `<div class="card err">Couldn't load: ${esc(err.message)}</div>`; };
+document.querySelectorAll("nav button").forEach((b) => b.addEventListener("click", () => { show(b.dataset.tab); if (b.dataset.tab === "projects") renderProjects().catch(loadErr("#projects")); if (b.dataset.tab === "docs") renderDocs().catch(loadErr("#docList")); if (b.dataset.tab === "computer") renderVm(); }));
 
 function addMsg(role, text) {
   const d = document.createElement("div"); d.className = "msg " + role; d.textContent = text;
@@ -33,14 +34,16 @@ function addMsg(role, text) {
 }
 let pendingImage = null;
 const readAsDataURL = (file) => new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); });
-const shrinkImage = (dataUrl) => new Promise((res) => {
+const shrinkImage = (dataUrl) => new Promise((res, rej) => {
   const img = new Image(); img.onload = () => {
     const s = Math.min(1, 1280 / Math.max(img.width, img.height)); const c = document.createElement("canvas");
     c.width = img.width * s; c.height = img.height * s; c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
     res(c.toDataURL("image/jpeg", 0.85));
-  }; img.src = dataUrl;
+  }; img.onerror = () => rej(new Error("This photo format can't be opened here. Try a JPG or PNG.")); img.src = dataUrl;
 });
 async function uploadDoc(file, statusEl) {
+  if (!file) throw new Error("Choose a file first.");
+  if (file.size > 14 * 1024 * 1024) throw new Error("That file is over 14 MB. Split or compress it first.");
   statusEl.textContent = `Reading ${file.name}…`;
   const data = (await readAsDataURL(file)).split(",")[1];
   const d = await api("/api/docs", { method: "POST", body: JSON.stringify({ name: file.name, mime: file.type, data }) });
@@ -128,6 +131,39 @@ $("#docForm").addEventListener("submit", async (e) => {
   catch (err) { $("#docStatus").textContent = "Error: " + err.message; }
 });
 
+// Virtual computer
+let vmTimer = null;
+async function renderVm() {
+  clearTimeout(vmTimer);
+  try {
+    const v = await api("/api/vm");
+    const label = { running: "🟢 Running", deallocated: "⚪ Off", stopped: "⚪ Off", starting: "🟡 Starting…", deallocating: "🟡 Turning off…", stopping: "🟡 Turning off…" }[v.power] || v.power;
+    let extra = "";
+    if (v.power === "running" && v.runningSince) {
+      const left = Math.max(0, v.autoStopHours * 60 - Math.round((Date.now() - v.runningSince) / 60000));
+      extra = ` · auto-off in ${Math.floor(left / 60)}h ${left % 60}m`;
+    }
+    $("#vmState").textContent = label + extra;
+    $("#vmHost").value = v.host; $("#vmUser").textContent = v.user;
+    if (["starting", "deallocating", "stopping"].includes(v.power)) vmTimer = setTimeout(renderVm, 8000);
+  } catch (err) { $("#vmState").textContent = err.message; }
+}
+const vmAction = (path, msg) => async () => {
+  $("#vmMsg").textContent = msg;
+  try { await api(path, { method: "POST" }); $("#vmMsg").textContent = msg.replace("…", " — requested."); setTimeout(renderVm, 3000); }
+  catch (err) { $("#vmMsg").textContent = "Error: " + err.message; }
+};
+$("#vmStart").addEventListener("click", vmAction("/api/vm/start", "Starting…"));
+$("#vmStop").addEventListener("click", vmAction("/api/vm/stop", "Turning off…"));
+$("#vmExtend").addEventListener("click", vmAction("/api/vm/extend", "Resetting the auto-off timer…"));
+$("#vmRefresh").addEventListener("click", renderVm);
+$("#vmCopy").addEventListener("click", () => navigator.clipboard?.writeText($("#vmHost").value).then(() => ($("#vmMsg").textContent = "Address copied.")));
+$("#vmRdp").addEventListener("click", async () => {
+  const r = await fetch("/api/vm/rdp", { headers: { Authorization: `Bearer ${token}` } }).catch(() => null);
+  if (!r?.ok) { $("#vmMsg").textContent = "Error: " + ((await r?.json().catch(() => null))?.error || "couldn't get the .rdp file"); return; }
+  const url = URL.createObjectURL(await r.blob()); const a = document.createElement("a"); a.href = url; a.download = "nexus-vm.rdp"; a.click();
+});
+
 async function start() {
   const h = await fetch("/api/health").then((r) => r.json()).catch(() => null);
   neuralVoice = Boolean(h?.voice);
@@ -143,7 +179,11 @@ async function start() {
     if (!history.length) addMsg("assistant", "NEXUS online. Ask me about your projects, or say something like “plan the first week of BREAK THE BARRIER.”");
     history.forEach((m) => addMsg(m.role, m.content));
     show("chat");
-  } catch { /* logout handled */ }
+  } catch (err) {
+    if (!token) return; // 401 already sent us to the login screen
+    show("chat");
+    if (!$("#messages").children.length) addMsg("assistant", "NEXUS can't reach the server right now (" + err.message + "). Check your connection and reopen the app.");
+  }
 }
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js");
 start();

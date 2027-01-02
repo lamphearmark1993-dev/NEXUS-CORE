@@ -28,8 +28,10 @@ const verify = (token) => {
   const expected = createHmac("sha256", SESSION_SECRET).update(body).digest("base64url");
   const a = Buffer.from(mac), b = Buffer.from(expected);
   if (a.length !== b.length || !timingSafeEqual(a, b)) return null;
-  const payload = JSON.parse(Buffer.from(body, "base64url").toString());
-  return payload.exp > Date.now() ? payload : null;
+  try {
+    const payload = JSON.parse(Buffer.from(body, "base64url").toString());
+    return payload.exp > Date.now() ? payload : null;
+  } catch { return null; }
 };
 const safeEqual = (x, y) => {
   const a = Buffer.from(String(x)), b = Buffer.from(String(y));
@@ -38,8 +40,15 @@ const safeEqual = (x, y) => {
 
 // Simple login rate limit: 10 attempts / 15 min per IP
 const attempts = new Map();
+const clientIp = (req) => {
+  const raw = String(req.headers["x-forwarded-for"] || "").split(",")[0].trim() || req.socket.remoteAddress || "";
+  const v6 = raw.match(/^\[([^\]]+)\](?::\d+)?$/);
+  if (v6) return v6[1];
+  return /^[\d.]+:\d+$/.test(raw) ? raw.replace(/:\d+$/, "") : raw; // Azure App Service appends the client port
+};
 const rateLimited = (ip) => {
   const now = Date.now(), win = 15 * 60 * 1000;
+  if (attempts.size > 5000) for (const [k, v] of attempts) if (!v.some((t) => now - t < win)) attempts.delete(k);
   const list = (attempts.get(ip) || []).filter((t) => now - t < win);
   list.push(now);
   attempts.set(ip, list);
@@ -223,11 +232,15 @@ When the user sends a photo, describe and use what you see.`;
 };
 
 const callAzure = async (messages, model) => {
-  const isAnthropic = model.url.includes("anthropic.com");
+  const host = new URL(model.url).hostname;
+  const isAzure = /\.azure\.com$/.test(host) || /\.azure-api\.net$/.test(host);
+  const isAnthropic = host.endsWith("anthropic.com");
+  const authHeaders = isAzure ? { "api-key": model.key }
+    : isAnthropic ? { Authorization: `Bearer ${model.key}`, "x-api-key": model.key, "anthropic-version": "2023-06-01" }
+    : { Authorization: `Bearer ${model.key}` };
   const r = await fetch(model.url, {
     method: "POST",
-    headers: { "Content-Type": "application/json", Authorization: `Bearer ${model.key}`,
-      ...(isAnthropic ? { "x-api-key": model.key, "anthropic-version": "2023-06-01" } : { "api-key": model.key }) },
+    headers: { "Content-Type": "application/json", ...authHeaders },
     body: JSON.stringify({ ...(model.model ? { model: model.model } : {}), messages, tools, tool_choice: "auto", max_tokens: 1500 })
   });
   if (!r.ok) throw new Error(`${model.label} error ${r.status}: ${(await r.text()).slice(0, 300)}`);
@@ -273,8 +286,10 @@ const chat = async (userText, image, modelId) => {
       messages.push({ role: "tool", tool_call_id: call.id, content: JSON.stringify(result) });
     }
   }
+  const done = changes.length ? `Done — ${changes.length} change${changes.length > 1 ? "s" : ""} made.` : "Done.";
+  db.chat.push({ role: "assistant", content: done, model: model.label, at: new Date().toISOString() });
   await save();
-  return { reply: "Done.", changes };
+  return { reply: done, model: model.label, changes };
 };
 
 // ---- Voice: Azure Speech neural text-to-speech (free F0: 0.5M characters/mo) ----
@@ -287,7 +302,7 @@ const tts = async (text) => {
     method: "POST",
     headers: { "Ocp-Apim-Subscription-Key": SPEECH_KEY, "Content-Type": "application/ssml+xml",
       "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3", "User-Agent": "nexus-core" },
-    body: `<speak version="1.0" xml:lang="en-US"><voice name="${SPEECH_VOICE}">${xmlEsc(text.slice(0, 3000))}</voice></speak>`
+    body: `<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="en-US"><voice name="${SPEECH_VOICE}">${xmlEsc(text.slice(0, 3000))}</voice></speak>`
   });
   if (!r.ok) throw new Error(`Speech error ${r.status}`);
   return Buffer.from(await r.arrayBuffer());
@@ -303,18 +318,62 @@ const headers = (type) => ({
 });
 const json = (res, status, obj) => { res.writeHead(status, headers("application/json; charset=utf-8")); res.end(JSON.stringify(obj)); };
 const readBody = (req, limit = 100_000) => new Promise((resolve, reject) => {
-  let s = ""; req.on("data", (c) => { s += c; if (s.length > limit) { reject(new Error("Body too large")); req.destroy(); } });
-  req.on("end", () => { try { resolve(s ? JSON.parse(s) : {}); } catch { reject(new Error("Invalid JSON")); } });
+  let s = "", over = false;
+  req.on("data", (c) => { if (over) return; s += c; if (s.length > limit) { over = true; s = ""; reject(Object.assign(new Error("File or message too large"), { status: 413 })); } });
+  req.on("end", () => { if (over) return; try { resolve(s ? JSON.parse(s) : {}); } catch { reject(new Error("Invalid JSON")); } });
 });
+
+
+// ---- Virtual computer (Azure VM) control via the web app's managed identity ----
+const VM_ID = process.env.VM_RESOURCE_ID || "";
+const VM_HOST = process.env.VM_PUBLIC_HOST || "";
+const VM_USER = process.env.VM_USERNAME || "mark";
+const VM_MAX_HOURS = Number(process.env.VM_AUTO_STOP_HOURS || 4);
+const VM_NIGHT_STOP_HOUR = Number(process.env.VM_NIGHT_STOP_HOUR_ET || 3); // 3 AM New York time
+const ARM = "https://management.azure.com";
+let armToken = { value: "", exp: 0 };
+async function getArmToken() {
+  if (armToken.value && armToken.exp > Date.now() + 60_000) return armToken.value;
+  const ep = process.env.IDENTITY_ENDPOINT, hdr = process.env.IDENTITY_HEADER;
+  if (!ep || !hdr) throw new Error("Managed identity is not enabled on this app.");
+  const r = await fetch(`${ep}?resource=${encodeURIComponent(ARM + "/")}&api-version=2019-08-01`, { headers: { "X-IDENTITY-HEADER": hdr } });
+  if (!r.ok) throw new Error(`Identity token failed (${r.status})`);
+  const j = await r.json();
+  armToken = { value: j.access_token, exp: Number(j.expires_on) * 1000 };
+  return armToken.value;
+}
+async function arm(method, suffix) {
+  const r = await fetch(`${ARM}${VM_ID}${suffix}${suffix.includes("?") ? "&" : "?"}api-version=2024-07-01`, { method, headers: { Authorization: `Bearer ${await getArmToken()}`, "Content-Length": "0" } });
+  if (!r.ok && r.status !== 202) { const t = await r.text(); throw new Error(`Azure ${r.status}: ${t.slice(0, 200)}`); }
+  return r.status === 202 || r.status === 204 ? {} : r.json().catch(() => ({}));
+}
+async function vmStatus() {
+  const iv = await arm("GET", "/instanceView");
+  const power = (iv.statuses || []).find((s) => s.code?.startsWith("PowerState/"))?.code?.split("/")[1] || "unknown";
+  if (power === "running" && !db.vm?.runningSince) { db.vm = { ...(db.vm || {}), runningSince: Date.now() }; await save(); }
+  if (power !== "running" && db.vm?.runningSince) { db.vm.runningSince = null; await save(); }
+  return { power, host: VM_HOST, user: VM_USER, runningSince: db.vm?.runningSince || null, autoStopHours: VM_MAX_HOURS, nightStopHourET: VM_NIGHT_STOP_HOUR };
+}
+async function vmAutoStop() {
+  if (!VM_ID) return;
+  try {
+    const st = await vmStatus();
+    if (st.power !== "running") return;
+    const hourET = Number(new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", hour12: false }).format(new Date())) % 24;
+    const tooLong = st.runningSince && Date.now() - st.runningSince > VM_MAX_HOURS * 3600e3;
+    if (tooLong || hourET === VM_NIGHT_STOP_HOUR) { await arm("POST", "/deallocate"); db.vm.runningSince = null; await save(); console.log("VM auto-stopped"); }
+  } catch (e) { console.log("VM auto-stop check failed:", e.message); }
+}
+setInterval(vmAutoStop, 5 * 60 * 1000);
 
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || "/", "http://localhost");
   const p = url.pathname;
   try {
-    if (p === "/api/health") return json(res, 200, { ok: true, app: "NEXUS CORE", ai: aiReady(), docs: Boolean(DI_ENDPOINT && DI_KEY), voice: Boolean(SPEECH_KEY && SPEECH_REGION), db: pgPool ? "postgres" : "file", auth: Boolean(ACCESS_KEY) });
+    if (p === "/api/health") return json(res, 200, { ok: true, app: "NEXUS CORE", ai: aiReady(), docs: Boolean(DI_ENDPOINT && DI_KEY), voice: Boolean(SPEECH_KEY && SPEECH_REGION), db: pgPool ? "postgres" : "file", auth: Boolean(ACCESS_KEY), vm: Boolean(VM_ID) });
 
     if (p === "/api/login" && req.method === "POST") {
-      const ip = req.headers["x-forwarded-for"]?.split(",")[0] || req.socket.remoteAddress;
+      const ip = clientIp(req);
       if (rateLimited(ip)) return json(res, 429, { error: "Too many attempts. Try again later." });
       if (!ACCESS_KEY) return json(res, 500, { error: "NEXUS_ACCESS_KEY is not set on the server." });
       const { key } = await readBody(req);
@@ -347,6 +406,18 @@ const server = http.createServer(async (req, res) => {
         res.writeHead(200, { ...headers("audio/mpeg"), "Content-Length": audio.length });
         return res.end(audio);
       }
+      if (p.startsWith("/api/vm")) {
+        if (!VM_ID) return json(res, 501, { error: "Virtual computer not configured" });
+        if (p === "/api/vm" && req.method === "GET") return json(res, 200, await vmStatus());
+        if (p === "/api/vm/start" && req.method === "POST") { await arm("POST", "/start"); db.vm = { ...(db.vm || {}), runningSince: Date.now() }; await save(); return json(res, 200, { ok: true }); }
+        if (p === "/api/vm/stop" && req.method === "POST") { await arm("POST", "/deallocate"); db.vm = { ...(db.vm || {}), runningSince: null }; await save(); return json(res, 200, { ok: true }); }
+        if (p === "/api/vm/extend" && req.method === "POST") { db.vm = { ...(db.vm || {}), runningSince: Date.now() }; await save(); return json(res, 200, { ok: true }); }
+        if (p === "/api/vm/rdp" && req.method === "GET") {
+          const rdp = `full address:s:${VM_HOST}:3389\r\nusername:s:${VM_USER}\r\nprompt for credentials:i:1\r\nscreen mode id:i:2\r\nsmart sizing:i:1\r\naudiomode:i:0\r\n`;
+          res.writeHead(200, { ...headers("application/x-rdp"), "Content-Disposition": 'attachment; filename="nexus-vm.rdp"' });
+          return res.end(rdp);
+        }
+      }
       if (p === "/api/models" && req.method === "GET") return json(res, 200, MODELS.map(({ id, label }) => ({ id, label })));
       if (p === "/api/docs" && req.method === "GET") return json(res, 200, db.docs.map(docMeta));
       if (p === "/api/docs" && req.method === "POST") { const d = await addDoc(await readBody(req, 20_000_000)); await save(); return json(res, 201, docMeta(d)); }
@@ -363,8 +434,9 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(200, headers(MIME[path.extname(full)] || "application/octet-stream"));
     return res.end(body);
   } catch (e) {
-    if (e.code === "ENOENT") return json(res, 404, { error: "Not found" });
-    return json(res, 400, { error: e.message });
+    if (e.code === "ENOENT" || e.code === "EISDIR") return json(res, 404, { error: "Not found" });
+    if (res.headersSent) return res.end();
+    return json(res, e.status || 400, { error: e.message });
   }
 });
 

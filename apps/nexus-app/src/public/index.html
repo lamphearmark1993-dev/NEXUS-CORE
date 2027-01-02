@@ -44,7 +44,7 @@
 <body>
   <header>
     <div><h1>NEXUS CORE</h1><div class="muted" id="status">…</div></div>
-    <nav id="nav" class="hidden"><button data-tab="chat" class="active">Chat</button><button data-tab="projects">Projects</button><button data-tab="docs">Docs</button></nav>
+    <nav id="nav" class="hidden"><button data-tab="chat" class="active">Chat</button><button data-tab="projects">Projects</button><button data-tab="docs">Docs</button><button data-tab="computer">PC</button></nav>
   </header>
   <main>
     <form id="login" class="hidden">
@@ -71,6 +71,20 @@
         <form class="row" id="docForm"><input type="file" id="docFile" accept=".pdf,.txt,.md,.csv,.docx,.xlsx,.pptx,image/*" required><button class="btn">Upload</button></form>
         <div id="docStatus" class="muted"></div></div>
       <div id="docList"></div>
+    </section>
+    <section id="computer" class="hidden">
+      <div class="card"><h2>Windows 11 computer</h2>
+        <div id="vmState" class="muted">Checking…</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+          <button class="btn" id="vmStart">Start</button><button class="btn" id="vmStop">Stop</button><button class="btn" id="vmExtend">Keep on longer</button><button class="btn" id="vmRefresh">Refresh</button>
+        </div>
+        <div class="muted" id="vmMsg" style="margin-top:8px"></div>
+      </div>
+      <div class="card"><h2>Connect</h2>
+        <div class="muted">Install Microsoft's free <b>Windows App</b> from the Play Store, then add a PC with this address and user <b id="vmUser">mark</b>.</div>
+        <div style="display:flex;gap:8px;margin-top:10px;align-items:center;flex-wrap:wrap"><input id="vmHost" readonly style="flex:1"><button class="btn" id="vmCopy">Copy</button><button class="btn" id="vmRdp">Download .rdp</button></div>
+        <div class="muted" style="margin-top:8px">It turns itself off after a few hours or at night to save your credit.</div>
+      </div>
     </section>
   </main>
   <script src="/app.js"></script>
