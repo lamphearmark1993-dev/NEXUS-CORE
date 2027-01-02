@@ -1,0 +1,613 @@
+openapi: 3.1.0
+info:
+  title: NEXUS CORE API
+  version: 1.0.0
+  summary: Project-scoped work, approval, and audit API contract.
+  description: |
+    Contract definition only. No running service, deployment, or verified
+    runtime behavior is implied by this document.
+
+    Every non-public route requires an authenticated session. Authorization is
+    evaluated server-side against an explicit project-scoped policy: an absent
+    grant denies the request. Gated actions create an approval request and are
+    not executed at submission time. Approval decisions bind to the stored
+    action digest, so a client cannot substitute a different payload after
+    approval. Errors use a single envelope with stable machine-readable codes and
+    never disclose another project's existence, credentials, or internal detail.
+  license:
+    name: Proprietary
+servers:
+  - url: https://api.nexus.invalid/v1
+    description: Placeholder origin. No environment is deployed.
+security:
+  - bearerAuth: []
+tags:
+  - name: identity
+  - name: projects
+  - name: work-items
+  - name: approvals
+  - name: audit
+  - name: integrations
+paths:
+  /me:
+    get:
+      tags: [identity]
+      operationId: getMe
+      summary: Authenticated subject and session context.
+      responses:
+        '200':
+          description: Session context for the caller.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/SessionContext'
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+  /projects:
+    get:
+      tags: [projects]
+      operationId: listProjects
+      summary: Projects the caller is authorized to discover.
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - $ref: '#/components/parameters/Limit'
+      responses:
+        '200':
+          description: Authorized project page.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items, nextCursor]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Project'
+                  nextCursor:
+                    type: [string, 'null']
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+  /projects/{projectId}/work-items:
+    parameters:
+      - $ref: '#/components/parameters/ProjectId'
+    get:
+      tags: [work-items]
+      operationId: listWorkItems
+      summary: Project-scoped work items.
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - $ref: '#/components/parameters/Limit'
+        - name: status
+          in: query
+          schema:
+            $ref: '#/components/schemas/WorkItemStatus'
+      responses:
+        '200':
+          description: Work item page.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items, nextCursor]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/WorkItem'
+                  nextCursor:
+                    type: [string, 'null']
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+    post:
+      tags: [work-items]
+      operationId: createWorkItem
+      summary: Create a work item.
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/WorkItemCreate'
+      responses:
+        '201':
+          description: Work item created.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/WorkItem'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '409':
+          $ref: '#/components/responses/IdempotencyConflict'
+  /projects/{projectId}/approvals:
+    parameters:
+      - $ref: '#/components/parameters/ProjectId'
+    get:
+      tags: [approvals]
+      operationId: listApprovals
+      summary: Approvals visible to the caller.
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - $ref: '#/components/parameters/Limit'
+        - name: status
+          in: query
+          schema:
+            $ref: '#/components/schemas/ApprovalStatus'
+      responses:
+        '200':
+          description: Approval page.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items, nextCursor]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/Approval'
+                  nextCursor:
+                    type: [string, 'null']
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+    post:
+      tags: [approvals]
+      operationId: submitApproval
+      summary: Submit a proposed gated action. Does not execute it.
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ApprovalSubmit'
+      responses:
+        '202':
+          description: Approval recorded as pending.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Approval'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '409':
+          $ref: '#/components/responses/IdempotencyConflict'
+  /projects/{projectId}/approvals/{approvalId}/decision:
+    parameters:
+      - $ref: '#/components/parameters/ProjectId'
+      - name: approvalId
+        in: path
+        required: true
+        schema:
+          type: string
+          format: uuid
+    post:
+      tags: [approvals]
+      operationId: decideApproval
+      summary: Approve or reject a pending approval.
+      description: |
+        The decision binds to the digest returned when the approval was created.
+        A digest mismatch is rejected; the client cannot replace the approved
+        payload. The requester may not approve their own action.
+      parameters:
+        - $ref: '#/components/parameters/IdempotencyKey'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ApprovalDecision'
+      responses:
+        '200':
+          description: Decision recorded.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Approval'
+        '400':
+          $ref: '#/components/responses/ValidationError'
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          $ref: '#/components/responses/NotFound'
+        '409':
+          description: Approval expired, already decided, digest mismatch, or duplicate idempotency key.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorEnvelope'
+  /projects/{projectId}/audit-events:
+    parameters:
+      - $ref: '#/components/parameters/ProjectId'
+    get:
+      tags: [audit]
+      operationId: listAuditEvents
+      summary: Authorized audit read.
+      parameters:
+        - $ref: '#/components/parameters/Cursor'
+        - $ref: '#/components/parameters/Limit'
+      responses:
+        '200':
+          description: Audit event page.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items, nextCursor]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/AuditEvent'
+                  nextCursor:
+                    type: [string, 'null']
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+  /projects/{projectId}/integrations:
+    parameters:
+      - $ref: '#/components/parameters/ProjectId'
+    get:
+      tags: [integrations]
+      operationId: listIntegrationState
+      summary: Declared integration state for a project.
+      description: |
+        Connectivity is reported from declared configuration. An integration
+        without a verified connection is reported as disconnected and must not be
+        presented to clients as available.
+      responses:
+        '200':
+          description: Integration state list.
+          content:
+            application/json:
+              schema:
+                type: object
+                required: [items]
+                properties:
+                  items:
+                    type: array
+                    items:
+                      $ref: '#/components/schemas/IntegrationState'
+        '401':
+          $ref: '#/components/responses/Unauthenticated'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT
+      description: OIDC-issued access token. Issuer and audience validation are server-side.
+  parameters:
+    ProjectId:
+      name: projectId
+      in: path
+      required: true
+      schema:
+        type: string
+        format: uuid
+    Cursor:
+      name: cursor
+      in: query
+      required: false
+      schema:
+        type: string
+        maxLength: 512
+    Limit:
+      name: limit
+      in: query
+      required: false
+      schema:
+        type: integer
+        minimum: 1
+        maximum: 100
+        default: 25
+    IdempotencyKey:
+      name: Idempotency-Key
+      in: header
+      required: true
+      schema:
+        type: string
+        minLength: 8
+        maxLength: 128
+      description: Client-generated key. Replays return the original result instead of re-executing.
+  responses:
+    Unauthenticated:
+      description: Missing, expired, or revoked session.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    Forbidden:
+      description: Authenticated but not authorized for this project or action.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    NotFound:
+      description: Resource absent or not visible to the caller.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    ValidationError:
+      description: Request failed schema validation.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+    IdempotencyConflict:
+      description: Idempotency key reused with a different request body.
+      content:
+        application/json:
+          schema:
+            $ref: '#/components/schemas/ErrorEnvelope'
+  schemas:
+    ErrorEnvelope:
+      type: object
+      required: [error]
+      additionalProperties: false
+      properties:
+        error:
+          type: object
+          required: [code, message, correlationId]
+          additionalProperties: false
+          properties:
+            code:
+              type: string
+              enum:
+                - UNAUTHENTICATED
+                - FORBIDDEN
+                - NOT_FOUND
+                - VALIDATION_ERROR
+                - CONFLICT
+                - APPROVAL_REQUIRED
+                - APPROVAL_EXPIRED
+                - IDEMPOTENCY_CONFLICT
+                - RATE_LIMITED
+                - INTERNAL_ERROR
+            message:
+              type: string
+              description: Safe, non-sensitive explanation.
+            correlationId:
+              type: string
+            details:
+              type: array
+              items:
+                type: object
+                additionalProperties: false
+                properties:
+                  field:
+                    type: string
+                  issue:
+                    type: string
+    SessionContext:
+      type: object
+      required: [subject, kind, expiresAt, projects]
+      additionalProperties: false
+      properties:
+        subject:
+          type: string
+        kind:
+          type: string
+          enum: [human, agent, service]
+        expiresAt:
+          type: string
+          format: date-time
+        projects:
+          type: array
+          items:
+            type: object
+            required: [id, slug, role]
+            properties:
+              id:
+                type: string
+                format: uuid
+              slug:
+                type: string
+              role:
+                type: string
+    Project:
+      type: object
+      required: [id, slug, name, status]
+      additionalProperties: false
+      properties:
+        id:
+          type: string
+          format: uuid
+        slug:
+          type: string
+          pattern: '^[a-z0-9][a-z0-9-]{1,62}$'
+        name:
+          type: string
+          maxLength: 200
+        status:
+          type: string
+          enum: [active, archived]
+        createdAt:
+          type: string
+          format: date-time
+    WorkItemStatus:
+      type: string
+      enum: [queued, in_progress, blocked, completed, cancelled]
+    WorkItem:
+      type: object
+      required: [id, projectId, title, status, createdBy]
+      additionalProperties: false
+      properties:
+        id:
+          type: string
+          format: uuid
+        projectId:
+          type: string
+          format: uuid
+        title:
+          type: string
+          maxLength: 300
+        description:
+          type: [string, 'null']
+        status:
+          $ref: '#/components/schemas/WorkItemStatus'
+        assignedSubjectId:
+          type: [string, 'null']
+        createdBy:
+          type: string
+        createdAt:
+          type: string
+          format: date-time
+        updatedAt:
+          type: string
+          format: date-time
+    WorkItemCreate:
+      type: object
+      required: [title]
+      additionalProperties: false
+      properties:
+        title:
+          type: string
+          minLength: 1
+          maxLength: 300
+        description:
+          type: string
+          maxLength: 5000
+        assignedSubjectId:
+          type: string
+    ApprovalStatus:
+      type: string
+      enum: [pending, approved, rejected, expired, executed, failed]
+    ApprovalSubmit:
+      type: object
+      required: [action, payload]
+      additionalProperties: false
+      properties:
+        action:
+          type: string
+          description: Gated action identifier, for example purchase.commit.
+        payload:
+          type: object
+          additionalProperties: true
+          description: Exact action payload that the digest will bind to.
+        expiresInSeconds:
+          type: integer
+          minimum: 60
+          maximum: 604800
+    ApprovalDecision:
+      type: object
+      required: [decision, digest]
+      additionalProperties: false
+      properties:
+        decision:
+          type: string
+          enum: [approved, rejected]
+        digest:
+          type: string
+          pattern: '^[a-f0-9]{64}$'
+          description: Digest returned at submission. Must match the stored value.
+        reason:
+          type: string
+          maxLength: 2000
+    Approval:
+      type: object
+      required: [id, projectId, action, digest, status, requestedBy, expiresAt]
+      additionalProperties: false
+      properties:
+        id:
+          type: string
+          format: uuid
+        projectId:
+          type: string
+          format: uuid
+        action:
+          type: string
+        digest:
+          type: string
+          pattern: '^[a-f0-9]{64}$'
+        status:
+          $ref: '#/components/schemas/ApprovalStatus'
+        requestedBy:
+          type: string
+        decidedBy:
+          type: [string, 'null']
+        decidedAt:
+          type: [string, 'null']
+          format: date-time
+        expiresAt:
+          type: string
+          format: date-time
+        createdAt:
+          type: string
+          format: date-time
+    AuditEvent:
+      type: object
+      required: [id, projectId, eventType, actorSubjectId, correlationId, eventDigest, occurredAt]
+      additionalProperties: false
+      properties:
+        id:
+          type: string
+          format: uuid
+        projectId:
+          type: string
+          format: uuid
+        eventType:
+          type: string
+        actorSubjectId:
+          type: string
+        resourceType:
+          type: [string, 'null']
+        resourceId:
+          type: [string, 'null']
+        correlationId:
+          type: string
+        payload:
+          type: object
+          additionalProperties: true
+          description: Redacted payload. Credential material is never included.
+        previousEventDigest:
+          type: [string, 'null']
+        eventDigest:
+          type: string
+        occurredAt:
+          type: string
+          format: date-time
+    IntegrationState:
+      type: object
+      required: [integration, status]
+      additionalProperties: false
+      properties:
+        integration:
+          type: string
+        status:
+          type: string
+          enum: [connected, disconnected, unavailable]
+        tools:
+          type: array
+          items:
+            type: string
+        lastVerifiedAt:
+          type: [string, 'null']
+          format: date-time
+        evidence:
+          type: [string, 'null']
+          description: How the status was verified, or null when unverified.

@@ -108,3 +108,24 @@ The repository now includes an executable, dependency-free Node.js policy protot
 - `.github/workflows/ci.yml`: CI workflow targeting Node.js 26.
 
 **Local test evidence:** 5 tests passed on Node.js 22.16.0 on 2026-12-31. This is not a Node 26 CI result. The policy module is a pure in-process prototype: it does not authenticate users, persist records, expose an HTTP API, or provide tamper-proof storage. It must not be used as the sole production security boundary. See ADR-0001 for the runtime and security baseline.
+
+## Version 3.6.0 — contract, integration registry, and hardening
+
+This revision extends the foundation without changing its status: the platform is still not deployed, and no claim below is a runtime or production claim.
+
+### Added
+
+- `api/openapi/nexus-v1.yaml`: OpenAPI 3.1 contract for the nine planned operations, with a single error envelope, bounded pagination, idempotency keys on state-changing requests, digest-bound approval decisions, and explicit integration state. Validated structurally by `scripts/validate_openapi.py`.
+- `packages/policy/index.mjs`: integration tool policy with default deny, single-use approval consumption, idempotency store, session revocation evaluation, and recursive credential redaction for audit payloads.
+- `docs/integrations/INTEGRATION_REGISTRY.md` and `integration-registry.json`: declared availability of GitHub and Google Drive, Docs, Sheets, Slides, and Forms, with Gmail and Google Calendar recorded as unavailable rather than assumed working. No adapter is claimed for any entry.
+- `docs/integrations/REPOSITORY_INVENTORY.md`: inventory of the owner's repositories and what each does or does not contain.
+- `.github/workflows/ci.yml`: policy tests on Node.js 22 and 26, plus contract and registry validation jobs.
+- `.editorconfig`, `.gitattributes`, `.gitignore`: repository hygiene.
+
+### Test evidence
+
+**Local run:** 27 tests passed on Node.js 20.20.2 on 2027-01-01 — `tests/policy.test.mjs`, `tests/integration-policy.test.mjs`, `tests/integration-registry.test.mjs`, `tests/security-invariants.test.mjs`. The local runtime is below the `>=22` engine range declared in `package.json`, so this is not runtime-parity evidence. The expanded CI matrix has not yet run.
+
+### Still not implemented
+
+Authentication, persistence, an HTTP server, any integration adapter, and the Android client. The policy module remains an in-process prototype and must not be the sole production security boundary. Android 16 / API 36 compatibility remains unverified.
