@@ -13,6 +13,8 @@ All `/api/*` routes except `health` and `login` need `Authorization: Bearer <tok
 | DELETE | `/api/tasks/:id` | Delete task |
 | GET | `/api/chat` | Last 50 chat messages |
 | POST | `/api/chat` | `{ message }` → `{ reply, changes }` (AI may add/update tasks) |
+| GET | `/api/integrations` | Declared integration state from the shared registry: `status`, `adapter`, `evidence`, plus a summary. Nothing is reported connected without recorded evidence. |
+| GET | `/api/audit?limit=` | Tamper-evident audit trail: `verified`, plus events with their hash-chain digests. Credential-shaped fields are redacted before hashing. |
 | GET | `/api/models` | Configured models `[{id,label,provider,vision}]` (first = default) |
 | GET | `/api/agent` | Agent status: configured, running session, VM power, agent health |
 | GET | `/api/agent/screenshot?w=&q=` | Live JPEG of the PC screen |

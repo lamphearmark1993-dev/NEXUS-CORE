@@ -5,6 +5,7 @@ import { readFile, writeFile, mkdir, rename, rm } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import { randomUUID, randomBytes, createHash, createHmac, timingSafeEqual } from "node:crypto";
 import path from "node:path";
+import { evaluateTokenSession, integrationStates, registrySummary, recordAudit, auditTrail } from "./governance.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const publicDir = path.join(__dirname, "public");
@@ -85,6 +86,7 @@ const load = async () => {
   } catch { /* fresh start */ }
   db ||= { projects: seedProjects, tasks: [], chat: [], docs: [] };
   db.docs ||= [];
+  db.audit ||= [];
   db.agent ||= { sessions: [] };
   for (const s of db.agent.sessions) if (s.status === "running") s.status = "interrupted"; // server restarted mid-run
   await save();
@@ -331,7 +333,7 @@ const callAzure = async (messages, model, toolList = tools, { signal, maxTokens 
   return msg;
 };
 
-const chat = async (userText, image, modelId) => {
+const chatTurn = async (userText, image, modelId) => {
   const model = pickModel(modelId);
   db.chat.push({ role: "user", content: userText + (image ? " [photo]" : ""), at: new Date().toISOString() });
   if (!aiReady()) {
@@ -375,6 +377,18 @@ const chat = async (userText, image, modelId) => {
   db.chat.push({ role: "assistant", content: done, model: model.label, at: new Date().toISOString() });
   await save();
   return { reply: done, model: model.label, changes };
+};
+
+// Chat turns are serialized. Each turn records its user message, calls the model,
+// and writes the reply as one unit. Running two turns concurrently interleaves
+// the transcript (user, user, reply, reply) and hands the model a history whose
+// last message is someone else's question, which is what makes fast typing look
+// like broken chat behavior.
+let chatQueue = Promise.resolve();
+const chat = (userText, image, modelId) => {
+  const run = chatQueue.then(() => chatTurn(userText, image, modelId));
+  chatQueue = run.then(() => {}, () => {});
+  return run;
 };
 
 // ---- Voice: Azure Speech neural text-to-speech (free F0: 0.5M characters/mo) ----
@@ -794,14 +808,21 @@ const server = http.createServer(async (req, res) => {
 
     if (p.startsWith("/api/")) {
       const token = (req.headers.authorization || "").replace(/^Bearer /, "");
-      if (!verify(token)) return json(res, 401, { error: "Sign in required." });
+      const session = evaluateTokenSession(verify(token));
+      if (!session.valid) return json(res, 401, { error: session.reason === "SESSION_REVOKED" ? "Session revoked. Sign in again." : "Sign in required." });
 
       if (p === "/api/projects" && req.method === "GET") return json(res, 200, db.projects);
       if (p === "/api/tasks" && req.method === "GET") return json(res, 200, db.tasks);
       if (p === "/api/tasks" && req.method === "POST") { const t = addTask(await readBody(req)); await save(); return json(res, 201, t); }
       const m = p.match(/^\/api\/tasks\/([\w-]+)$/);
       if (m && req.method === "PATCH") { const t = updateTask(m[1], await readBody(req)); await save(); return json(res, 200, t); }
-      if (m && req.method === "DELETE") { db.tasks = db.tasks.filter((t) => t.id !== m[1]); await save(); return json(res, 200, { ok: true }); }
+      if (m && req.method === "DELETE") {
+        const gone = db.tasks.find((t) => t.id === m[1]);
+        db.tasks = db.tasks.filter((t) => t.id !== m[1]);
+        if (gone) recordAudit(db, { type: "task.deleted", target: { kind: "task", id: m[1] }, payload: { title: gone.title, projectId: gone.project_id } });
+        await save();
+        return json(res, 200, { ok: true });
+      }
       if (p === "/api/chat" && req.method === "GET") return json(res, 200, db.chat.slice(-50));
       if (p === "/api/chat" && req.method === "POST") {
         const { message, image, model } = await readBody(req, 8_000_000);
@@ -820,8 +841,8 @@ const server = http.createServer(async (req, res) => {
       if (p.startsWith("/api/vm")) {
         if (!VM_ID) return json(res, 501, { error: "Virtual computer not configured" });
         if (p === "/api/vm" && req.method === "GET") return json(res, 200, await vmStatus());
-        if (p === "/api/vm/start" && req.method === "POST") { await arm("POST", "/start"); db.vm = { ...(db.vm || {}), runningSince: Date.now() }; await save(); return json(res, 200, { ok: true }); }
-        if (p === "/api/vm/stop" && req.method === "POST") { await arm("POST", "/deallocate"); db.vm = { ...(db.vm || {}), runningSince: null }; await save(); return json(res, 200, { ok: true }); }
+        if (p === "/api/vm/start" && req.method === "POST") { await arm("POST", "/start"); db.vm = { ...(db.vm || {}), runningSince: Date.now() }; recordAudit(db, { type: "vm.started", target: { kind: "vm", id: VM_ID } }); await save(); return json(res, 200, { ok: true }); }
+        if (p === "/api/vm/stop" && req.method === "POST") { await arm("POST", "/deallocate"); db.vm = { ...(db.vm || {}), runningSince: null }; recordAudit(db, { type: "vm.stopped", target: { kind: "vm", id: VM_ID } }); await save(); return json(res, 200, { ok: true }); }
         if (p === "/api/vm/extend" && req.method === "POST") { db.vm = { ...(db.vm || {}), runningSince: Date.now() }; await save(); return json(res, 200, { ok: true }); }
         if (p === "/api/vm/rdp" && req.method === "GET") {
           const rdp = `full address:s:${VM_HOST}:3389\r\nusername:s:${VM_USER}\r\nprompt for credentials:i:1\r\nscreen mode id:i:2\r\nsmart sizing:i:1\r\naudiomode:i:0\r\n`;
@@ -831,10 +852,18 @@ const server = http.createServer(async (req, res) => {
       }
       if (p === "/api/models" && req.method === "GET") return json(res, 200, MODELS.map(({ id, label, provider, vision }) => ({ id, label, provider, vision })));
       if (p === "/api/agent" || p.startsWith("/api/agent/")) return await agentRoute(req, res, p, url);
+      if (p === "/api/integrations" && req.method === "GET") return json(res, 200, { summary: registrySummary(), integrations: integrationStates() });
+      if (p === "/api/audit" && req.method === "GET") return json(res, 200, auditTrail(db, Number(url.searchParams.get("limit") || 100)));
       if (p === "/api/docs" && req.method === "GET") return json(res, 200, db.docs.map(docMeta));
       if (p === "/api/docs" && req.method === "POST") { const d = await addDoc(await readBody(req, 20_000_000)); await save(); return json(res, 201, docMeta(d)); }
       const dm = p.match(/^\/api\/docs\/([\w-]+)$/);
-      if (dm && req.method === "DELETE") { db.docs = db.docs.filter((d) => d.id !== dm[1]); await save(); return json(res, 200, { ok: true }); }
+      if (dm && req.method === "DELETE") {
+        const gone = db.docs.find((d) => d.id === dm[1]);
+        db.docs = db.docs.filter((d) => d.id !== dm[1]);
+        if (gone) recordAudit(db, { type: "document.deleted", target: { kind: "document", id: dm[1] }, payload: { name: gone.name } });
+        await save();
+        return json(res, 200, { ok: true });
+      }
       return json(res, 404, { error: "Not found" });
     }
 

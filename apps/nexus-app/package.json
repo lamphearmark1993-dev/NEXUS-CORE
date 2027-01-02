@@ -7,9 +7,11 @@
   "scripts": {
     "dev": "node --watch src/server.js",
     "start": "node src/server.js",
-    "test": "node --test tests/agent/agent.test.mjs && python3 tests/agent/ui_e2e.py",
+    "test": "node --test tests/agent/agent.test.mjs tests/agent/governance.test.mjs tests/agent/chat-order.test.mjs && python3 tests/agent/ui_e2e.py",
     "test:api": "node --test tests/agent/agent.test.mjs",
-    "test:ui": "python3 tests/agent/ui_e2e.py"
+    "test:ui": "python3 tests/agent/ui_e2e.py",
+    "test:governance": "node --test tests/agent/governance.test.mjs",
+    "test:chat": "node --test tests/agent/chat-order.test.mjs"
   },
   "engines": {
     "node": ">=22"

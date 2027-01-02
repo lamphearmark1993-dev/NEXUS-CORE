@@ -5,16 +5,67 @@ on:
     branches: [main]
   pull_request:
     branches: [main]
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
   policy-tests:
+    name: policy tests (node ${{ matrix.node }})
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: [22, 26]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 26
+          node-version: ${{ matrix.node }}
       - run: npm test
+
+  contract-validation:
+    name: API contract structure
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check pyyaml
+      - run: python scripts/validate_openapi.py
+
+  registry-validation:
+    name: integration registry JSON
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate registry parses and declares no adapters
+        run: |
+          python - <<'PY'
+          import json, sys
+          from pathlib import Path
+
+          data = json.loads(Path("docs/integrations/integration-registry.json").read_text())
+          entries = data.get("integrations", [])
+          errors = []
+          if not entries:
+              errors.append("no integrations declared")
+          for entry in entries:
+              if entry.get("adapter") is not False:
+                  errors.append(f"{entry.get('id')}: unexpected adapter claim")
+              if entry.get("status") not in {"connected", "disconnected", "unavailable"}:
+                  errors.append(f"{entry.get('id')}: invalid status {entry.get('status')!r}")
+              if not entry.get("evidence"):
+                  errors.append(f"{entry.get('id')}: missing evidence")
+          if errors:
+              print("FAIL")
+              for error in errors:
+                  print(f"  - {error}")
+              sys.exit(1)
+          print(f"OK: {len(entries)} integrations declared")
+          PY
