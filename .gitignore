@@ -1,0 +1,24 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+out/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local tooling and OS noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+coverage/
+
+# Python bytecode
+__pycache__/
+*.pyc
