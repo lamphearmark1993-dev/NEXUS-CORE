@@ -39,12 +39,33 @@
     .icon { padding:9px 11px; }
     .recording { background:#b0324a !important; }
     .msg img { max-width:100%; border-radius:10px; display:block; margin-top:6px; }
+    nav { flex-wrap:wrap; justify-content:flex-end; }
+    #agent { display:flex; flex-direction:column; gap:8px; }
+    .screenWrap { position:relative; background:#05070c; border:1px solid #344157; border-radius:12px; overflow:hidden; min-height:160px; }
+    #agentScreen { width:100%; display:block; user-select:none; -webkit-user-select:none; -webkit-touch-callout:none; touch-action:manipulation; }
+    #screenLabel { position:absolute; top:6px; left:8px; background:#101521cc; padding:2px 8px; border-radius:8px; font-size:.75rem; }
+    .screenWrap.manual { outline:2px solid #4a7bd0; }
+    .dot { position:absolute; width:22px; height:22px; border:3px solid #ff3c6e; border-radius:50%; transform:translate(-50%,-50%); pointer-events:none; }
+    .bar { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+    .bar .btn { padding:7px 11px; font-size:.85rem; }
+    .bar select { flex:1 1 150px; min-width:0; max-width:100%; padding:7px; font-size:.85rem; }
+    .stop { background:#b0324a; font-weight:600; }
+    .on { background:#4a7bd0; }
+    #agentLog { display:flex; flex-direction:column; gap:6px; }
+    .step { border:1px solid #2a3447; background:#151d2b; border-radius:10px; padding:8px 10px; font-size:.9rem; }
+    .step.user { background:#4a7bd0; border-color:#4a7bd0; align-self:flex-end; max-width:85%; }
+    .step.end { border-color:#4d7a5a; color:#9fe0b0; }
+    .step.bad { border-color:#7a2d38; color:#ff9b9b; }
+    .step .muted { display:block; margin-top:2px; }
+    .step[data-n] { cursor:pointer; }
+    .hist { display:flex; gap:8px; align-items:center; padding:8px 0; border-top:1px solid #2a3447; }
+    .hist span { flex:1; }
   </style>
 </head>
 <body>
   <header>
     <div><h1>NEXUS CORE</h1><div class="muted" id="status">…</div></div>
-    <nav id="nav" class="hidden"><button data-tab="chat" class="active">Chat</button><button data-tab="projects">Projects</button><button data-tab="docs">Docs</button><button data-tab="computer">PC</button></nav>
+    <nav id="nav" class="hidden"><button data-tab="chat" class="active">Chat</button><button data-tab="projects">Projects</button><button data-tab="docs">Docs</button><button data-tab="agent">Agent</button><button data-tab="computer">PC</button></nav>
   </header>
   <main>
     <form id="login" class="hidden">
@@ -71,6 +92,38 @@
         <form class="row" id="docForm"><input type="file" id="docFile" accept=".pdf,.txt,.md,.csv,.docx,.xlsx,.pptx,image/*" required><button class="btn">Upload</button></form>
         <div id="docStatus" class="muted"></div></div>
       <div id="docList"></div>
+    </section>
+    <section id="agent" class="hidden">
+      <div id="agentVm" class="card hidden"><h2>The PC is off</h2>
+        <div class="muted" id="agentVmState">Start it to let NEXUS use it.</div>
+        <div style="display:flex;gap:8px;margin-top:10px"><button class="btn" id="agentVmStart">Start PC</button></div>
+        <div class="muted" id="agentVmMsg" style="margin-top:6px"></div></div>
+      <div class="screenWrap" id="screenWrap"><img id="agentScreen" alt="PC screen"><div id="screenLabel">Connecting…</div></div>
+      <div class="bar">
+        <button class="btn stop" id="agentStop" title="Stop the agent now">■ Stop</button>
+        <button class="btn" id="agentMode" title="AI drives, or you tap to click">Mode: AI</button>
+        <select id="agentModel" title="Model"></select>
+        <button class="btn" id="agentNew">New</button>
+        <button class="btn" id="agentHistBtn">History</button>
+      </div>
+      <div class="bar hidden" id="manualKeys">
+        <button class="btn" data-key="enter">Enter</button><button class="btn" data-key="backspace">⌫</button><button class="btn" data-key="esc">Esc</button>
+        <button class="btn" data-key="tab">Tab</button><button class="btn" data-key="win">Win</button>
+        <button class="btn" data-scroll="-3">▲</button><button class="btn" data-scroll="3">▼</button>
+        <span class="muted">Tap = click · hold = right-click</span>
+      </div>
+      <div class="bar hidden" id="replayBar">
+        <button class="btn" id="replayPrev">◀</button><button class="btn" id="replayPlay">▶ Play</button><button class="btn" id="replayNext">▶▶</button>
+        <span class="muted" id="replayPos"></span><button class="btn" id="replayLive">Back to live</button>
+      </div>
+      <form class="row" id="agentForm">
+        <input id="agentInput" placeholder="Tell NEXUS what to do on the PC…" autocomplete="off" enterkeyhint="send">
+        <button type="button" class="btn icon" id="agentMic" title="Talk (say “continue” or “stop”)">🎤</button>
+        <button class="btn">Go</button>
+      </form>
+      <div class="muted" id="agentSession"></div>
+      <div id="agentHistory" class="card hidden"></div>
+      <div id="agentLog"></div>
     </section>
     <section id="computer" class="hidden">
       <div class="card"><h2>Windows 11 computer</h2>
