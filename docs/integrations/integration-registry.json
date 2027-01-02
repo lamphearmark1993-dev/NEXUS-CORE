@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "generatedAt": "2027-01-01",
+  "note": "Declared integration state. 'connected' means the capability was verified available to the owner's tooling during the date above. It does not mean a NEXUS service adapter exists: no adapter is implemented for any entry.",
+  "integrations": [
+    {
+      "id": "github",
+      "name": "GitHub",
+      "category": "source control",
+      "status": "connected",
+      "adapter": false,
+      "evidence": "Authenticated GitHub CLI available in the owner's working session; repository listing and repository reads succeeded on 2027-01-01.",
+      "sensitiveOperations": ["repo.merge", "repo.delete", "release.publish", "workflow.dispatch"]
+    },
+    {
+      "id": "google_drive",
+      "name": "Google Drive",
+      "category": "documents",
+      "status": "connected",
+      "adapter": false,
+      "evidence": "Credential limited to Drive, Docs, Sheets, Slides, and Forms; file operations available in the owner's working session.",
+      "sensitiveOperations": ["file.delete", "permission.grant", "file.share_external"]
+    },
+    {
+      "id": "google_docs",
+      "name": "Google Docs",
+      "category": "documents",
+      "status": "connected",
+      "adapter": false,
+      "evidence": "Covered by the same Google credential as Drive.",
+      "sensitiveOperations": ["document.publish", "permission.grant"]
+    },
+    {
+      "id": "google_sheets",
+      "name": "Google Sheets",
+      "category": "documents",
+      "status": "connected",
+      "adapter": false,
+      "evidence": "Covered by the same Google credential as Drive.",
+      "sensitiveOperations": ["sheet.overwrite", "permission.grant"]
+    },
+    {
+      "id": "google_slides",
+      "name": "Google Slides",
+      "category": "documents",
+      "status": "connected",
+      "adapter": false,
+      "evidence": "Covered by the same Google credential as Drive.",
+      "sensitiveOperations": ["presentation.publish", "permission.grant"]
+    },
+    {
+      "id": "google_forms",
+      "name": "Google Forms",
+      "category": "documents",
+      "status": "connected",
+      "adapter": false,
+      "evidence": "Covered by the same Google credential as Drive.",
+      "sensitiveOperations": ["form.publish", "response.export"]
+    },
+    {
+      "id": "google_gmail",
+      "name": "Gmail",
+      "category": "communication",
+      "status": "unavailable",
+      "adapter": false,
+      "evidence": "Not covered by the current Google credential; calls fail. Treat as disconnected until a verified credential exists.",
+      "sensitiveOperations": ["message.send"]
+    },
+    {
+      "id": "google_calendar",
+      "name": "Google Calendar",
+      "category": "scheduling",
+      "status": "unavailable",
+      "adapter": false,
+      "evidence": "Not covered by the current Google credential. No verification performed.",
+      "sensitiveOperations": ["event.create_external", "event.delete"]
+    }
+  ]
+}
