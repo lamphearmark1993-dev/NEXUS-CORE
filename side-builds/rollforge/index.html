@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d0b14">
+<title>ROLLFORGE — Dice Designer</title>
+<style>
+  :root { --bg:#0d0b14; --panel:#17141f; --line:#2a2536; --text:#f1edf9; --muted:#9a93ab; --accent:#d4af37; }
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); font:15px/1.35 system-ui, -apple-system, Roboto, sans-serif; }
+  #app { display:flex; flex-direction:column; height:100%; }
+  header { flex:0 0 auto; display:flex; align-items:center; justify-content:space-between; padding:10px 14px calc(6px) ; padding-top:max(10px, env(safe-area-inset-top)); }
+  header h1 { margin:0; font-size:18px; letter-spacing:.18em; }
+  header h1 span { color:var(--accent); }
+  #counter { text-align:right; font-size:11px; color:var(--muted); line-height:1.25; }
+  #counter b { color:var(--text); font-size:13px; font-variant-numeric: tabular-nums; }
+  #stage { position:relative; flex: 0 0 46vh; min-height:260px; touch-action:none; }
+  #stage canvas { display:block; width:100%; height:100%; }
+  #dieLabel { position:absolute; left:12px; bottom:10px; font-size:12px; color:var(--muted); pointer-events:none; }
+  #spin { position:absolute; right:12px; bottom:10px; }
+  .dies { flex:0 0 auto; display:flex; gap:6px; overflow-x:auto; padding:8px 12px; border-top:1px solid var(--line); border-bottom:1px solid var(--line); scrollbar-width:none; }
+  .dies button { flex:0 0 auto; }
+  #controls { flex:1 1 auto; overflow-y:auto; padding:6px 12px 24px; padding-bottom:max(24px, env(safe-area-inset-bottom)); }
+  .row { margin:12px 0; }
+  .row > label, .row > .lab { display:block; font-size:12px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin-bottom:6px; }
+  .sw { display:grid; grid-template-columns: repeat(12, 1fr); gap:6px; }
+  .sw button { aspect-ratio:1; border-radius:50%; border:2px solid transparent; padding:0; min-width:0; min-height:0; width:100%; }
+  .sw button.on { border-color:var(--text); box-shadow:0 0 0 2px var(--bg) inset; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  select, input[type=text], input[type=number] { width:100%; background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:10px; padding:10px; font-size:15px; }
+  button { background:var(--panel); color:var(--text); border:1px solid var(--line); border-radius:999px; padding:9px 14px; font-size:14px; min-height:40px; }
+  button.on { background:var(--accent); color:#111; border-color:var(--accent); font-weight:700; }
+  button.primary { background:var(--accent); color:#111; border-color:var(--accent); font-weight:700; width:100%; border-radius:12px; min-height:48px; }
+  .exports { display:grid; grid-template-columns:1fr 1fr; gap:8px; }
+  .exports button { border-radius:12px; }
+  .hint { font-size:12px; color:var(--muted); }
+  #logoPrev { width:40px; height:40px; object-fit:contain; vertical-align:middle; background:#fff1; border-radius:8px; display:none; }
+  @media (min-width: 900px) {
+    #app { display:grid; grid-template-columns: 1fr 420px; grid-template-rows: auto auto 1fr; }
+    header { grid-column:1 / 3; }
+    #stage { grid-column:1; grid-row:2 / 4; flex:none; height:auto; }
+    .dies { grid-column:2; grid-row:2; }
+    #controls { grid-column:2; grid-row:3; }
+    .sw { grid-template-columns: repeat(8, 1fr); }
+  }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>ROLL<span>FORGE</span></h1>
+    <div id="counter">design <b id="designNo">#1</b><br>of <b id="total">0</b> per die</div>
+  </header>
+  <div id="stage"><div id="dieLabel"></div><button id="spin" aria-label="Spin">⟳ Spin</button></div>
+  <nav class="dies" id="dies"></nav>
+  <div id="controls">
+    <div class="row"><label for="name">Design name</label><input id="name" type="text" maxlength="60"></div>
+    <div class="row"><span class="lab">Body color</span><div class="sw" id="sw-body"></div></div>
+    <div class="row"><span class="lab">Swirl color</span><div class="sw" id="sw-swirl"></div></div>
+    <div class="row"><span class="lab">Ink</span><div class="sw" id="sw-ink"></div></div>
+    <div class="row grid2">
+      <div><label for="swirlStyle">Swirl style</label><select id="swirlStyle"></select></div>
+      <div><label for="material">Material / finish</label><select id="material"></select></div>
+      <div><label for="font">Font</label><select id="font"></select></div>
+      <div><label for="edge">Edge style</label><select id="edge"></select></div>
+      <div><label for="faceStyle">Faces</label><select id="faceStyle"></select></div>
+      <div><label for="sizePreset">Size preset</label><select id="sizePreset"></select></div>
+    </div>
+    <div class="row grid2">
+      <div><label for="sizeMm">Base size (mm) — <span id="sizeBasis"></span></label><input id="sizeMm" type="number" min="5" max="80" step="0.5"></div>
+      <div><span class="lab">Final size</span><div id="finalSize" style="padding:10px 0">—</div></div>
+    </div>
+    <div class="row"><span class="lab">Custom logo (replaces highest face)</span>
+      <input id="logoFile" type="file" accept="image/png,image/jpeg,image/svg+xml,image/webp" hidden>
+      <button id="logoBtn">Upload logo</button> <button id="logoClear">Remove</button> <img id="logoPrev" alt="">
+    </div>
+    <div class="row"><span class="lab">Manufacturer exports — this die</span>
+      <div class="exports">
+        <button id="xStl">STL (binary)</button><button id="xObj">OBJ</button>
+        <button id="xSvg">Face SVGs (zip)</button><button id="xSpec">Spec sheet</button>
+        <button id="xJson">Design JSON</button><button id="xLoad">Load JSON</button>
+      </div>
+      <input id="loadFile" type="file" accept="application/json,.json" hidden>
+    </div>
+    <div class="row"><button class="primary" id="xSet">Export full 7-die set (ZIP)</button>
+      <p class="hint">D4, D6, D8, D10, D%, D12, D20 — STL + OBJ + per-face SVG artwork, printable spec sheet and design JSON.</p></div>
+    <p class="hint" id="status"></p>
+  </div>
+</div>
+<script src="./vendor/jszip.min.js"></script>
+<script type="module" src="./src/app.js"></script>
+</body>
+</html>
